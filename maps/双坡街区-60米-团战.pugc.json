@@ -1,0 +1,2204 @@
+{
+  "schema": 2,
+  "coordinate_space": "game-xyz-cm",
+  "pugc_sha256": "01acaa72b877d63c7c8367bbbd222b967e124b623ef3613c7ed6dacb7962719a",
+  "instances": [
+    {
+      "id": "tdm60-0000",
+      "objectId": 9,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0001",
+      "objectId": 1,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0002",
+      "objectId": 3,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0003",
+      "objectId": 3,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0004",
+      "objectId": 1,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0005",
+      "objectId": 20,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0006",
+      "objectId": 12,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0007",
+      "objectId": 12,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0008",
+      "objectId": 16153,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0009",
+      "objectId": 16153,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0010",
+      "objectId": 16153,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0011",
+      "objectId": 16153,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0012",
+      "objectId": 16153,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0013",
+      "objectId": 16153,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0014",
+      "objectId": 2,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0015",
+      "objectId": 11,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0016",
+      "objectId": 18,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0017",
+      "objectId": 8,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0018",
+      "objectId": 12,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0019",
+      "objectId": 3,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0020",
+      "objectId": 11,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0021",
+      "objectId": 18,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0022",
+      "objectId": 12,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0023",
+      "objectId": 3,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0024",
+      "objectId": 8,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0025",
+      "objectId": 9,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0026",
+      "objectId": 18,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0027",
+      "objectId": 11,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0028",
+      "objectId": 12,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0029",
+      "objectId": 3,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0030",
+      "objectId": 8,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0031",
+      "objectId": 18,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0032",
+      "objectId": 11,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0033",
+      "objectId": 12,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0034",
+      "objectId": 3,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0035",
+      "objectId": 8,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0036",
+      "objectId": 18,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0037",
+      "objectId": 11,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0038",
+      "objectId": 12,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0039",
+      "objectId": 3,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0040",
+      "objectId": 8,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0041",
+      "objectId": 18,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0042",
+      "objectId": 11,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0043",
+      "objectId": 12,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0044",
+      "objectId": 3,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0045",
+      "objectId": 8,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0046",
+      "objectId": 16153,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0047",
+      "objectId": 16153,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0048",
+      "objectId": 18,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0049",
+      "objectId": 11,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0050",
+      "objectId": 8,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0051",
+      "objectId": 3,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0052",
+      "objectId": 12,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0053",
+      "objectId": 18,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0054",
+      "objectId": 11,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0055",
+      "objectId": 3,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0056",
+      "objectId": 8,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0057",
+      "objectId": 12,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0058",
+      "objectId": 16153,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0059",
+      "objectId": 18,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0060",
+      "objectId": 11,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0061",
+      "objectId": 3,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0062",
+      "objectId": 8,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0063",
+      "objectId": 12,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0064",
+      "objectId": 16153,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0065",
+      "objectId": 11,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0066",
+      "objectId": 18,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0067",
+      "objectId": 3,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0068",
+      "objectId": 8,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0069",
+      "objectId": 12,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0070",
+      "objectId": 9,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0071",
+      "objectId": 16153,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0072",
+      "objectId": 11,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0073",
+      "objectId": 18,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0074",
+      "objectId": 3,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0075",
+      "objectId": 8,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0076",
+      "objectId": 12,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0077",
+      "objectId": 16153,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0078",
+      "objectId": 11,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0079",
+      "objectId": 18,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0080",
+      "objectId": 3,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0081",
+      "objectId": 8,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0082",
+      "objectId": 12,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0083",
+      "objectId": 16153,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0084",
+      "objectId": 18,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0085",
+      "objectId": 11,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0086",
+      "objectId": 8,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0087",
+      "objectId": 3,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0088",
+      "objectId": 12,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0089",
+      "objectId": 16153,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0090",
+      "objectId": 16153,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0091",
+      "objectId": 18,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0092",
+      "objectId": 11,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0093",
+      "objectId": 8,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0094",
+      "objectId": 3,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0095",
+      "objectId": 12,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0096",
+      "objectId": 18,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0097",
+      "objectId": 11,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0098",
+      "objectId": 8,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0099",
+      "objectId": 3,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0100",
+      "objectId": 12,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0101",
+      "objectId": 16153,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0102",
+      "objectId": 18,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0103",
+      "objectId": 11,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0104",
+      "objectId": 3,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0105",
+      "objectId": 8,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0106",
+      "objectId": 12,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0107",
+      "objectId": 16153,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0108",
+      "objectId": 16153,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0109",
+      "objectId": 16153,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0110",
+      "objectId": 18,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0111",
+      "objectId": 11,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0112",
+      "objectId": 3,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0113",
+      "objectId": 8,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0114",
+      "objectId": 12,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0115",
+      "objectId": 11,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0116",
+      "objectId": 11,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0117",
+      "objectId": 18,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0118",
+      "objectId": 3,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0119",
+      "objectId": 8,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0120",
+      "objectId": 12,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0121",
+      "objectId": 18,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0122",
+      "objectId": 11,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0123",
+      "objectId": 3,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0124",
+      "objectId": 8,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0125",
+      "objectId": 12,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0126",
+      "objectId": 16153,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0127",
+      "objectId": 16153,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0128",
+      "objectId": 16153,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0129",
+      "objectId": 16153,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0130",
+      "objectId": 16153,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0131",
+      "objectId": 16153,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0132",
+      "objectId": 16153,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0133",
+      "objectId": 16153,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0134",
+      "objectId": 16153,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0135",
+      "objectId": 16153,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0136",
+      "objectId": 16153,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0137",
+      "objectId": 16153,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0138",
+      "objectId": 16153,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0139",
+      "objectId": 16153,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0140",
+      "objectId": 16153,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0141",
+      "objectId": 16153,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0142",
+      "objectId": 16153,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0143",
+      "objectId": 16153,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0144",
+      "objectId": 16153,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0145",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0146",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0147",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0148",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0149",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0150",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0151",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0152",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0153",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0154",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0155",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0156",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0157",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0158",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0159",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0160",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0161",
+      "objectId": 12023,
+      "assembly": "Sky railing",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0162",
+      "objectId": 12023,
+      "assembly": "Sky railing",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0163",
+      "objectId": 12023,
+      "assembly": "Sky railing",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0164",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0165",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0166",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0167",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0168",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0169",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0170",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0171",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0172",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0173",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0174",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0175",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0176",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0177",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0178",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0179",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0180",
+      "objectId": 12023,
+      "assembly": "Sky railing",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0181",
+      "objectId": 12023,
+      "assembly": "Sky railing",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0182",
+      "objectId": 12023,
+      "assembly": "Sky railing",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0183",
+      "objectId": 18,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0184",
+      "objectId": 8,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0185",
+      "objectId": 3,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0186",
+      "objectId": 12,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0187",
+      "objectId": 11,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0188",
+      "objectId": 18,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0189",
+      "objectId": 8,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0190",
+      "objectId": 3,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0191",
+      "objectId": 12,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0192",
+      "objectId": 11,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0193",
+      "objectId": 18,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0194",
+      "objectId": 8,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0195",
+      "objectId": 3,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0196",
+      "objectId": 12,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0197",
+      "objectId": 11,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0198",
+      "objectId": 18,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0199",
+      "objectId": 8,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0200",
+      "objectId": 3,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0201",
+      "objectId": 12,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0202",
+      "objectId": 11,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0203",
+      "objectId": 18,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0204",
+      "objectId": 8,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0205",
+      "objectId": 3,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0206",
+      "objectId": 12,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0207",
+      "objectId": 11,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0208",
+      "objectId": 18,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0209",
+      "objectId": 8,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0210",
+      "objectId": 3,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0211",
+      "objectId": 12,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0212",
+      "objectId": 11,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0213",
+      "objectId": 18,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0214",
+      "objectId": 8,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0215",
+      "objectId": 3,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0216",
+      "objectId": 12,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0217",
+      "objectId": 11,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0218",
+      "objectId": 18,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0219",
+      "objectId": 8,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0220",
+      "objectId": 3,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0221",
+      "objectId": 12,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0222",
+      "objectId": 11,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0223",
+      "objectId": 18,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0224",
+      "objectId": 8,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0225",
+      "objectId": 3,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0226",
+      "objectId": 12,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0227",
+      "objectId": 11,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0228",
+      "objectId": 18,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0229",
+      "objectId": 8,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0230",
+      "objectId": 3,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0231",
+      "objectId": 12,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0232",
+      "objectId": 11,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0233",
+      "objectId": 18,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0234",
+      "objectId": 8,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0235",
+      "objectId": 3,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0236",
+      "objectId": 12,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0237",
+      "objectId": 11,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0238",
+      "objectId": 18,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0239",
+      "objectId": 8,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0240",
+      "objectId": 3,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0241",
+      "objectId": 12,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0242",
+      "objectId": 11,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0243",
+      "objectId": 18,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0244",
+      "objectId": 8,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0245",
+      "objectId": 3,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0246",
+      "objectId": 12,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0247",
+      "objectId": 11,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0248",
+      "objectId": 18,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0249",
+      "objectId": 8,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0250",
+      "objectId": 3,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0251",
+      "objectId": 12,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0252",
+      "objectId": 11,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0253",
+      "objectId": 18,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0254",
+      "objectId": 8,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0255",
+      "objectId": 3,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0256",
+      "objectId": 12,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0257",
+      "objectId": 11,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0258",
+      "objectId": 18,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0259",
+      "objectId": 8,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0260",
+      "objectId": 3,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0261",
+      "objectId": 12,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0262",
+      "objectId": 11,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0263",
+      "objectId": 18,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0264",
+      "objectId": 8,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0265",
+      "objectId": 3,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0266",
+      "objectId": 12,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0267",
+      "objectId": 11,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0268",
+      "objectId": 18,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0269",
+      "objectId": 8,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0270",
+      "objectId": 3,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0271",
+      "objectId": 12,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0272",
+      "objectId": 11,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0273",
+      "objectId": 18,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0274",
+      "objectId": 8,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0275",
+      "objectId": 3,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0276",
+      "objectId": 12,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0277",
+      "objectId": 11,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0278",
+      "objectId": 2,
+      "assembly": "Team ground spawns",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0279",
+      "objectId": 2,
+      "assembly": "Team ground spawns",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0280",
+      "objectId": 2,
+      "assembly": "Team ground spawns",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0281",
+      "objectId": 2,
+      "assembly": "Team ground spawns",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0282",
+      "objectId": 2,
+      "assembly": "Team ground spawns",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0283",
+      "objectId": 2,
+      "assembly": "Team ground spawns",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0284",
+      "objectId": 2,
+      "assembly": "Team ground spawns",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0285",
+      "objectId": 2,
+      "assembly": "Team ground spawns",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0286",
+      "objectId": 2,
+      "assembly": "Team ground spawns",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0287",
+      "objectId": 2,
+      "assembly": "Team ground spawns",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0288",
+      "objectId": 2,
+      "assembly": "Team ground spawns",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0289",
+      "objectId": 2,
+      "assembly": "Team ground spawns",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0290",
+      "objectId": 13001,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0291",
+      "objectId": 13001,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0292",
+      "objectId": 13001,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0293",
+      "objectId": 13001,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0294",
+      "objectId": 13001,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0295",
+      "objectId": 13001,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0296",
+      "objectId": 13001,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0297",
+      "objectId": 13001,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0298",
+      "objectId": 13001,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0299",
+      "objectId": 13001,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0300",
+      "objectId": 13001,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0301",
+      "objectId": 13001,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0302",
+      "objectId": 13001,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0303",
+      "objectId": 13001,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0304",
+      "objectId": 13001,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0305",
+      "objectId": 13001,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0306",
+      "objectId": 13001,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0307",
+      "objectId": 13001,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0308",
+      "objectId": 13001,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0309",
+      "objectId": 13001,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0310",
+      "objectId": 13001,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0311",
+      "objectId": 13001,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0312",
+      "objectId": 13001,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0313",
+      "objectId": 13001,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0314",
+      "objectId": 13001,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0315",
+      "objectId": 13001,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0316",
+      "objectId": 13001,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0317",
+      "objectId": 13001,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0318",
+      "objectId": 13001,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0319",
+      "objectId": 13001,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0320",
+      "objectId": 13001,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0321",
+      "objectId": 13001,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0322",
+      "objectId": 13001,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0323",
+      "objectId": 13001,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0324",
+      "objectId": 13001,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0325",
+      "objectId": 13001,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0326",
+      "objectId": 12023,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0327",
+      "objectId": 12023,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0328",
+      "objectId": 12023,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0329",
+      "objectId": 12023,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0330",
+      "objectId": 12023,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0331",
+      "objectId": 12023,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0332",
+      "objectId": 12023,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0333",
+      "objectId": 12023,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0334",
+      "objectId": 13001,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0335",
+      "objectId": 12082,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0336",
+      "objectId": 13001,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0337",
+      "objectId": 10516,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0338",
+      "objectId": 10257,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0339",
+      "objectId": 10054,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0340",
+      "objectId": 10053,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0341",
+      "objectId": 12060,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0342",
+      "objectId": 12060,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0343",
+      "objectId": 12060,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0344",
+      "objectId": 15006,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0345",
+      "objectId": 15006,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0346",
+      "objectId": 15011,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0347",
+      "objectId": 15013,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0348",
+      "objectId": 15026,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0349",
+      "objectId": 12052,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0350",
+      "objectId": 16035,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0351",
+      "objectId": 13001,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0352",
+      "objectId": 10516,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0353",
+      "objectId": 10257,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0354",
+      "objectId": 10054,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0355",
+      "objectId": 10053,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0356",
+      "objectId": 12060,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0357",
+      "objectId": 12060,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0358",
+      "objectId": 12060,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0359",
+      "objectId": 15006,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0360",
+      "objectId": 15006,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0361",
+      "objectId": 15011,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0362",
+      "objectId": 15013,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0363",
+      "objectId": 15026,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0364",
+      "objectId": 12052,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0365",
+      "objectId": 16035,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    }
+  ],
+  "approved_road": {}
+}
