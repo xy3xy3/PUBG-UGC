@@ -1,0 +1,1136 @@
+{
+  "schema": 2,
+  "pugc_sha256": "1481e865c495ca361f177a32d3962dec6b3a905908d6b88fae10840498158bfc",
+  "instances": [
+    {
+      "id": "import-0038",
+      "objectId": 13017,
+      "assembly": "Imported",
+      "zone": "near"
+    },
+    {
+      "id": "import-0039",
+      "objectId": 3,
+      "assembly": "Imported",
+      "zone": "near"
+    },
+    {
+      "id": "import-0040",
+      "objectId": 3,
+      "assembly": "Imported",
+      "zone": "near"
+    },
+    {
+      "id": "import-0041",
+      "objectId": 9,
+      "assembly": "Imported",
+      "zone": "near"
+    },
+    {
+      "id": "import-0042",
+      "objectId": 12,
+      "assembly": "Imported",
+      "zone": "near"
+    },
+    {
+      "id": "import-0043",
+      "objectId": 12,
+      "assembly": "Imported",
+      "zone": "near"
+    },
+    {
+      "id": "import-0044",
+      "objectId": 1,
+      "assembly": "Imported",
+      "zone": "near"
+    },
+    {
+      "id": "import-0045",
+      "objectId": 1,
+      "assembly": "Imported",
+      "zone": "near"
+    },
+    {
+      "id": "import-0046",
+      "objectId": 20,
+      "assembly": "Imported",
+      "zone": "near"
+    },
+    {
+      "id": "import-0047",
+      "objectId": 2,
+      "assembly": "Imported",
+      "zone": "near"
+    },
+    {
+      "id": "import-0048",
+      "objectId": 2,
+      "assembly": "Imported",
+      "zone": "near"
+    },
+    {
+      "id": "import-0049",
+      "objectId": 2,
+      "assembly": "Imported",
+      "zone": "near"
+    },
+    {
+      "id": "import-0050",
+      "objectId": 2,
+      "assembly": "Imported",
+      "zone": "near"
+    },
+    {
+      "id": "import-0051",
+      "objectId": 2,
+      "assembly": "Imported",
+      "zone": "near"
+    },
+    {
+      "id": "import-0052",
+      "objectId": 2,
+      "assembly": "Imported",
+      "zone": "near"
+    },
+    {
+      "id": "import-0053",
+      "objectId": 2,
+      "assembly": "Imported",
+      "zone": "near"
+    },
+    {
+      "id": "import-0054",
+      "objectId": 2,
+      "assembly": "Imported",
+      "zone": "near"
+    },
+    {
+      "id": "import-0055",
+      "objectId": 2,
+      "assembly": "Imported",
+      "zone": "near"
+    },
+    {
+      "id": "import-0056",
+      "objectId": 2,
+      "assembly": "Imported",
+      "zone": "near"
+    },
+    {
+      "id": "import-0057",
+      "objectId": 2,
+      "assembly": "Imported",
+      "zone": "near"
+    },
+    {
+      "id": "import-0058",
+      "objectId": 2,
+      "assembly": "Imported",
+      "zone": "near"
+    },
+    {
+      "id": "import-0059",
+      "objectId": 22,
+      "assembly": "Imported",
+      "zone": "near"
+    },
+    {
+      "id": "import-0060",
+      "objectId": 12,
+      "assembly": "Imported",
+      "zone": "near"
+    },
+    {
+      "id": "pavers-0-0",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Apron"
+    },
+    {
+      "id": "pavers-0-1",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Apron"
+    },
+    {
+      "id": "pavers-0-2",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Apron"
+    },
+    {
+      "id": "pavers-0-3",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Apron"
+    },
+    {
+      "id": "pavers-0-4",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Apron"
+    },
+    {
+      "id": "pavers-0-5",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Apron"
+    },
+    {
+      "id": "pavers-1-0",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Apron"
+    },
+    {
+      "id": "pavers-1-1",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Apron"
+    },
+    {
+      "id": "pavers-1-2",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Apron"
+    },
+    {
+      "id": "pavers-1-3",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Apron"
+    },
+    {
+      "id": "pavers-1-4",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Apron"
+    },
+    {
+      "id": "pavers-1-5",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Apron"
+    },
+    {
+      "id": "pavers-2-0",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Apron"
+    },
+    {
+      "id": "pavers-2-1",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Apron"
+    },
+    {
+      "id": "pavers-2-2",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Apron"
+    },
+    {
+      "id": "pavers-2-3",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Apron"
+    },
+    {
+      "id": "pavers-2-4",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Apron"
+    },
+    {
+      "id": "pavers-2-5",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Apron"
+    },
+    {
+      "id": "pavers-3-0",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Apron"
+    },
+    {
+      "id": "pavers-3-1",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Apron"
+    },
+    {
+      "id": "pavers-3-2",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Apron"
+    },
+    {
+      "id": "pavers-3-3",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Apron"
+    },
+    {
+      "id": "pavers-3-4",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Apron"
+    },
+    {
+      "id": "pavers-3-5",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Apron"
+    },
+    {
+      "id": "pavers-4-0",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Apron"
+    },
+    {
+      "id": "pavers-4-1",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Apron"
+    },
+    {
+      "id": "pavers-4-2",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Apron"
+    },
+    {
+      "id": "pavers-4-3",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Apron"
+    },
+    {
+      "id": "pavers-4-4",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Apron"
+    },
+    {
+      "id": "pavers-4-5",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Apron"
+    },
+    {
+      "id": "pavers-5-0",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Apron"
+    },
+    {
+      "id": "pavers-5-1",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Apron"
+    },
+    {
+      "id": "pavers-5-2",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Apron"
+    },
+    {
+      "id": "pavers-5-3",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Apron"
+    },
+    {
+      "id": "pavers-5-4",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Apron"
+    },
+    {
+      "id": "pavers-5-5",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Apron"
+    },
+    {
+      "id": "court-0-0",
+      "zone": "near",
+      "objectId": 13004,
+      "assembly": "Court"
+    },
+    {
+      "id": "court-0-1",
+      "zone": "near",
+      "objectId": 13004,
+      "assembly": "Court"
+    },
+    {
+      "id": "court-0-2",
+      "zone": "near",
+      "objectId": 13004,
+      "assembly": "Court"
+    },
+    {
+      "id": "court-0-3",
+      "zone": "near",
+      "objectId": 13004,
+      "assembly": "Court"
+    },
+    {
+      "id": "court-1-0",
+      "zone": "near",
+      "objectId": 13004,
+      "assembly": "Court"
+    },
+    {
+      "id": "court-1-1",
+      "zone": "near",
+      "objectId": 13004,
+      "assembly": "Court"
+    },
+    {
+      "id": "court-1-2",
+      "zone": "near",
+      "objectId": 13004,
+      "assembly": "Court"
+    },
+    {
+      "id": "court-1-3",
+      "zone": "near",
+      "objectId": 13004,
+      "assembly": "Court"
+    },
+    {
+      "id": "planks-a-0",
+      "zone": "near",
+      "objectId": 12069,
+      "assembly": "Decks"
+    },
+    {
+      "id": "planks-a-1",
+      "zone": "near",
+      "objectId": 12069,
+      "assembly": "Decks"
+    },
+    {
+      "id": "planks-a-2",
+      "zone": "near",
+      "objectId": 12069,
+      "assembly": "Decks"
+    },
+    {
+      "id": "planks-a-3",
+      "zone": "near",
+      "objectId": 12069,
+      "assembly": "Decks"
+    },
+    {
+      "id": "planks-a-4",
+      "zone": "near",
+      "objectId": 12069,
+      "assembly": "Decks"
+    },
+    {
+      "id": "planks-a-5",
+      "zone": "near",
+      "objectId": 12069,
+      "assembly": "Decks"
+    },
+    {
+      "id": "planks-a-6",
+      "zone": "near",
+      "objectId": 12069,
+      "assembly": "Decks"
+    },
+    {
+      "id": "planks-a-7",
+      "zone": "near",
+      "objectId": 12069,
+      "assembly": "Decks"
+    },
+    {
+      "id": "planks-a-8",
+      "zone": "near",
+      "objectId": 12069,
+      "assembly": "Decks"
+    },
+    {
+      "id": "planks-a-9",
+      "zone": "near",
+      "objectId": 12069,
+      "assembly": "Decks"
+    },
+    {
+      "id": "plates-a-0-0",
+      "zone": "near",
+      "objectId": 13003,
+      "assembly": "Steel"
+    },
+    {
+      "id": "plates-a-0-1",
+      "zone": "near",
+      "objectId": 13003,
+      "assembly": "Steel"
+    },
+    {
+      "id": "plates-a-0-2",
+      "zone": "near",
+      "objectId": 13003,
+      "assembly": "Steel"
+    },
+    {
+      "id": "plates-a-0-3",
+      "zone": "near",
+      "objectId": 13003,
+      "assembly": "Steel"
+    },
+    {
+      "id": "plates-a-0-4",
+      "zone": "near",
+      "objectId": 13003,
+      "assembly": "Steel"
+    },
+    {
+      "id": "plates-a-0-5",
+      "zone": "near",
+      "objectId": 13003,
+      "assembly": "Steel"
+    },
+    {
+      "id": "plates-a-0-6",
+      "zone": "near",
+      "objectId": 13003,
+      "assembly": "Steel"
+    },
+    {
+      "id": "plates-a-1-0",
+      "zone": "near",
+      "objectId": 13003,
+      "assembly": "Steel"
+    },
+    {
+      "id": "plates-a-1-1",
+      "zone": "near",
+      "objectId": 13003,
+      "assembly": "Steel"
+    },
+    {
+      "id": "plates-a-1-2",
+      "zone": "near",
+      "objectId": 13003,
+      "assembly": "Steel"
+    },
+    {
+      "id": "plates-a-1-3",
+      "zone": "near",
+      "objectId": 13003,
+      "assembly": "Steel"
+    },
+    {
+      "id": "plates-a-1-4",
+      "zone": "near",
+      "objectId": 13003,
+      "assembly": "Steel"
+    },
+    {
+      "id": "plates-a-1-5",
+      "zone": "near",
+      "objectId": 13003,
+      "assembly": "Steel"
+    },
+    {
+      "id": "plates-a-1-6",
+      "zone": "near",
+      "objectId": 13003,
+      "assembly": "Steel"
+    },
+    {
+      "id": "plates-a-2-0",
+      "zone": "near",
+      "objectId": 13003,
+      "assembly": "Steel"
+    },
+    {
+      "id": "plates-a-2-1",
+      "zone": "near",
+      "objectId": 13003,
+      "assembly": "Steel"
+    },
+    {
+      "id": "plates-a-2-2",
+      "zone": "near",
+      "objectId": 13003,
+      "assembly": "Steel"
+    },
+    {
+      "id": "plates-a-2-3",
+      "zone": "near",
+      "objectId": 13003,
+      "assembly": "Steel"
+    },
+    {
+      "id": "plates-a-2-4",
+      "zone": "near",
+      "objectId": 13003,
+      "assembly": "Steel"
+    },
+    {
+      "id": "plates-a-2-5",
+      "zone": "near",
+      "objectId": 13003,
+      "assembly": "Steel"
+    },
+    {
+      "id": "plates-a-2-6",
+      "zone": "near",
+      "objectId": 13003,
+      "assembly": "Steel"
+    },
+    {
+      "id": "planks-b-0",
+      "zone": "near",
+      "objectId": 12069,
+      "assembly": "Decks"
+    },
+    {
+      "id": "planks-b-1",
+      "zone": "near",
+      "objectId": 12069,
+      "assembly": "Decks"
+    },
+    {
+      "id": "planks-b-2",
+      "zone": "near",
+      "objectId": 12069,
+      "assembly": "Decks"
+    },
+    {
+      "id": "planks-b-3",
+      "zone": "near",
+      "objectId": 12069,
+      "assembly": "Decks"
+    },
+    {
+      "id": "planks-b-4",
+      "zone": "near",
+      "objectId": 12069,
+      "assembly": "Decks"
+    },
+    {
+      "id": "planks-b-5",
+      "zone": "near",
+      "objectId": 12069,
+      "assembly": "Decks"
+    },
+    {
+      "id": "planks-b-6",
+      "zone": "near",
+      "objectId": 12069,
+      "assembly": "Decks"
+    },
+    {
+      "id": "planks-b-7",
+      "zone": "near",
+      "objectId": 12069,
+      "assembly": "Decks"
+    },
+    {
+      "id": "planks-b-8",
+      "zone": "near",
+      "objectId": 12069,
+      "assembly": "Decks"
+    },
+    {
+      "id": "planks-b-9",
+      "zone": "near",
+      "objectId": 12069,
+      "assembly": "Decks"
+    },
+    {
+      "id": "plates-b-0-0",
+      "zone": "near",
+      "objectId": 13003,
+      "assembly": "Steel"
+    },
+    {
+      "id": "plates-b-0-1",
+      "zone": "near",
+      "objectId": 13003,
+      "assembly": "Steel"
+    },
+    {
+      "id": "plates-b-0-2",
+      "zone": "near",
+      "objectId": 13003,
+      "assembly": "Steel"
+    },
+    {
+      "id": "plates-b-0-3",
+      "zone": "near",
+      "objectId": 13003,
+      "assembly": "Steel"
+    },
+    {
+      "id": "plates-b-0-4",
+      "zone": "near",
+      "objectId": 13003,
+      "assembly": "Steel"
+    },
+    {
+      "id": "plates-b-0-5",
+      "zone": "near",
+      "objectId": 13003,
+      "assembly": "Steel"
+    },
+    {
+      "id": "plates-b-0-6",
+      "zone": "near",
+      "objectId": 13003,
+      "assembly": "Steel"
+    },
+    {
+      "id": "plates-b-1-0",
+      "zone": "near",
+      "objectId": 13003,
+      "assembly": "Steel"
+    },
+    {
+      "id": "plates-b-1-1",
+      "zone": "near",
+      "objectId": 13003,
+      "assembly": "Steel"
+    },
+    {
+      "id": "plates-b-1-2",
+      "zone": "near",
+      "objectId": 13003,
+      "assembly": "Steel"
+    },
+    {
+      "id": "plates-b-1-3",
+      "zone": "near",
+      "objectId": 13003,
+      "assembly": "Steel"
+    },
+    {
+      "id": "plates-b-1-4",
+      "zone": "near",
+      "objectId": 13003,
+      "assembly": "Steel"
+    },
+    {
+      "id": "plates-b-1-5",
+      "zone": "near",
+      "objectId": 13003,
+      "assembly": "Steel"
+    },
+    {
+      "id": "plates-b-1-6",
+      "zone": "near",
+      "objectId": 13003,
+      "assembly": "Steel"
+    },
+    {
+      "id": "plates-b-2-0",
+      "zone": "near",
+      "objectId": 13003,
+      "assembly": "Steel"
+    },
+    {
+      "id": "plates-b-2-1",
+      "zone": "near",
+      "objectId": 13003,
+      "assembly": "Steel"
+    },
+    {
+      "id": "plates-b-2-2",
+      "zone": "near",
+      "objectId": 13003,
+      "assembly": "Steel"
+    },
+    {
+      "id": "plates-b-2-3",
+      "zone": "near",
+      "objectId": 13003,
+      "assembly": "Steel"
+    },
+    {
+      "id": "plates-b-2-4",
+      "zone": "near",
+      "objectId": 13003,
+      "assembly": "Steel"
+    },
+    {
+      "id": "plates-b-2-5",
+      "zone": "near",
+      "objectId": 13003,
+      "assembly": "Steel"
+    },
+    {
+      "id": "plates-b-2-6",
+      "zone": "near",
+      "objectId": 13003,
+      "assembly": "Steel"
+    },
+    {
+      "id": "sea-wall-0-0",
+      "zone": "near",
+      "objectId": 12023,
+      "assembly": "Boundary"
+    },
+    {
+      "id": "sea-wall-0-1",
+      "zone": "near",
+      "objectId": 12023,
+      "assembly": "Boundary"
+    },
+    {
+      "id": "chamfer-0",
+      "zone": "near",
+      "objectId": 16046,
+      "assembly": "Boundary"
+    },
+    {
+      "id": "rotor-0",
+      "zone": "near",
+      "objectId": 16042,
+      "assembly": "Rotor"
+    },
+    {
+      "id": "dock-0",
+      "zone": "near",
+      "objectId": 16058,
+      "assembly": "Docks"
+    },
+    {
+      "id": "span-0",
+      "zone": "near",
+      "objectId": 16039,
+      "assembly": "Trusses"
+    },
+    {
+      "id": "crossbox-0",
+      "zone": "near",
+      "objectId": 16058,
+      "assembly": "Bays"
+    },
+    {
+      "id": "outerl-0",
+      "zone": "near",
+      "objectId": 16042,
+      "assembly": "Skirts"
+    },
+    {
+      "id": "outerr-0",
+      "zone": "near",
+      "objectId": 16042,
+      "assembly": "Skirts"
+    },
+    {
+      "id": "sea-wall-1-0",
+      "zone": "near",
+      "objectId": 12023,
+      "assembly": "Boundary"
+    },
+    {
+      "id": "sea-wall-1-1",
+      "zone": "near",
+      "objectId": 12023,
+      "assembly": "Boundary"
+    },
+    {
+      "id": "chamfer-1",
+      "zone": "near",
+      "objectId": 16046,
+      "assembly": "Boundary"
+    },
+    {
+      "id": "rotor-1",
+      "zone": "near",
+      "objectId": 16042,
+      "assembly": "Rotor"
+    },
+    {
+      "id": "dock-1",
+      "zone": "near",
+      "objectId": 16058,
+      "assembly": "Docks"
+    },
+    {
+      "id": "span-1",
+      "zone": "near",
+      "objectId": 16039,
+      "assembly": "Trusses"
+    },
+    {
+      "id": "crossbox-1",
+      "zone": "near",
+      "objectId": 16058,
+      "assembly": "Bays"
+    },
+    {
+      "id": "outerl-1",
+      "zone": "near",
+      "objectId": 16042,
+      "assembly": "Skirts"
+    },
+    {
+      "id": "outerr-1",
+      "zone": "near",
+      "objectId": 16042,
+      "assembly": "Skirts"
+    },
+    {
+      "id": "sea-wall-2-0",
+      "zone": "near",
+      "objectId": 12023,
+      "assembly": "Boundary"
+    },
+    {
+      "id": "sea-wall-2-1",
+      "zone": "near",
+      "objectId": 12023,
+      "assembly": "Boundary"
+    },
+    {
+      "id": "chamfer-2",
+      "zone": "near",
+      "objectId": 16046,
+      "assembly": "Boundary"
+    },
+    {
+      "id": "rotor-2",
+      "zone": "near",
+      "objectId": 16042,
+      "assembly": "Rotor"
+    },
+    {
+      "id": "dock-2",
+      "zone": "near",
+      "objectId": 16058,
+      "assembly": "Docks"
+    },
+    {
+      "id": "span-2",
+      "zone": "near",
+      "objectId": 16039,
+      "assembly": "Trusses"
+    },
+    {
+      "id": "crossbox-2",
+      "zone": "near",
+      "objectId": 16058,
+      "assembly": "Bays"
+    },
+    {
+      "id": "outerl-2",
+      "zone": "near",
+      "objectId": 16042,
+      "assembly": "Skirts"
+    },
+    {
+      "id": "outerr-2",
+      "zone": "near",
+      "objectId": 16042,
+      "assembly": "Skirts"
+    },
+    {
+      "id": "sea-wall-3-0",
+      "zone": "near",
+      "objectId": 12023,
+      "assembly": "Boundary"
+    },
+    {
+      "id": "sea-wall-3-1",
+      "zone": "near",
+      "objectId": 12023,
+      "assembly": "Boundary"
+    },
+    {
+      "id": "chamfer-3",
+      "zone": "near",
+      "objectId": 16046,
+      "assembly": "Boundary"
+    },
+    {
+      "id": "rotor-3",
+      "zone": "near",
+      "objectId": 16042,
+      "assembly": "Rotor"
+    },
+    {
+      "id": "dock-3",
+      "zone": "near",
+      "objectId": 16058,
+      "assembly": "Docks"
+    },
+    {
+      "id": "span-3",
+      "zone": "near",
+      "objectId": 16039,
+      "assembly": "Trusses"
+    },
+    {
+      "id": "crossbox-3",
+      "zone": "near",
+      "objectId": 16058,
+      "assembly": "Bays"
+    },
+    {
+      "id": "outerl-3",
+      "zone": "near",
+      "objectId": 16042,
+      "assembly": "Skirts"
+    },
+    {
+      "id": "outerr-3",
+      "zone": "near",
+      "objectId": 16042,
+      "assembly": "Skirts"
+    },
+    {
+      "id": "hub",
+      "zone": "near",
+      "objectId": 16046,
+      "assembly": "Rotor"
+    },
+    {
+      "id": "mark1-0-1",
+      "zone": "near",
+      "objectId": 16042,
+      "assembly": "Landmarks"
+    },
+    {
+      "id": "mark1-1-0",
+      "zone": "near",
+      "objectId": 16042,
+      "assembly": "Landmarks"
+    },
+    {
+      "id": "mark1-2-1",
+      "zone": "near",
+      "objectId": 16042,
+      "assembly": "Landmarks"
+    },
+    {
+      "id": "mark1-3-1",
+      "zone": "near",
+      "objectId": 16042,
+      "assembly": "Landmarks"
+    },
+    {
+      "id": "mark1-4-0",
+      "zone": "near",
+      "objectId": 16042,
+      "assembly": "Landmarks"
+    },
+    {
+      "id": "mark2-0-0",
+      "zone": "near",
+      "objectId": 16042,
+      "assembly": "Landmarks"
+    },
+    {
+      "id": "mark2-1-2",
+      "zone": "near",
+      "objectId": 16042,
+      "assembly": "Landmarks"
+    },
+    {
+      "id": "mark2-2-0",
+      "zone": "near",
+      "objectId": 16042,
+      "assembly": "Landmarks"
+    },
+    {
+      "id": "mark2-3-0",
+      "zone": "near",
+      "objectId": 16042,
+      "assembly": "Landmarks"
+    },
+    {
+      "id": "mark2-4-0",
+      "zone": "near",
+      "objectId": 16042,
+      "assembly": "Landmarks"
+    },
+    {
+      "id": "mark3-0-0",
+      "zone": "near",
+      "objectId": 16042,
+      "assembly": "Landmarks"
+    },
+    {
+      "id": "mark3-1-2",
+      "zone": "near",
+      "objectId": 16042,
+      "assembly": "Landmarks"
+    },
+    {
+      "id": "mark3-2-0",
+      "zone": "near",
+      "objectId": 16042,
+      "assembly": "Landmarks"
+    },
+    {
+      "id": "mark3-3-2",
+      "zone": "near",
+      "objectId": 16042,
+      "assembly": "Landmarks"
+    },
+    {
+      "id": "mark3-4-0",
+      "zone": "near",
+      "objectId": 16042,
+      "assembly": "Landmarks"
+    },
+    {
+      "id": "mark4-0-0",
+      "zone": "near",
+      "objectId": 16042,
+      "assembly": "Landmarks"
+    },
+    {
+      "id": "mark4-0-2",
+      "zone": "near",
+      "objectId": 16042,
+      "assembly": "Landmarks"
+    },
+    {
+      "id": "mark4-1-0",
+      "zone": "near",
+      "objectId": 16042,
+      "assembly": "Landmarks"
+    },
+    {
+      "id": "mark4-1-2",
+      "zone": "near",
+      "objectId": 16042,
+      "assembly": "Landmarks"
+    },
+    {
+      "id": "mark4-2-0",
+      "zone": "near",
+      "objectId": 16042,
+      "assembly": "Landmarks"
+    },
+    {
+      "id": "mark4-3-2",
+      "zone": "near",
+      "objectId": 16042,
+      "assembly": "Landmarks"
+    },
+    {
+      "id": "mark4-4-2",
+      "zone": "near",
+      "objectId": 16042,
+      "assembly": "Landmarks"
+    }
+  ],
+  "coordinate_space": "game-xyz-cm",
+  "approved_road": {}
+}

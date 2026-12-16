@@ -1,0 +1,2060 @@
+{
+  "schema": 2,
+  "pugc_sha256": "5f05195eaa37f149816ce1b2ace20cbf942b7f0c0d4d0a3de152bb0b2b77db6f",
+  "instances": [
+    {
+      "id": "import-0000",
+      "objectId": 9,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0001",
+      "objectId": 1,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0002",
+      "objectId": 3,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0003",
+      "objectId": 3,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0004",
+      "objectId": 1,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0005",
+      "objectId": 20,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0006",
+      "objectId": 12,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0007",
+      "objectId": 12,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0008",
+      "objectId": 16153,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0009",
+      "objectId": 16153,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0010",
+      "objectId": 16153,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0011",
+      "objectId": 16153,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0012",
+      "objectId": 16153,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0013",
+      "objectId": 16153,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0014",
+      "objectId": 2,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0015",
+      "objectId": 11,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0016",
+      "objectId": 18,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0017",
+      "objectId": 8,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0018",
+      "objectId": 12,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0019",
+      "objectId": 3,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0020",
+      "objectId": 11,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0021",
+      "objectId": 18,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0022",
+      "objectId": 12,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0023",
+      "objectId": 3,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0024",
+      "objectId": 8,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0025",
+      "objectId": 9,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0026",
+      "objectId": 18,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0027",
+      "objectId": 11,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0028",
+      "objectId": 12,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0029",
+      "objectId": 3,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0030",
+      "objectId": 8,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0031",
+      "objectId": 18,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0032",
+      "objectId": 11,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0033",
+      "objectId": 12,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0034",
+      "objectId": 3,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0035",
+      "objectId": 8,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0036",
+      "objectId": 18,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0037",
+      "objectId": 11,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0038",
+      "objectId": 12,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0039",
+      "objectId": 3,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0040",
+      "objectId": 8,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0041",
+      "objectId": 18,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0042",
+      "objectId": 11,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0043",
+      "objectId": 12,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0044",
+      "objectId": 3,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0045",
+      "objectId": 8,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0046",
+      "objectId": 16153,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0047",
+      "objectId": 16153,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0048",
+      "objectId": 18,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0049",
+      "objectId": 11,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0050",
+      "objectId": 8,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0051",
+      "objectId": 3,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0052",
+      "objectId": 12,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0053",
+      "objectId": 18,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0054",
+      "objectId": 11,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0055",
+      "objectId": 3,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0056",
+      "objectId": 8,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0057",
+      "objectId": 12,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0058",
+      "objectId": 16153,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0059",
+      "objectId": 18,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0060",
+      "objectId": 11,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0061",
+      "objectId": 3,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0062",
+      "objectId": 8,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0063",
+      "objectId": 12,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0064",
+      "objectId": 16153,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0065",
+      "objectId": 11,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0066",
+      "objectId": 18,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0067",
+      "objectId": 3,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0068",
+      "objectId": 8,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0069",
+      "objectId": 12,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0070",
+      "objectId": 9,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0071",
+      "objectId": 2,
+      "assembly": "Play",
+      "zone": "near"
+    },
+    {
+      "id": "import-0072",
+      "objectId": 16153,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0073",
+      "objectId": 11,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0074",
+      "objectId": 18,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0075",
+      "objectId": 3,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0076",
+      "objectId": 8,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0077",
+      "objectId": 12,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0078",
+      "objectId": 16153,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0079",
+      "objectId": 11,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0080",
+      "objectId": 18,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0081",
+      "objectId": 3,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0082",
+      "objectId": 8,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0083",
+      "objectId": 12,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0084",
+      "objectId": 16153,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0085",
+      "objectId": 18,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0086",
+      "objectId": 11,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0087",
+      "objectId": 8,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0088",
+      "objectId": 3,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0089",
+      "objectId": 12,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0090",
+      "objectId": 16153,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0091",
+      "objectId": 16153,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0092",
+      "objectId": 18,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0093",
+      "objectId": 11,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0094",
+      "objectId": 8,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0095",
+      "objectId": 3,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0096",
+      "objectId": 12,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0097",
+      "objectId": 18,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0098",
+      "objectId": 11,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0099",
+      "objectId": 8,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0100",
+      "objectId": 3,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0101",
+      "objectId": 12,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0102",
+      "objectId": 16153,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0103",
+      "objectId": 18,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0104",
+      "objectId": 11,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0105",
+      "objectId": 3,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0106",
+      "objectId": 8,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0107",
+      "objectId": 12,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0108",
+      "objectId": 16153,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0109",
+      "objectId": 16153,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0110",
+      "objectId": 16153,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0111",
+      "objectId": 18,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0112",
+      "objectId": 11,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0113",
+      "objectId": 3,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0114",
+      "objectId": 8,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0115",
+      "objectId": 12,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0116",
+      "objectId": 11,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0117",
+      "objectId": 11,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0118",
+      "objectId": 18,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0119",
+      "objectId": 3,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0120",
+      "objectId": 8,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0121",
+      "objectId": 12,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0122",
+      "objectId": 18,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0123",
+      "objectId": 11,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0124",
+      "objectId": 3,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0125",
+      "objectId": 8,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "import-0126",
+      "objectId": 12,
+      "assembly": "Sky lobby",
+      "zone": "near"
+    },
+    {
+      "id": "hill-start-1",
+      "objectId": 2,
+      "assembly": "Play",
+      "zone": "near"
+    },
+    {
+      "id": "hill-start-2",
+      "objectId": 2,
+      "assembly": "Play",
+      "zone": "near"
+    },
+    {
+      "id": "hill-start-3",
+      "objectId": 2,
+      "assembly": "Play",
+      "zone": "near"
+    },
+    {
+      "id": "hill-start-4",
+      "objectId": 2,
+      "assembly": "Play",
+      "zone": "near"
+    },
+    {
+      "id": "hill-start-5",
+      "objectId": 2,
+      "assembly": "Play",
+      "zone": "near"
+    },
+    {
+      "id": "hill-start-6",
+      "objectId": 2,
+      "assembly": "Play",
+      "zone": "near"
+    },
+    {
+      "id": "hill-start-7",
+      "objectId": 2,
+      "assembly": "Play",
+      "zone": "near"
+    },
+    {
+      "id": "hill-start-8",
+      "objectId": 2,
+      "assembly": "Play",
+      "zone": "near"
+    },
+    {
+      "id": "hill-start-9",
+      "objectId": 2,
+      "assembly": "Play",
+      "zone": "near"
+    },
+    {
+      "id": "hill-start-10",
+      "objectId": 2,
+      "assembly": "Play",
+      "zone": "near"
+    },
+    {
+      "id": "hill-start-11",
+      "objectId": 2,
+      "assembly": "Play",
+      "zone": "near"
+    },
+    {
+      "id": "hall-floor-0-0",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Deck"
+    },
+    {
+      "id": "hall-floor-0-1",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Deck"
+    },
+    {
+      "id": "hall-floor-0-2",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Deck"
+    },
+    {
+      "id": "hall-floor-0-3",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Deck"
+    },
+    {
+      "id": "hall-floor-1-0",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Deck"
+    },
+    {
+      "id": "hall-floor-1-1",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Deck"
+    },
+    {
+      "id": "hall-floor-1-2",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Deck"
+    },
+    {
+      "id": "hall-floor-1-3",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Deck"
+    },
+    {
+      "id": "hall-floor-2-0",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Deck"
+    },
+    {
+      "id": "hall-floor-2-1",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Deck"
+    },
+    {
+      "id": "hall-floor-2-2",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Deck"
+    },
+    {
+      "id": "hall-floor-2-3",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Deck"
+    },
+    {
+      "id": "hall-floor-3-0",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Deck"
+    },
+    {
+      "id": "hall-floor-3-1",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Deck"
+    },
+    {
+      "id": "hall-floor-3-2",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Deck"
+    },
+    {
+      "id": "hall-floor-3-3",
+      "zone": "near",
+      "objectId": 13001,
+      "assembly": "Deck"
+    },
+    {
+      "id": "hall-side0",
+      "zone": "near",
+      "objectId": 12023,
+      "assembly": "Skywall"
+    },
+    {
+      "id": "hall-side1",
+      "zone": "near",
+      "objectId": 12023,
+      "assembly": "Skywall"
+    },
+    {
+      "id": "hall-side2",
+      "zone": "near",
+      "objectId": 12023,
+      "assembly": "Skywall"
+    },
+    {
+      "id": "hall-side3",
+      "zone": "near",
+      "objectId": 12023,
+      "assembly": "Skywall"
+    },
+    {
+      "id": "perim0-0",
+      "zone": "near",
+      "objectId": 12023,
+      "assembly": "Walls"
+    },
+    {
+      "id": "perim0-1",
+      "zone": "near",
+      "objectId": 12023,
+      "assembly": "Walls"
+    },
+    {
+      "id": "perim0-2",
+      "zone": "near",
+      "objectId": 12023,
+      "assembly": "Walls"
+    },
+    {
+      "id": "perim0-3",
+      "zone": "near",
+      "objectId": 12023,
+      "assembly": "Walls"
+    },
+    {
+      "id": "perim1-0",
+      "zone": "near",
+      "objectId": 12023,
+      "assembly": "Walls"
+    },
+    {
+      "id": "perim1-1",
+      "zone": "near",
+      "objectId": 12023,
+      "assembly": "Walls"
+    },
+    {
+      "id": "perim1-2",
+      "zone": "near",
+      "objectId": 12023,
+      "assembly": "Walls"
+    },
+    {
+      "id": "perim1-3",
+      "zone": "near",
+      "objectId": 12023,
+      "assembly": "Walls"
+    },
+    {
+      "id": "perim2-0",
+      "zone": "near",
+      "objectId": 12023,
+      "assembly": "Walls"
+    },
+    {
+      "id": "perim2-1",
+      "zone": "near",
+      "objectId": 12023,
+      "assembly": "Walls"
+    },
+    {
+      "id": "perim2-2",
+      "zone": "near",
+      "objectId": 12023,
+      "assembly": "Walls"
+    },
+    {
+      "id": "perim2-3",
+      "zone": "near",
+      "objectId": 12023,
+      "assembly": "Walls"
+    },
+    {
+      "id": "perim3-0",
+      "zone": "near",
+      "objectId": 12023,
+      "assembly": "Walls"
+    },
+    {
+      "id": "perim3-1",
+      "zone": "near",
+      "objectId": 12023,
+      "assembly": "Walls"
+    },
+    {
+      "id": "perim3-2",
+      "zone": "near",
+      "objectId": 12023,
+      "assembly": "Walls"
+    },
+    {
+      "id": "perim3-3",
+      "zone": "near",
+      "objectId": 12023,
+      "assembly": "Walls"
+    },
+    {
+      "id": "rockbed-0-0",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Bed"
+    },
+    {
+      "id": "rockbed-0-1",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Bed"
+    },
+    {
+      "id": "rockbed-0-2",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Bed"
+    },
+    {
+      "id": "rockbed-0-3",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Bed"
+    },
+    {
+      "id": "rockbed-0-4",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Bed"
+    },
+    {
+      "id": "rockbed-0-5",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Bed"
+    },
+    {
+      "id": "rockbed-1-0",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Bed"
+    },
+    {
+      "id": "rockbed-1-1",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Bed"
+    },
+    {
+      "id": "rockbed-1-2",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Bed"
+    },
+    {
+      "id": "rockbed-1-3",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Bed"
+    },
+    {
+      "id": "rockbed-1-4",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Bed"
+    },
+    {
+      "id": "rockbed-1-5",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Bed"
+    },
+    {
+      "id": "rockbed-2-0",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Bed"
+    },
+    {
+      "id": "rockbed-2-1",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Bed"
+    },
+    {
+      "id": "rockbed-2-2",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Bed"
+    },
+    {
+      "id": "rockbed-2-3",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Bed"
+    },
+    {
+      "id": "rockbed-2-4",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Bed"
+    },
+    {
+      "id": "rockbed-2-5",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Bed"
+    },
+    {
+      "id": "rockbed-3-0",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Bed"
+    },
+    {
+      "id": "rockbed-3-1",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Bed"
+    },
+    {
+      "id": "rockbed-3-2",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Bed"
+    },
+    {
+      "id": "rockbed-3-3",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Bed"
+    },
+    {
+      "id": "rockbed-3-4",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Bed"
+    },
+    {
+      "id": "rockbed-3-5",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Bed"
+    },
+    {
+      "id": "rockbed-4-0",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Bed"
+    },
+    {
+      "id": "rockbed-4-1",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Bed"
+    },
+    {
+      "id": "rockbed-4-2",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Bed"
+    },
+    {
+      "id": "rockbed-4-3",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Bed"
+    },
+    {
+      "id": "rockbed-4-4",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Bed"
+    },
+    {
+      "id": "rockbed-4-5",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Bed"
+    },
+    {
+      "id": "rockbed-5-0",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Bed"
+    },
+    {
+      "id": "rockbed-5-1",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Bed"
+    },
+    {
+      "id": "rockbed-5-2",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Bed"
+    },
+    {
+      "id": "rockbed-5-3",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Bed"
+    },
+    {
+      "id": "rockbed-5-4",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Bed"
+    },
+    {
+      "id": "rockbed-5-5",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Bed"
+    },
+    {
+      "id": "heights-0",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Summits"
+    },
+    {
+      "id": "heights-1",
+      "zone": "near",
+      "objectId": 15027,
+      "assembly": "Summits"
+    },
+    {
+      "id": "heights-2",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Summits"
+    },
+    {
+      "id": "heights-3",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Summits"
+    },
+    {
+      "id": "heights-4",
+      "zone": "near",
+      "objectId": 15027,
+      "assembly": "Summits"
+    },
+    {
+      "id": "heights-5",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Summits"
+    },
+    {
+      "id": "heights-6",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Summits"
+    },
+    {
+      "id": "heights-7",
+      "zone": "near",
+      "objectId": 15027,
+      "assembly": "Summits"
+    },
+    {
+      "id": "heights-8",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Summits"
+    },
+    {
+      "id": "heights-9",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Summits"
+    },
+    {
+      "id": "heights-10",
+      "zone": "near",
+      "objectId": 15027,
+      "assembly": "Summits"
+    },
+    {
+      "id": "heights-11",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Summits"
+    },
+    {
+      "id": "heights-12",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Summits"
+    },
+    {
+      "id": "heights-13",
+      "zone": "near",
+      "objectId": 15027,
+      "assembly": "Summits"
+    },
+    {
+      "id": "heights-14",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Summits"
+    },
+    {
+      "id": "heights-15",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Summits"
+    },
+    {
+      "id": "heights-16",
+      "zone": "near",
+      "objectId": 15027,
+      "assembly": "Summits"
+    },
+    {
+      "id": "heights-17",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Summits"
+    },
+    {
+      "id": "heights-18",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Summits"
+    },
+    {
+      "id": "heights-19",
+      "zone": "near",
+      "objectId": 15027,
+      "assembly": "Summits"
+    },
+    {
+      "id": "heights-20",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Summits"
+    },
+    {
+      "id": "heights-21",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Summits"
+    },
+    {
+      "id": "heights-22",
+      "zone": "near",
+      "objectId": 15027,
+      "assembly": "Summits"
+    },
+    {
+      "id": "heights-23",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Summits"
+    },
+    {
+      "id": "heights-24",
+      "zone": "near",
+      "objectId": 15026,
+      "assembly": "Summits"
+    },
+    {
+      "id": "wild-0",
+      "zone": "near",
+      "objectId": 15006,
+      "assembly": "Woods"
+    },
+    {
+      "id": "wild-1",
+      "zone": "near",
+      "objectId": 15028,
+      "assembly": "Woods"
+    },
+    {
+      "id": "wild-2",
+      "zone": "near",
+      "objectId": 15008,
+      "assembly": "Woods"
+    },
+    {
+      "id": "wild-3",
+      "zone": "near",
+      "objectId": 15007,
+      "assembly": "Woods"
+    },
+    {
+      "id": "wild-4",
+      "zone": "near",
+      "objectId": 15006,
+      "assembly": "Woods"
+    },
+    {
+      "id": "wild-5",
+      "zone": "near",
+      "objectId": 15038,
+      "assembly": "Woods"
+    },
+    {
+      "id": "wild-6",
+      "zone": "near",
+      "objectId": 15006,
+      "assembly": "Woods"
+    },
+    {
+      "id": "wild-7",
+      "zone": "near",
+      "objectId": 15028,
+      "assembly": "Woods"
+    },
+    {
+      "id": "wild-8",
+      "zone": "near",
+      "objectId": 15008,
+      "assembly": "Woods"
+    },
+    {
+      "id": "wild-9",
+      "zone": "near",
+      "objectId": 15007,
+      "assembly": "Woods"
+    },
+    {
+      "id": "wild-10",
+      "zone": "near",
+      "objectId": 15006,
+      "assembly": "Woods"
+    },
+    {
+      "id": "wild-11",
+      "zone": "near",
+      "objectId": 15038,
+      "assembly": "Woods"
+    },
+    {
+      "id": "wild-12",
+      "zone": "near",
+      "objectId": 15006,
+      "assembly": "Woods"
+    },
+    {
+      "id": "wild-13",
+      "zone": "near",
+      "objectId": 15028,
+      "assembly": "Woods"
+    },
+    {
+      "id": "wild-14",
+      "zone": "near",
+      "objectId": 15008,
+      "assembly": "Woods"
+    },
+    {
+      "id": "wild-15",
+      "zone": "near",
+      "objectId": 15007,
+      "assembly": "Woods"
+    },
+    {
+      "id": "wild-16",
+      "zone": "near",
+      "objectId": 15006,
+      "assembly": "Woods"
+    },
+    {
+      "id": "wild-17",
+      "zone": "near",
+      "objectId": 15038,
+      "assembly": "Woods"
+    },
+    {
+      "id": "wild-18",
+      "zone": "near",
+      "objectId": 15006,
+      "assembly": "Woods"
+    },
+    {
+      "id": "wild-19",
+      "zone": "near",
+      "objectId": 15028,
+      "assembly": "Woods"
+    },
+    {
+      "id": "wild-20",
+      "zone": "near",
+      "objectId": 15008,
+      "assembly": "Woods"
+    },
+    {
+      "id": "wild-21",
+      "zone": "near",
+      "objectId": 15007,
+      "assembly": "Woods"
+    },
+    {
+      "id": "wild-22",
+      "zone": "near",
+      "objectId": 15006,
+      "assembly": "Woods"
+    },
+    {
+      "id": "wild-23",
+      "zone": "near",
+      "objectId": 15038,
+      "assembly": "Woods"
+    },
+    {
+      "id": "wild-24",
+      "zone": "near",
+      "objectId": 15006,
+      "assembly": "Woods"
+    },
+    {
+      "id": "wild-25",
+      "zone": "near",
+      "objectId": 15028,
+      "assembly": "Woods"
+    },
+    {
+      "id": "wild-26",
+      "zone": "near",
+      "objectId": 15008,
+      "assembly": "Woods"
+    },
+    {
+      "id": "wild-27",
+      "zone": "near",
+      "objectId": 15007,
+      "assembly": "Woods"
+    },
+    {
+      "id": "wild-28",
+      "zone": "near",
+      "objectId": 15006,
+      "assembly": "Woods"
+    },
+    {
+      "id": "wild-29",
+      "zone": "near",
+      "objectId": 15038,
+      "assembly": "Woods"
+    },
+    {
+      "id": "wild-30",
+      "zone": "near",
+      "objectId": 15006,
+      "assembly": "Woods"
+    },
+    {
+      "id": "wild-31",
+      "zone": "near",
+      "objectId": 15028,
+      "assembly": "Woods"
+    },
+    {
+      "id": "wild-32",
+      "zone": "near",
+      "objectId": 15008,
+      "assembly": "Woods"
+    },
+    {
+      "id": "wild-33",
+      "zone": "near",
+      "objectId": 15007,
+      "assembly": "Woods"
+    },
+    {
+      "id": "wild-34",
+      "zone": "near",
+      "objectId": 15006,
+      "assembly": "Woods"
+    },
+    {
+      "id": "wild-35",
+      "zone": "near",
+      "objectId": 15038,
+      "assembly": "Woods"
+    },
+    {
+      "id": "wild-36",
+      "zone": "near",
+      "objectId": 15006,
+      "assembly": "Woods"
+    },
+    {
+      "id": "wild-37",
+      "zone": "near",
+      "objectId": 15028,
+      "assembly": "Woods"
+    },
+    {
+      "id": "wild-38",
+      "zone": "near",
+      "objectId": 15008,
+      "assembly": "Woods"
+    },
+    {
+      "id": "wild-39",
+      "zone": "near",
+      "objectId": 15007,
+      "assembly": "Woods"
+    },
+    {
+      "id": "wild-40",
+      "zone": "near",
+      "objectId": 15006,
+      "assembly": "Woods"
+    },
+    {
+      "id": "wild-41",
+      "zone": "near",
+      "objectId": 15038,
+      "assembly": "Woods"
+    },
+    {
+      "id": "wild-42",
+      "zone": "near",
+      "objectId": 15006,
+      "assembly": "Woods"
+    },
+    {
+      "id": "wild-43",
+      "zone": "near",
+      "objectId": 15028,
+      "assembly": "Woods"
+    },
+    {
+      "id": "wild-44",
+      "zone": "near",
+      "objectId": 15008,
+      "assembly": "Woods"
+    },
+    {
+      "id": "wild-45",
+      "zone": "near",
+      "objectId": 15007,
+      "assembly": "Woods"
+    },
+    {
+      "id": "wild-46",
+      "zone": "near",
+      "objectId": 15013,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-47",
+      "zone": "near",
+      "objectId": 15012,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-48",
+      "zone": "near",
+      "objectId": 15025,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-49",
+      "zone": "near",
+      "objectId": 15011,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-50",
+      "zone": "near",
+      "objectId": 15013,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-51",
+      "zone": "near",
+      "objectId": 15013,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-52",
+      "zone": "near",
+      "objectId": 15012,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-53",
+      "zone": "near",
+      "objectId": 15025,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-54",
+      "zone": "near",
+      "objectId": 15011,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-55",
+      "zone": "near",
+      "objectId": 15013,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-56",
+      "zone": "near",
+      "objectId": 15013,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-57",
+      "zone": "near",
+      "objectId": 15012,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-58",
+      "zone": "near",
+      "objectId": 15025,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-59",
+      "zone": "near",
+      "objectId": 15011,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-60",
+      "zone": "near",
+      "objectId": 15013,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-61",
+      "zone": "near",
+      "objectId": 15013,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-62",
+      "zone": "near",
+      "objectId": 15012,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-63",
+      "zone": "near",
+      "objectId": 15025,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-64",
+      "zone": "near",
+      "objectId": 15011,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-65",
+      "zone": "near",
+      "objectId": 15013,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-66",
+      "zone": "near",
+      "objectId": 15013,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-67",
+      "zone": "near",
+      "objectId": 15012,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-68",
+      "zone": "near",
+      "objectId": 15025,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-69",
+      "zone": "near",
+      "objectId": 15011,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-70",
+      "zone": "near",
+      "objectId": 15013,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-71",
+      "zone": "near",
+      "objectId": 15013,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-72",
+      "zone": "near",
+      "objectId": 15012,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-73",
+      "zone": "near",
+      "objectId": 15025,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-74",
+      "zone": "near",
+      "objectId": 15011,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-75",
+      "zone": "near",
+      "objectId": 15013,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-76",
+      "zone": "near",
+      "objectId": 15013,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-77",
+      "zone": "near",
+      "objectId": 15012,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-78",
+      "zone": "near",
+      "objectId": 15025,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-79",
+      "zone": "near",
+      "objectId": 15011,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-80",
+      "zone": "near",
+      "objectId": 15013,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-81",
+      "zone": "near",
+      "objectId": 15013,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-82",
+      "zone": "near",
+      "objectId": 15012,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-83",
+      "zone": "near",
+      "objectId": 15025,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-84",
+      "zone": "near",
+      "objectId": 15011,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-85",
+      "zone": "near",
+      "objectId": 15013,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-86",
+      "zone": "near",
+      "objectId": 15013,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-87",
+      "zone": "near",
+      "objectId": 15012,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-88",
+      "zone": "near",
+      "objectId": 15025,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-89",
+      "zone": "near",
+      "objectId": 15011,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-90",
+      "zone": "near",
+      "objectId": 15013,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-91",
+      "zone": "near",
+      "objectId": 15013,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-92",
+      "zone": "near",
+      "objectId": 15012,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-93",
+      "zone": "near",
+      "objectId": 15025,
+      "assembly": "Stones"
+    },
+    {
+      "id": "wild-94",
+      "zone": "near",
+      "objectId": 15011,
+      "assembly": "Stones"
+    },
+    {
+      "id": "pier0",
+      "zone": "near",
+      "objectId": 16042,
+      "assembly": "Footings"
+    },
+    {
+      "id": "hut0",
+      "zone": "near",
+      "objectId": 10038,
+      "assembly": "Outhouses"
+    },
+    {
+      "id": "pier1",
+      "zone": "near",
+      "objectId": 16042,
+      "assembly": "Footings"
+    },
+    {
+      "id": "hut1",
+      "zone": "near",
+      "objectId": 10038,
+      "assembly": "Outhouses"
+    },
+    {
+      "id": "pier2",
+      "zone": "near",
+      "objectId": 16042,
+      "assembly": "Footings"
+    },
+    {
+      "id": "hut2",
+      "zone": "near",
+      "objectId": 10038,
+      "assembly": "Outhouses"
+    },
+    {
+      "id": "pier3",
+      "zone": "near",
+      "objectId": 16042,
+      "assembly": "Footings"
+    },
+    {
+      "id": "hut3",
+      "zone": "near",
+      "objectId": 10038,
+      "assembly": "Outhouses"
+    },
+    {
+      "id": "pier4",
+      "zone": "near",
+      "objectId": 16042,
+      "assembly": "Footings"
+    },
+    {
+      "id": "hut4",
+      "zone": "near",
+      "objectId": 10038,
+      "assembly": "Outhouses"
+    },
+    {
+      "id": "pier5",
+      "zone": "near",
+      "objectId": 16042,
+      "assembly": "Footings"
+    },
+    {
+      "id": "hut5",
+      "zone": "near",
+      "objectId": 10038,
+      "assembly": "Outhouses"
+    }
+  ],
+  "coordinate_space": "game-xyz-cm",
+  "approved_road": {}
+}
