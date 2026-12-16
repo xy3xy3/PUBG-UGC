@@ -1,0 +1,1892 @@
+{
+  "schema": 2,
+  "coordinate_space": "game-xyz-cm",
+  "pugc_sha256": "aa60126f5d4c382c3f124aab0e86b3a54bd652d7825c363f1be7a7bdc44d03f2",
+  "instances": [
+    {
+      "id": "map-0000",
+      "objectId": 9,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0001",
+      "objectId": 1,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0002",
+      "objectId": 3,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0003",
+      "objectId": 3,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0004",
+      "objectId": 1,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0005",
+      "objectId": 20,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0006",
+      "objectId": 12,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0007",
+      "objectId": 12,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0008",
+      "objectId": 16153,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0009",
+      "objectId": 16153,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0010",
+      "objectId": 16153,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0011",
+      "objectId": 16153,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0012",
+      "objectId": 16153,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0013",
+      "objectId": 16153,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0014",
+      "objectId": 2,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0015",
+      "objectId": 11,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0016",
+      "objectId": 18,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0017",
+      "objectId": 8,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0018",
+      "objectId": 12,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0019",
+      "objectId": 3,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0020",
+      "objectId": 11,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0021",
+      "objectId": 18,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0022",
+      "objectId": 12,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0023",
+      "objectId": 3,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0024",
+      "objectId": 8,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0025",
+      "objectId": 9,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0026",
+      "objectId": 18,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0027",
+      "objectId": 11,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0028",
+      "objectId": 12,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0029",
+      "objectId": 3,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0030",
+      "objectId": 8,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0031",
+      "objectId": 18,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0032",
+      "objectId": 11,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0033",
+      "objectId": 12,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0034",
+      "objectId": 3,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0035",
+      "objectId": 8,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0036",
+      "objectId": 18,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0037",
+      "objectId": 11,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0038",
+      "objectId": 12,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0039",
+      "objectId": 3,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0040",
+      "objectId": 8,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0041",
+      "objectId": 18,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0042",
+      "objectId": 11,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0043",
+      "objectId": 12,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0044",
+      "objectId": 3,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0045",
+      "objectId": 8,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0046",
+      "objectId": 16153,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0047",
+      "objectId": 16153,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0048",
+      "objectId": 18,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0049",
+      "objectId": 11,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0050",
+      "objectId": 8,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0051",
+      "objectId": 3,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0052",
+      "objectId": 12,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0053",
+      "objectId": 18,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0054",
+      "objectId": 11,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0055",
+      "objectId": 3,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0056",
+      "objectId": 8,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0057",
+      "objectId": 12,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0058",
+      "objectId": 16153,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0059",
+      "objectId": 18,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0060",
+      "objectId": 11,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0061",
+      "objectId": 3,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0062",
+      "objectId": 8,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0063",
+      "objectId": 12,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0064",
+      "objectId": 16153,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0065",
+      "objectId": 11,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0066",
+      "objectId": 18,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0067",
+      "objectId": 3,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0068",
+      "objectId": 8,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0069",
+      "objectId": 12,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0070",
+      "objectId": 9,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0071",
+      "objectId": 16153,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0072",
+      "objectId": 11,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0073",
+      "objectId": 18,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0074",
+      "objectId": 3,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0075",
+      "objectId": 8,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0076",
+      "objectId": 12,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0077",
+      "objectId": 16153,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0078",
+      "objectId": 11,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0079",
+      "objectId": 18,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0080",
+      "objectId": 3,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0081",
+      "objectId": 8,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0082",
+      "objectId": 12,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0083",
+      "objectId": 16153,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0084",
+      "objectId": 18,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0085",
+      "objectId": 11,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0086",
+      "objectId": 8,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0087",
+      "objectId": 3,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0088",
+      "objectId": 12,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0089",
+      "objectId": 16153,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0090",
+      "objectId": 16153,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0091",
+      "objectId": 18,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0092",
+      "objectId": 11,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0093",
+      "objectId": 8,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0094",
+      "objectId": 3,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0095",
+      "objectId": 12,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0096",
+      "objectId": 18,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0097",
+      "objectId": 11,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0098",
+      "objectId": 8,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0099",
+      "objectId": 3,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0100",
+      "objectId": 12,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0101",
+      "objectId": 16153,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0102",
+      "objectId": 18,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0103",
+      "objectId": 11,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0104",
+      "objectId": 3,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0105",
+      "objectId": 8,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0106",
+      "objectId": 12,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0107",
+      "objectId": 16153,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0108",
+      "objectId": 16153,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0109",
+      "objectId": 16153,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0110",
+      "objectId": 18,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0111",
+      "objectId": 11,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0112",
+      "objectId": 3,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0113",
+      "objectId": 8,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0114",
+      "objectId": 12,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0115",
+      "objectId": 11,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0116",
+      "objectId": 11,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0117",
+      "objectId": 18,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0118",
+      "objectId": 3,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0119",
+      "objectId": 8,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0120",
+      "objectId": 12,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0121",
+      "objectId": 18,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0122",
+      "objectId": 11,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0123",
+      "objectId": 3,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0124",
+      "objectId": 8,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0125",
+      "objectId": 12,
+      "assembly": "Slot 1 and lobby",
+      "zone": "near"
+    },
+    {
+      "id": "map-0126",
+      "objectId": 16153,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0127",
+      "objectId": 16153,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0128",
+      "objectId": 16153,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0129",
+      "objectId": 16153,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0130",
+      "objectId": 16153,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0131",
+      "objectId": 16153,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0132",
+      "objectId": 16153,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0133",
+      "objectId": 16153,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0134",
+      "objectId": 16153,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0135",
+      "objectId": 16153,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0136",
+      "objectId": 16153,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0137",
+      "objectId": 16153,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0138",
+      "objectId": 16153,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0139",
+      "objectId": 16153,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0140",
+      "objectId": 16153,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0141",
+      "objectId": 16153,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0142",
+      "objectId": 16153,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0143",
+      "objectId": 16153,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0144",
+      "objectId": 16153,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0145",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "map-0146",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "map-0147",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "map-0148",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "map-0149",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "map-0150",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "map-0151",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "map-0152",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "map-0153",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "map-0154",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "map-0155",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "map-0156",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "map-0157",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "map-0158",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "map-0159",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "map-0160",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "map-0161",
+      "objectId": 12023,
+      "assembly": "Sky railing",
+      "zone": "near"
+    },
+    {
+      "id": "map-0162",
+      "objectId": 12023,
+      "assembly": "Sky railing",
+      "zone": "near"
+    },
+    {
+      "id": "map-0163",
+      "objectId": 12023,
+      "assembly": "Sky railing",
+      "zone": "near"
+    },
+    {
+      "id": "map-0164",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "map-0165",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "map-0166",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "map-0167",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "map-0168",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "map-0169",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "map-0170",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "map-0171",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "map-0172",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "map-0173",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "map-0174",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "map-0175",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "map-0176",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "map-0177",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "map-0178",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "map-0179",
+      "objectId": 13001,
+      "assembly": "Sky floor",
+      "zone": "near"
+    },
+    {
+      "id": "map-0180",
+      "objectId": 12023,
+      "assembly": "Sky railing",
+      "zone": "near"
+    },
+    {
+      "id": "map-0181",
+      "objectId": 12023,
+      "assembly": "Sky railing",
+      "zone": "near"
+    },
+    {
+      "id": "map-0182",
+      "objectId": 12023,
+      "assembly": "Sky railing",
+      "zone": "near"
+    },
+    {
+      "id": "map-0183",
+      "objectId": 18,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0184",
+      "objectId": 8,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0185",
+      "objectId": 3,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0186",
+      "objectId": 12,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0187",
+      "objectId": 11,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0188",
+      "objectId": 18,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0189",
+      "objectId": 8,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0190",
+      "objectId": 3,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0191",
+      "objectId": 12,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0192",
+      "objectId": 11,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0193",
+      "objectId": 18,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0194",
+      "objectId": 8,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0195",
+      "objectId": 3,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0196",
+      "objectId": 12,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0197",
+      "objectId": 11,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0198",
+      "objectId": 18,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0199",
+      "objectId": 8,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0200",
+      "objectId": 3,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0201",
+      "objectId": 12,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0202",
+      "objectId": 11,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0203",
+      "objectId": 18,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0204",
+      "objectId": 8,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0205",
+      "objectId": 3,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0206",
+      "objectId": 12,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0207",
+      "objectId": 11,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0208",
+      "objectId": 18,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0209",
+      "objectId": 8,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0210",
+      "objectId": 3,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0211",
+      "objectId": 12,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0212",
+      "objectId": 11,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0213",
+      "objectId": 18,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0214",
+      "objectId": 8,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0215",
+      "objectId": 3,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0216",
+      "objectId": 12,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0217",
+      "objectId": 11,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0218",
+      "objectId": 18,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0219",
+      "objectId": 8,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0220",
+      "objectId": 3,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0221",
+      "objectId": 12,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0222",
+      "objectId": 11,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0223",
+      "objectId": 18,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0224",
+      "objectId": 8,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0225",
+      "objectId": 3,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0226",
+      "objectId": 12,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0227",
+      "objectId": 11,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0228",
+      "objectId": 18,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0229",
+      "objectId": 8,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0230",
+      "objectId": 3,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0231",
+      "objectId": 12,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0232",
+      "objectId": 11,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0233",
+      "objectId": 18,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0234",
+      "objectId": 8,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0235",
+      "objectId": 3,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0236",
+      "objectId": 12,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0237",
+      "objectId": 11,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0238",
+      "objectId": 18,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0239",
+      "objectId": 8,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0240",
+      "objectId": 3,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0241",
+      "objectId": 12,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0242",
+      "objectId": 11,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0243",
+      "objectId": 18,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0244",
+      "objectId": 8,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0245",
+      "objectId": 3,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0246",
+      "objectId": 12,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0247",
+      "objectId": 11,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0248",
+      "objectId": 18,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0249",
+      "objectId": 8,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0250",
+      "objectId": 3,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0251",
+      "objectId": 12,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0252",
+      "objectId": 11,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0253",
+      "objectId": 18,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0254",
+      "objectId": 8,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0255",
+      "objectId": 3,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0256",
+      "objectId": 12,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0257",
+      "objectId": 11,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0258",
+      "objectId": 18,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0259",
+      "objectId": 8,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0260",
+      "objectId": 3,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0261",
+      "objectId": 12,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0262",
+      "objectId": 11,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0263",
+      "objectId": 18,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0264",
+      "objectId": 8,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0265",
+      "objectId": 3,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0266",
+      "objectId": 12,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0267",
+      "objectId": 11,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0268",
+      "objectId": 18,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0269",
+      "objectId": 8,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0270",
+      "objectId": 3,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0271",
+      "objectId": 12,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0272",
+      "objectId": 11,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0273",
+      "objectId": 18,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0274",
+      "objectId": 8,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0275",
+      "objectId": 3,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0276",
+      "objectId": 12,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0277",
+      "objectId": 11,
+      "assembly": "Slot 2",
+      "zone": "near"
+    },
+    {
+      "id": "map-0278",
+      "objectId": 2,
+      "assembly": "Ground and round devices",
+      "zone": "near"
+    },
+    {
+      "id": "map-0279",
+      "objectId": 2,
+      "assembly": "Ground and round devices",
+      "zone": "near"
+    },
+    {
+      "id": "map-0280",
+      "objectId": 2,
+      "assembly": "Ground and round devices",
+      "zone": "near"
+    },
+    {
+      "id": "map-0281",
+      "objectId": 2,
+      "assembly": "Ground and round devices",
+      "zone": "near"
+    },
+    {
+      "id": "map-0282",
+      "objectId": 2,
+      "assembly": "Ground and round devices",
+      "zone": "near"
+    },
+    {
+      "id": "map-0283",
+      "objectId": 2,
+      "assembly": "Ground and round devices",
+      "zone": "near"
+    },
+    {
+      "id": "map-0284",
+      "objectId": 2,
+      "assembly": "Ground and round devices",
+      "zone": "near"
+    },
+    {
+      "id": "map-0285",
+      "objectId": 2,
+      "assembly": "Ground and round devices",
+      "zone": "near"
+    },
+    {
+      "id": "map-0286",
+      "objectId": 2,
+      "assembly": "Ground and round devices",
+      "zone": "near"
+    },
+    {
+      "id": "map-0287",
+      "objectId": 2,
+      "assembly": "Ground and round devices",
+      "zone": "near"
+    },
+    {
+      "id": "map-0288",
+      "objectId": 2,
+      "assembly": "Ground and round devices",
+      "zone": "near"
+    },
+    {
+      "id": "map-0289",
+      "objectId": 2,
+      "assembly": "Ground and round devices",
+      "zone": "near"
+    },
+    {
+      "id": "map-0290",
+      "objectId": 13001,
+      "assembly": "Ground and round devices",
+      "zone": "near"
+    },
+    {
+      "id": "map-0291",
+      "objectId": 13001,
+      "assembly": "Ground and round devices",
+      "zone": "near"
+    },
+    {
+      "id": "map-0292",
+      "objectId": 13001,
+      "assembly": "Ground and round devices",
+      "zone": "near"
+    },
+    {
+      "id": "map-0293",
+      "objectId": 13001,
+      "assembly": "Ground and round devices",
+      "zone": "near"
+    },
+    {
+      "id": "map-0294",
+      "objectId": 13001,
+      "assembly": "Ground and round devices",
+      "zone": "near"
+    },
+    {
+      "id": "map-0295",
+      "objectId": 13001,
+      "assembly": "Ground and round devices",
+      "zone": "near"
+    },
+    {
+      "id": "map-0296",
+      "objectId": 13001,
+      "assembly": "Ground and round devices",
+      "zone": "near"
+    },
+    {
+      "id": "map-0297",
+      "objectId": 13001,
+      "assembly": "Ground and round devices",
+      "zone": "near"
+    },
+    {
+      "id": "map-0298",
+      "objectId": 13001,
+      "assembly": "Ground and round devices",
+      "zone": "near"
+    },
+    {
+      "id": "map-0299",
+      "objectId": 13001,
+      "assembly": "Ground and round devices",
+      "zone": "near"
+    },
+    {
+      "id": "map-0300",
+      "objectId": 13001,
+      "assembly": "Ground and round devices",
+      "zone": "near"
+    },
+    {
+      "id": "map-0301",
+      "objectId": 13001,
+      "assembly": "Ground and round devices",
+      "zone": "near"
+    },
+    {
+      "id": "map-0302",
+      "objectId": 13001,
+      "assembly": "Ground and round devices",
+      "zone": "near"
+    },
+    {
+      "id": "map-0303",
+      "objectId": 13001,
+      "assembly": "Ground and round devices",
+      "zone": "near"
+    },
+    {
+      "id": "map-0304",
+      "objectId": 13001,
+      "assembly": "Ground and round devices",
+      "zone": "near"
+    },
+    {
+      "id": "map-0305",
+      "objectId": 13001,
+      "assembly": "Ground and round devices",
+      "zone": "near"
+    },
+    {
+      "id": "map-0306",
+      "objectId": 12023,
+      "assembly": "Ground and round devices",
+      "zone": "near"
+    },
+    {
+      "id": "map-0307",
+      "objectId": 12023,
+      "assembly": "Ground and round devices",
+      "zone": "near"
+    },
+    {
+      "id": "map-0308",
+      "objectId": 12023,
+      "assembly": "Ground and round devices",
+      "zone": "near"
+    },
+    {
+      "id": "map-0309",
+      "objectId": 12023,
+      "assembly": "Ground and round devices",
+      "zone": "near"
+    },
+    {
+      "id": "map-0310",
+      "objectId": 12023,
+      "assembly": "Ground and round devices",
+      "zone": "near"
+    },
+    {
+      "id": "map-0311",
+      "objectId": 12023,
+      "assembly": "Ground and round devices",
+      "zone": "near"
+    },
+    {
+      "id": "map-0312",
+      "objectId": 12023,
+      "assembly": "Ground and round devices",
+      "zone": "near"
+    },
+    {
+      "id": "map-0313",
+      "objectId": 12023,
+      "assembly": "Ground and round devices",
+      "zone": "near"
+    }
+  ],
+  "approved_road": {}
+}
