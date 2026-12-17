@@ -22,6 +22,29 @@ def _prop(oid, x, y, dz=0, yaw=0, scale=(1, 1, 1), pitch=0):
     })
 
 
+def _mid_cover():
+    """Two walk-through arcades and two open-front shelters, rotated as pairs."""
+    for sign in (1, -1):
+        yaw = 0 if sign == 1 else 180
+        # No floor: the original continuous incline runs right through the
+        # arcade. Opposite L-shaped brick returns offset the two entrances,
+        # leaving >2.3 m at each end and the other half of the ramp open.
+        for x, y, angle, length in (
+            (-1320, 455, -90, .49), (-1110, 463, 180, .40),
+            (-800, -55, 90, .49), (-1010, -63, 0, .40),
+        ):
+            yield _prop(12060, sign*x, sign*y, 249, yaw+angle, (length, 1, 1))
+        # Posts sit just inside the slope at two different elevations. All
+        # four corners meet the flat canopy, 2.64 m clear at the uphill lip.
+        for x, y, base, height in ((-1300, -50, 33, 1.23), (-820, 450, 129, .92)):
+            yield _prop(12088, sign*x, sign*y, base, yaw, (.90, .90, height))
+        yield _prop(FLOOR, -1350*sign, 490*sign, 410, yaw, (.58, .58, .70))
+
+        # The shelter has an off-centre pivot and opens toward local +Y.
+        # Face downhill on the opposite shoulder, clear of the arch itself.
+        yield _prop(16131, -412*sign, -390*sign, 200, yaw+90, (1, .85, 1))
+
+
 def _court():
     # #13001 origin is the bottom-left (min X, max Y, min Z) corner.
     for x in range(-HALF, HALF, 1000):
@@ -70,6 +93,8 @@ def _court():
             (16035, -1370, -780, 0, 7, (.81,.68,1)),
         ]:
             yield _prop(oid, sign*x, sign*y, z, angle+yaw, size)
+
+    yield from _mid_cover()
 
 
 def apply_arena(game):

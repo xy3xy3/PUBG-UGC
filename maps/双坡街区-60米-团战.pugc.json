@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "coordinate_space": "game-xyz-cm",
-  "pugc_sha256": "01acaa72b877d63c7c8367bbbd222b967e124b623ef3613c7ed6dacb7962719a",
+  "pugc_sha256": "a83b25a23aff9c4417e94eb43cf9c48c6231bcabdcc46a5952ebceeb6d7a5e68",
   "instances": [
     {
       "id": "tdm60-0000",
@@ -2196,6 +2196,102 @@
     {
       "id": "tdm60-0365",
       "objectId": 16035,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0366",
+      "objectId": 12060,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0367",
+      "objectId": 12060,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0368",
+      "objectId": 12060,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0369",
+      "objectId": 12060,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0370",
+      "objectId": 12088,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0371",
+      "objectId": 12088,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0372",
+      "objectId": 13001,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0373",
+      "objectId": 16131,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0374",
+      "objectId": 12060,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0375",
+      "objectId": 12060,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0376",
+      "objectId": 12060,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0377",
+      "objectId": 12060,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0378",
+      "objectId": 12088,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0379",
+      "objectId": 12088,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0380",
+      "objectId": 13001,
+      "assembly": "60 m ground arena",
+      "zone": "near"
+    },
+    {
+      "id": "tdm60-0381",
+      "objectId": 16131,
       "assembly": "60 m ground arena",
       "zone": "near"
     }
