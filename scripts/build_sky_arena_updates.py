@@ -47,6 +47,40 @@ def use_lobby(target, donor):
     return target
 
 
+
+# Partition the retained, floor-verified spawn positions by opposite X sides.
+# These two named layouts use different native indices for their western side.
+HILL_WEST = {
+    H70: frozenset((2, 3, 5, 8, 9, 11)),
+    H100: frozenset((2, 3, 9, 10, 11, 12)),
+}
+
+
+def separate_hill_spawns(game, name):
+    """Use the team-target schema from the native two-team 60m arena."""
+    rules = game["gameRuleData"]
+    assert rules["teamSize"] == 2 and rules["squadSize"] == 4
+    assert rules["respawnBuffEnabled"] and rules["respawnInvincibleDuration"] == 3
+    west = HILL_WEST[name]
+    ground = [o for o in game["objects"] if o["objectId"] == 2 and
+              o["deviceIndex"] >= 0 and not sky(o)]
+    assert {o["deviceIndex"] for o in ground} == set(range(2, 14)) and len(ground) == 12
+    assert max(o["spawnTransform"]["translation"]["x"] for o in ground
+               if o["deviceIndex"] in west) < min(o["spawnTransform"]["translation"]["x"]
+                                                  for o in ground if o["deviceIndex"] not in west)
+    count = Counter()
+    for o in ground:
+        cfg = properties(o)
+        assert cfg["applyTarget"]["targetType"] == "AllPlayers"
+        assert cfg["enemyDetectionSize"] == 1500 and cfg["activationRoundPhase"] == "None"
+        team = 1 if o["deviceIndex"] in west else 2
+        cfg["applyTarget"].update(targetType="SelectedParty", teamId=team)
+        o["devicePropertyData"] = json.dumps(cfg, ensure_ascii=False, separators=(",", ":"))
+        count[team] += 1
+    assert count == {1: 6, 2: 6}
+    rules["respawnInvincibleDuration"] = 4
+
+
 def check_bank(game):
     objects = {(o["objectId"], o["deviceIndex"]): o for o in game["objects"]
                if o["deviceIndex"] >= 0}
@@ -117,6 +151,7 @@ def run(out, check):
         if name == H70:
             expand_hill(game)
         if name != N60:
+            separate_hill_spawns(game, name)
             game["creatorData"].update(name=name,
                 description=f"{70 if name == H70 else 100} 米山地对练，空中双槽选枪，地面正常移速。")
         apply_sky_speed(game)

@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "coordinate_space": "game-xyz-cm",
-  "pugc_sha256": "0b5341a449839621d3ea6d6ae82025ff0df3cc6b6178f3fbe7563efa60b917eb",
+  "pugc_sha256": "b047e8b5375241ccff46560c4b1d6b527b4ba957bf8dc4265c3b283a4b5033b0",
   "instances": [
     {
       "id": "sky-arena-0000",
