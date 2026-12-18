@@ -4,7 +4,7 @@ import sys
 from pathlib import Path
 
 from build_sky_arena_updates import (
-    DONOR, H50, H70, H100, N60, ROOT, check_bank, check_export, sky, source,
+    DONOR, H50, H70, H100, HILL_TEAM_SLOTS, N60, ROOT, check_bank, check_export, sky, source,
 )
 
 
@@ -21,7 +21,10 @@ def validate_outputs(out):
         check_export(game)
         check_bank(game)
         for field in ("roundRuleData", "characterRuleData", "gameRuleData", "userSelectableData"):
-            assert game[field] == previous[field], (name, field)
+            expected = previous[field].copy()
+            if field == "gameRuleData" and name != N60:
+                expected.update(teamSize=HILL_TEAM_SLOTS, respawnInvincibleDuration=4)
+            assert game[field] == expected, (name, field)
         assert [o for o in game["objects"] if sky(o)][:len(baseline_lobby)] == baseline_lobby
         ground = [o for o in game["objects"] if not sky(o)]
         prior_ground = [o for o in previous["objects"] if not sky(o)]
@@ -30,6 +33,13 @@ def validate_outputs(out):
         else:
             assert len(ground) > len(prior_ground)
             assert len([o for o in ground if o["objectId"] == 2]) == 12
+        if name != N60:
+            shared = [json.loads(o["devicePropertyData"]) for o in ground if o["objectId"] == 2]
+            assert len(shared) == 12 and all(
+                x["applyTarget"]["targetType"] == "AllPlayers" and x["bBaseSpawner"]
+                and x["enemyDetectionSize"] == 1500 and x["activationRoundPhase"] == "None"
+                for x in shared
+            )
         objs = {(o["objectId"], o["deviceIndex"]): o for o in game["objects"]}
         by_source = {}
         for row in game["deviceEventList"]:
@@ -63,7 +73,7 @@ def validate_outputs(out):
             values = [s for k,t in by_source.items() if k[0] == 6 and k[2] == event for s in speeds(t)]
             assert len(values)==1 and values[0]["speedScalePercent"] == expected
             assert values[0]["targetInfo"]["targetType"] == "ActivatingPlayer"
-        print(f"{name}: original rules, lobby, complete payloads, 12 ground reset routes, entry/exit passed")
+        print(f"{name}: expected rules, lobby, complete payloads, 12 ground reset routes, entry/exit passed")
 
 
 if __name__ == "__main__":
