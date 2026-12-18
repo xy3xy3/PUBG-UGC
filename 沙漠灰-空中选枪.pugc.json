@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "coordinate_space": "game-xyz-cm",
-  "pugc_sha256": "f48008e12e217cf9f7d6ee139e0a06f92ee6c867ed53ea20366ecbdf9605c0b2",
+  "pugc_sha256": "93a0cb4fd168912914afa58a7654e512469031f8e02f6f7f93f7ea45d33cdb35",
   "instances": [
     {
       "id": "desert-0000",
@@ -4328,6 +4328,102 @@
       "objectId": 20,
       "zone": "near",
       "assembly": "Sky loadout"
+    },
+    {
+      "id": "desert-0721",
+      "objectId": 33,
+      "zone": "near",
+      "assembly": "Respawn signals"
+    },
+    {
+      "id": "desert-0722",
+      "objectId": 10,
+      "zone": "near",
+      "assembly": "Respawn signals"
+    },
+    {
+      "id": "desert-0723",
+      "objectId": 33,
+      "zone": "near",
+      "assembly": "Respawn signals"
+    },
+    {
+      "id": "desert-0724",
+      "objectId": 10,
+      "zone": "near",
+      "assembly": "Respawn signals"
+    },
+    {
+      "id": "desert-0725",
+      "objectId": 33,
+      "zone": "near",
+      "assembly": "Respawn signals"
+    },
+    {
+      "id": "desert-0726",
+      "objectId": 10,
+      "zone": "near",
+      "assembly": "Respawn signals"
+    },
+    {
+      "id": "desert-0727",
+      "objectId": 33,
+      "zone": "near",
+      "assembly": "Respawn signals"
+    },
+    {
+      "id": "desert-0728",
+      "objectId": 10,
+      "zone": "near",
+      "assembly": "Respawn signals"
+    },
+    {
+      "id": "desert-0729",
+      "objectId": 33,
+      "zone": "near",
+      "assembly": "Respawn signals"
+    },
+    {
+      "id": "desert-0730",
+      "objectId": 10,
+      "zone": "near",
+      "assembly": "Respawn signals"
+    },
+    {
+      "id": "desert-0731",
+      "objectId": 33,
+      "zone": "near",
+      "assembly": "Respawn signals"
+    },
+    {
+      "id": "desert-0732",
+      "objectId": 10,
+      "zone": "near",
+      "assembly": "Respawn signals"
+    },
+    {
+      "id": "desert-0733",
+      "objectId": 33,
+      "zone": "near",
+      "assembly": "Respawn signals"
+    },
+    {
+      "id": "desert-0734",
+      "objectId": 10,
+      "zone": "near",
+      "assembly": "Respawn signals"
+    },
+    {
+      "id": "desert-0735",
+      "objectId": 33,
+      "zone": "near",
+      "assembly": "Respawn signals"
+    },
+    {
+      "id": "desert-0736",
+      "objectId": 10,
+      "zone": "near",
+      "assembly": "Respawn signals"
     }
   ],
   "approved_road": {}

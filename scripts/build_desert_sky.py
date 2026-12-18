@@ -10,6 +10,7 @@ import sys
 
 from build_sky_arena_updates import N60, check_bank, sky
 from build_sky_templates import check_export, key
+from ugc_desert_signals import apply_signals
 from ugc_sky_speed import SPEED_ACTION, SPAWN_EVENT, _append_link, _ref
 from weapon_transform import event_key, properties
 
@@ -117,6 +118,8 @@ def build(original, donor):
     assert sum(o["deviceIndex"] >= 0 for o in game["objects"]) <= 1100
     assert properties(next(o for o in game["objects"] if key(o) == mapped[20, 2]))["speedScalePercent"] == 150
     assert properties(next(o for o in game["objects"] if key(o) == mapped[20, 3]))["speedScalePercent"] == 100
+    apply_signals(game, standby)
+    check_export(game)
     return game
 
 
@@ -134,7 +137,9 @@ def main():
     assert decode_raw(data) == game
     receipt = {"schema": 2, "coordinate_space": "game-xyz-cm", "pugc_sha256": sha256(data).hexdigest(),
                "instances": [{"id": f"desert-{i:04d}", "objectId": o["objectId"], "zone": "near",
-                              "assembly": "Sky loadout" if sky(o) else "Original ground"}
+                              "assembly": ("Sky loadout" if sky(o) else
+                                           "Respawn signals" if o["objectId"] in (10, 33)
+                                           else "Original ground")}
                              for i, o in enumerate(game["objects"])], "approved_road": {}}
     for ext, payload in [(".pugc", data),
                          (".pugc.json", (json.dumps(receipt, ensure_ascii=False, indent=2)+"\n").encode())]:
