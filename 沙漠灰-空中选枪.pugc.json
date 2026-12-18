@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "coordinate_space": "game-xyz-cm",
-  "pugc_sha256": "93a0cb4fd168912914afa58a7654e512469031f8e02f6f7f93f7ea45d33cdb35",
+  "pugc_sha256": "b75e169f9dba33f2b1ecc35407302eafcf91fbc987460a769c269f9945277031",
   "instances": [
     {
       "id": "desert-0000",

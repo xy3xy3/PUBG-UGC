@@ -14,6 +14,8 @@ from weapon_transform import event_key, properties
 
 # Fixed lamps offset 80 cm above existing raised floor props; the selected
 # group of spawn indices determines which stationary surface is illuminated.
+GROUND_ENEMY_DETECTION_CM = 1400
+
 SECTORS = (
     ("NW", (29873, 56118, 1642), (7, 9, 22, 23)),
     ("W", (31957, 50213, 1662), (10, 12, 25, 26, 27, 28, 29, 32)),
@@ -59,7 +61,7 @@ def apply_signals(game, standby):
     for o in spawns:
         cfg = properties(o)
         assert cfg["activationRoundPhase"] == "None" and cfg["enemyDetectionSize"] == 300
-        cfg["enemyDetectionSize"] = 800
+        cfg["enemyDetectionSize"] = GROUND_ENEMY_DETECTION_CM
         o["devicePropertyData"] = json.dumps(cfg, ensure_ascii=False, separators=(",", ":"))
         i = sectors[o["deviceIndex"]]
         groups[i] += 1
