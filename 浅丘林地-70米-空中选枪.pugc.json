@@ -1,0 +1,2636 @@
+{
+  "schema": 2,
+  "coordinate_space": "game-xyz-cm",
+  "pugc_sha256": "55e0dc312ccf4f513fb48f300f00d1017c9b7e890cfa52f16486ac4adbc1d0c3",
+  "instances": [
+    {
+      "id": "sky-arena-0000",
+      "objectId": 9,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0001",
+      "objectId": 1,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0002",
+      "objectId": 3,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0003",
+      "objectId": 3,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0004",
+      "objectId": 1,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0005",
+      "objectId": 20,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0006",
+      "objectId": 12,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0007",
+      "objectId": 12,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0008",
+      "objectId": 16153,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0009",
+      "objectId": 16153,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0010",
+      "objectId": 16153,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0011",
+      "objectId": 16153,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0012",
+      "objectId": 16153,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0013",
+      "objectId": 16153,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0014",
+      "objectId": 2,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0015",
+      "objectId": 11,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0016",
+      "objectId": 18,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0017",
+      "objectId": 8,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0018",
+      "objectId": 12,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0019",
+      "objectId": 3,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0020",
+      "objectId": 11,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0021",
+      "objectId": 18,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0022",
+      "objectId": 12,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0023",
+      "objectId": 3,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0024",
+      "objectId": 8,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0025",
+      "objectId": 9,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0026",
+      "objectId": 18,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0027",
+      "objectId": 11,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0028",
+      "objectId": 12,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0029",
+      "objectId": 3,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0030",
+      "objectId": 8,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0031",
+      "objectId": 18,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0032",
+      "objectId": 11,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0033",
+      "objectId": 12,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0034",
+      "objectId": 3,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0035",
+      "objectId": 8,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0036",
+      "objectId": 18,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0037",
+      "objectId": 11,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0038",
+      "objectId": 12,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0039",
+      "objectId": 3,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0040",
+      "objectId": 8,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0041",
+      "objectId": 18,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0042",
+      "objectId": 11,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0043",
+      "objectId": 12,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0044",
+      "objectId": 3,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0045",
+      "objectId": 8,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0046",
+      "objectId": 16153,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0047",
+      "objectId": 16153,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0048",
+      "objectId": 18,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0049",
+      "objectId": 11,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0050",
+      "objectId": 8,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0051",
+      "objectId": 3,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0052",
+      "objectId": 12,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0053",
+      "objectId": 18,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0054",
+      "objectId": 11,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0055",
+      "objectId": 3,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0056",
+      "objectId": 8,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0057",
+      "objectId": 12,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0058",
+      "objectId": 16153,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0059",
+      "objectId": 18,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0060",
+      "objectId": 11,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0061",
+      "objectId": 3,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0062",
+      "objectId": 8,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0063",
+      "objectId": 12,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0064",
+      "objectId": 16153,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0065",
+      "objectId": 11,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0066",
+      "objectId": 18,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0067",
+      "objectId": 3,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0068",
+      "objectId": 8,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0069",
+      "objectId": 12,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0070",
+      "objectId": 9,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0071",
+      "objectId": 16153,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0072",
+      "objectId": 11,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0073",
+      "objectId": 18,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0074",
+      "objectId": 3,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0075",
+      "objectId": 8,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0076",
+      "objectId": 12,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0077",
+      "objectId": 16153,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0078",
+      "objectId": 11,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0079",
+      "objectId": 18,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0080",
+      "objectId": 3,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0081",
+      "objectId": 8,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0082",
+      "objectId": 12,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0083",
+      "objectId": 16153,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0084",
+      "objectId": 18,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0085",
+      "objectId": 11,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0086",
+      "objectId": 8,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0087",
+      "objectId": 3,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0088",
+      "objectId": 12,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0089",
+      "objectId": 16153,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0090",
+      "objectId": 16153,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0091",
+      "objectId": 18,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0092",
+      "objectId": 11,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0093",
+      "objectId": 8,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0094",
+      "objectId": 3,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0095",
+      "objectId": 12,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0096",
+      "objectId": 18,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0097",
+      "objectId": 11,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0098",
+      "objectId": 8,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0099",
+      "objectId": 3,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0100",
+      "objectId": 12,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0101",
+      "objectId": 16153,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0102",
+      "objectId": 18,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0103",
+      "objectId": 11,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0104",
+      "objectId": 3,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0105",
+      "objectId": 8,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0106",
+      "objectId": 12,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0107",
+      "objectId": 16153,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0108",
+      "objectId": 16153,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0109",
+      "objectId": 16153,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0110",
+      "objectId": 18,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0111",
+      "objectId": 11,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0112",
+      "objectId": 3,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0113",
+      "objectId": 8,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0114",
+      "objectId": 12,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0115",
+      "objectId": 11,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0116",
+      "objectId": 11,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0117",
+      "objectId": 18,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0118",
+      "objectId": 3,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0119",
+      "objectId": 8,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0120",
+      "objectId": 12,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0121",
+      "objectId": 18,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0122",
+      "objectId": 11,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0123",
+      "objectId": 3,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0124",
+      "objectId": 8,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0125",
+      "objectId": 12,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0126",
+      "objectId": 16153,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0127",
+      "objectId": 16153,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0128",
+      "objectId": 16153,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0129",
+      "objectId": 16153,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0130",
+      "objectId": 16153,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0131",
+      "objectId": 16153,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0132",
+      "objectId": 16153,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0133",
+      "objectId": 16153,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0134",
+      "objectId": 16153,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0135",
+      "objectId": 16153,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0136",
+      "objectId": 16153,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0137",
+      "objectId": 16153,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0138",
+      "objectId": 16153,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0139",
+      "objectId": 16153,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0140",
+      "objectId": 16153,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0141",
+      "objectId": 16153,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0142",
+      "objectId": 16153,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0143",
+      "objectId": 16153,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0144",
+      "objectId": 16153,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0145",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0146",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0147",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0148",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0149",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0150",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0151",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0152",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0153",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0154",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0155",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0156",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0157",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0158",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0159",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0160",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0161",
+      "objectId": 12023,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0162",
+      "objectId": 12023,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0163",
+      "objectId": 12023,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0164",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0165",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0166",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0167",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0168",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0169",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0170",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0171",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0172",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0173",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0174",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0175",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0176",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0177",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0178",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0179",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0180",
+      "objectId": 12023,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0181",
+      "objectId": 12023,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0182",
+      "objectId": 12023,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0183",
+      "objectId": 18,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0184",
+      "objectId": 8,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0185",
+      "objectId": 3,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0186",
+      "objectId": 12,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0187",
+      "objectId": 11,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0188",
+      "objectId": 18,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0189",
+      "objectId": 8,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0190",
+      "objectId": 3,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0191",
+      "objectId": 12,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0192",
+      "objectId": 11,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0193",
+      "objectId": 18,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0194",
+      "objectId": 8,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0195",
+      "objectId": 3,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0196",
+      "objectId": 12,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0197",
+      "objectId": 11,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0198",
+      "objectId": 18,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0199",
+      "objectId": 8,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0200",
+      "objectId": 3,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0201",
+      "objectId": 12,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0202",
+      "objectId": 11,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0203",
+      "objectId": 18,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0204",
+      "objectId": 8,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0205",
+      "objectId": 3,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0206",
+      "objectId": 12,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0207",
+      "objectId": 11,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0208",
+      "objectId": 18,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0209",
+      "objectId": 8,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0210",
+      "objectId": 3,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0211",
+      "objectId": 12,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0212",
+      "objectId": 11,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0213",
+      "objectId": 18,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0214",
+      "objectId": 8,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0215",
+      "objectId": 3,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0216",
+      "objectId": 12,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0217",
+      "objectId": 11,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0218",
+      "objectId": 18,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0219",
+      "objectId": 8,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0220",
+      "objectId": 3,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0221",
+      "objectId": 12,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0222",
+      "objectId": 11,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0223",
+      "objectId": 18,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0224",
+      "objectId": 8,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0225",
+      "objectId": 3,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0226",
+      "objectId": 12,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0227",
+      "objectId": 11,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0228",
+      "objectId": 18,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0229",
+      "objectId": 8,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0230",
+      "objectId": 3,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0231",
+      "objectId": 12,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0232",
+      "objectId": 11,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0233",
+      "objectId": 18,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0234",
+      "objectId": 8,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0235",
+      "objectId": 3,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0236",
+      "objectId": 12,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0237",
+      "objectId": 11,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0238",
+      "objectId": 18,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0239",
+      "objectId": 8,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0240",
+      "objectId": 3,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0241",
+      "objectId": 12,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0242",
+      "objectId": 11,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0243",
+      "objectId": 18,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0244",
+      "objectId": 8,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0245",
+      "objectId": 3,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0246",
+      "objectId": 12,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0247",
+      "objectId": 11,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0248",
+      "objectId": 18,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0249",
+      "objectId": 8,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0250",
+      "objectId": 3,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0251",
+      "objectId": 12,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0252",
+      "objectId": 11,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0253",
+      "objectId": 18,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0254",
+      "objectId": 8,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0255",
+      "objectId": 3,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0256",
+      "objectId": 12,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0257",
+      "objectId": 11,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0258",
+      "objectId": 18,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0259",
+      "objectId": 8,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0260",
+      "objectId": 3,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0261",
+      "objectId": 12,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0262",
+      "objectId": 11,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0263",
+      "objectId": 18,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0264",
+      "objectId": 8,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0265",
+      "objectId": 3,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0266",
+      "objectId": 12,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0267",
+      "objectId": 11,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0268",
+      "objectId": 18,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0269",
+      "objectId": 8,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0270",
+      "objectId": 3,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0271",
+      "objectId": 12,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0272",
+      "objectId": 11,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0273",
+      "objectId": 18,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0274",
+      "objectId": 8,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0275",
+      "objectId": 3,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0276",
+      "objectId": 12,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0277",
+      "objectId": 11,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0278",
+      "objectId": 2,
+      "zone": "near",
+      "assembly": "Ground spawn"
+    },
+    {
+      "id": "sky-arena-0279",
+      "objectId": 2,
+      "zone": "near",
+      "assembly": "Ground spawn"
+    },
+    {
+      "id": "sky-arena-0280",
+      "objectId": 2,
+      "zone": "near",
+      "assembly": "Ground spawn"
+    },
+    {
+      "id": "sky-arena-0281",
+      "objectId": 2,
+      "zone": "near",
+      "assembly": "Ground spawn"
+    },
+    {
+      "id": "sky-arena-0282",
+      "objectId": 2,
+      "zone": "near",
+      "assembly": "Ground spawn"
+    },
+    {
+      "id": "sky-arena-0283",
+      "objectId": 2,
+      "zone": "near",
+      "assembly": "Ground spawn"
+    },
+    {
+      "id": "sky-arena-0284",
+      "objectId": 2,
+      "zone": "near",
+      "assembly": "Ground spawn"
+    },
+    {
+      "id": "sky-arena-0285",
+      "objectId": 2,
+      "zone": "near",
+      "assembly": "Ground spawn"
+    },
+    {
+      "id": "sky-arena-0286",
+      "objectId": 2,
+      "zone": "near",
+      "assembly": "Ground spawn"
+    },
+    {
+      "id": "sky-arena-0287",
+      "objectId": 2,
+      "zone": "near",
+      "assembly": "Ground spawn"
+    },
+    {
+      "id": "sky-arena-0288",
+      "objectId": 2,
+      "zone": "near",
+      "assembly": "Ground spawn"
+    },
+    {
+      "id": "sky-arena-0289",
+      "objectId": 2,
+      "zone": "near",
+      "assembly": "Ground spawn"
+    },
+    {
+      "id": "sky-arena-0290",
+      "objectId": 12023,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0291",
+      "objectId": 12023,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0292",
+      "objectId": 12023,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0293",
+      "objectId": 12023,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0294",
+      "objectId": 12023,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0295",
+      "objectId": 12023,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0296",
+      "objectId": 12023,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0297",
+      "objectId": 12023,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0298",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0299",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0300",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0301",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0302",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0303",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0304",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0305",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0306",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0307",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0308",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0309",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0310",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0311",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0312",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0313",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0314",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0315",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0316",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0317",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0318",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0319",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0320",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0321",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0322",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0323",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0324",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0325",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0326",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0327",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0328",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0329",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0330",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0331",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0332",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0333",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0334",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0335",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0336",
+      "objectId": 15027,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0337",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0338",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0339",
+      "objectId": 15027,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0340",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0341",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0342",
+      "objectId": 15027,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0343",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0344",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0345",
+      "objectId": 15027,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0346",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0347",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0348",
+      "objectId": 15027,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0349",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0350",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0351",
+      "objectId": 15027,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0352",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0353",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0354",
+      "objectId": 15027,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0355",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0356",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0357",
+      "objectId": 15027,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0358",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0359",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0360",
+      "objectId": 15006,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0361",
+      "objectId": 15028,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0362",
+      "objectId": 15008,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0363",
+      "objectId": 15007,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0364",
+      "objectId": 15006,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0365",
+      "objectId": 15038,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0366",
+      "objectId": 15006,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0367",
+      "objectId": 15028,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0368",
+      "objectId": 15008,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0369",
+      "objectId": 15007,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0370",
+      "objectId": 15006,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0371",
+      "objectId": 15038,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0372",
+      "objectId": 15006,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0373",
+      "objectId": 15028,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0374",
+      "objectId": 15008,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0375",
+      "objectId": 15007,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0376",
+      "objectId": 15006,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0377",
+      "objectId": 15038,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0378",
+      "objectId": 15006,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0379",
+      "objectId": 15028,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0380",
+      "objectId": 15008,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0381",
+      "objectId": 15007,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0382",
+      "objectId": 15013,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0383",
+      "objectId": 15012,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0384",
+      "objectId": 15025,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0385",
+      "objectId": 15011,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0386",
+      "objectId": 15013,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0387",
+      "objectId": 15013,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0388",
+      "objectId": 15012,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0389",
+      "objectId": 15025,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0390",
+      "objectId": 15011,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0391",
+      "objectId": 15013,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0392",
+      "objectId": 15013,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0393",
+      "objectId": 15012,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0394",
+      "objectId": 15025,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0395",
+      "objectId": 15011,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0396",
+      "objectId": 15013,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0397",
+      "objectId": 15013,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0398",
+      "objectId": 15012,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0399",
+      "objectId": 15025,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0400",
+      "objectId": 15011,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0401",
+      "objectId": 15013,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0402",
+      "objectId": 15013,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0403",
+      "objectId": 15012,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0404",
+      "objectId": 15025,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0405",
+      "objectId": 15011,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0406",
+      "objectId": 15013,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0407",
+      "objectId": 16042,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0408",
+      "objectId": 10038,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0409",
+      "objectId": 16042,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0410",
+      "objectId": 10038,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0411",
+      "objectId": 16042,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0412",
+      "objectId": 10038,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0413",
+      "objectId": 16042,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0414",
+      "objectId": 10038,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0415",
+      "objectId": 12060,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0416",
+      "objectId": 15013,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0417",
+      "objectId": 16042,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0418",
+      "objectId": 12052,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0419",
+      "objectId": 15012,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0420",
+      "objectId": 12060,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0421",
+      "objectId": 16042,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0422",
+      "objectId": 15013,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0423",
+      "objectId": 12060,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0424",
+      "objectId": 15025,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0425",
+      "objectId": 12052,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0426",
+      "objectId": 16042,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0427",
+      "objectId": 15012,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0428",
+      "objectId": 12060,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0429",
+      "objectId": 12052,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0430",
+      "objectId": 15013,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0431",
+      "objectId": 16042,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0432",
+      "objectId": 12060,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0433",
+      "objectId": 12052,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0434",
+      "objectId": 12060,
+      "zone": "near",
+      "assembly": "Ground arena"
+    },
+    {
+      "id": "sky-arena-0435",
+      "objectId": 6,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0436",
+      "objectId": 20,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    },
+    {
+      "id": "sky-arena-0437",
+      "objectId": 20,
+      "zone": "near",
+      "assembly": "Sky loadout"
+    }
+  ],
+  "approved_road": {}
+}

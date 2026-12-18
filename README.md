@@ -1,6 +1,6 @@
 # PUBG UGC 地图存档
 
-本仓库保存 Steam 版 PUBG 的 UGC 地图。原始 `基础.pugc` 和已有的 40 米、50 米地图仍保留；下方提供两份空中选枪模板和一张 60 米团战地图。
+本仓库保存 Steam 版 PUBG 的 UGC 地图。原始 `基础.pugc` 和已有的 40 米、50 米地图仍保留；下方提供两份空中选枪模板与三张更新后的团战地图。
 
 ## 空中选枪模板
 
@@ -13,7 +13,7 @@
 
 ## 双坡街区・60 米团战
 
-[游戏存档 `.pugc`](maps/双坡街区-60米-团战.pugc) · [Three.js 伴随文件 `.pugc.json`](maps/双坡街区-60米-团战.pugc.json)
+[游戏存档 `.pugc`](双坡街区-60米-团战.pugc) · [Three.js 伴随文件 `.pugc.json`](双坡街区-60米-团战.pugc.json)
 
 地面场地 **60 × 60 米**。中路两道坡通向高出地面 2 米的庭院，两侧保留 8 栋建筑，包括仓房、小屋、开棚和偏房。坡脚和高台增加了分段遮挡，过中路不必一口气跑完整块空地；原来的两侧绕行路线也保留。
 
@@ -23,6 +23,17 @@
 - **连续复活**：两队各有 6 个出生点。关闭友伤和倒地。淘汰后 3 秒复活，重新发放所选装备，复活保护 3 秒。
 
 **私房验收（待实测）**：4 人先试 2v2，检查分队出生、复活配装、计分和换局重置。8 人再试 4v4，检查同时复活会不会重叠、进出房门、穿过中路掩体和上下坡是否卡住。另试一次平分超时，确认客户端如何判胜。
+
+## 浅丘林地・70 米和 100 米
+
+| 游戏存档 | Three.js 伴随文件 |
+| --- | --- |
+| [浅丘林地・70 米](浅丘林地-70米-空中选枪.pugc) | [`.pugc.json`](浅丘林地-70米-空中选枪.pugc.json) |
+| [浅丘林地・100 米](浅丘林地-100米-空中选枪.pugc) | [`.pugc.json`](浅丘林地-100米-空中选枪.pugc.json) |
+
+70 米版由原 50 米山地扩建并加设掩体；原 50 米存档保留。100 米版保留原地面、出生点和比赛规则。两张山图现在使用双坡街区同款空中选装区，1、2 号位各有原模板的 19 种配置。
+
+三个新版的空中选装区设为 **150% 移速**；离开平台、进入地面或在地面复活时恢复 **100%**。入房先验证两个玩家各自加速、走下平台恢复、地面复活不继承加速。旧的 `maps/` 存档是未加速版本，请优先用仓库根目录的新版。
 
 ## 在 Steam 里加载和验收
 
@@ -49,6 +60,8 @@ python scripts/build_sky_templates.py --toolkit /path/to/pugcthreejs
 python scripts/build_sky_templates.py --toolkit /path/to/pugcthreejs --check
 python scripts/build_tdm60.py --toolkit /path/to/pugcthreejs
 python scripts/build_tdm60.py --toolkit /path/to/pugcthreejs --check
+python scripts/build_sky_arena_updates.py --toolkit /path/to/pugcthreejs
+python scripts/build_sky_arena_updates.py --toolkit /path/to/pugcthreejs --check
 ```
 
-修改规则和选枪布局时先从原模板重新生成，不要直接编辑二进制地图。用 Three.js 工具预览时，请遵循其 README 安装所需模型，并让 `.pugc` 与同名 `.pugc.json` 放在一起。
+山地与加速版的构建需要包含基线提交的 Git 克隆（不要只下载源码 ZIP）。修改规则和选枪布局时先从原模板重新生成，不要直接编辑二进制地图。用 Three.js 工具预览时，请遵循其 README 安装所需模型，并让 `.pugc` 与同名 `.pugc.json` 放在一起。
