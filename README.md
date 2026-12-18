@@ -1,6 +1,6 @@
 # PUBG UGC 地图存档
 
-本仓库保存 Steam 版 PUBG 的 UGC 地图。原始 `基础.pugc` 和已有的 40 米、50 米地图仍保留；下方提供两份空中选枪模板与三张更新后的团战地图。
+本仓库保存 Steam 版 PUBG 的 UGC 地图。原始 `基础.pugc` 和已有的 40 米、50 米地图仍保留；下方提供两份空中选枪模板与更新后的对练地图。
 
 ## 空中选枪模板
 
@@ -35,6 +35,12 @@
 
 三个新版的空中选装区设为 **150% 移速**；离开平台、进入地面或在地面复活时恢复 **100%**。入房先验证两个玩家各自加速、走下平台恢复、地面复活不继承加速。旧的 `maps/` 存档是未加速版本，请优先用仓库根目录的新版。
 
+## 沙漠灰・空中选枪
+
+[游戏存档 `.pugc`](沙漠灰-空中选枪.pugc) · [Three.js 伴随文件](沙漠灰-空中选枪.pugc.json)。原版 [沙漠灰](沙漠灰.pugc) 不变。
+
+保留原地图、39 个地面出生点、第一人称个人竞技和 2 秒复活／4 秒复活保护。开局准备 45 秒，在与双坡街区相同的空中平台为两槽各选一套枪；平台移速 150%，进地面恢复 100%。新配装事件取代原自动随机发枪，保留原地面手动补给装置。建议两个槽位都选，再验证正式开场和连续复活时都带着所选配件。尚未在 Steam 私房实测。
+
 ## 在 Steam 里加载和验收
 
 把所选变体的 `.pugc` 放到你原来能加载 `基础.pugc` 的位置。进入 Steam 版 PUBG 的 UGC 自定义私房，用编辑管理器加载新变体；第一次可另存为测试副本，不要覆盖旧模板。游戏读取的是 `.pugc`；`.pugc.json` 是给 Three.js 工具的伴随文件。
@@ -62,6 +68,7 @@ python scripts/build_tdm60.py --toolkit /path/to/pugcthreejs
 python scripts/build_tdm60.py --toolkit /path/to/pugcthreejs --check
 python scripts/build_sky_arena_updates.py --toolkit /path/to/pugcthreejs
 python scripts/build_sky_arena_updates.py --toolkit /path/to/pugcthreejs --check
+python scripts/build_desert_sky.py --toolkit /path/to/pugcthreejs --check
 ```
 
 山地与加速版的构建需要包含基线提交的 Git 克隆（不要只下载源码 ZIP）。修改规则和选枪布局时先从原模板重新生成，不要直接编辑二进制地图。用 Three.js 工具预览时，请遵循其 README 安装所需模型，并让 `.pugc` 与同名 `.pugc.json` 放在一起。
