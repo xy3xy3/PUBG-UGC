@@ -37,6 +37,17 @@
 
 三个新版的空中选装区设为 **150% 移速**；离开平台、进入地面或在地面复活时恢复 **100%**。入房先验证两个玩家各自加速、走下平台恢复、地面复活不继承加速。旧的 `maps/` 存档是未加速版本，请优先用仓库根目录的新版。
 
+## 浅丘林地・100 米一命小圈
+
+[游戏存档 `.pugc`](浅丘林地-100米-一命小圈.pugc) · [Three.js 伴随文件](浅丘林地-100米-一命小圈.pugc.json)。原 100 米连续复活图不变。
+
+- **3～8 人**：大厅手动分队，单排每人一队；双排可先用 4 人验证。最多 8 个队伍，每队最多 2 人。
+- **空中选枪 → 跳伞**：45 秒暖场。沿用两槽各 19 套配装、天台 150% 移速；正式入场恢复 100%，不改地形、房屋或掩体。
+- **单局一命**：阵亡不复活，击杀不计分，最后存活事件给所在队 1 分，目标 1 分；回合上限 165 秒。想连打请手动重开。
+- **四段原生蓝圈**：按正式开局计时，不从个人落地算。配置在约 46 秒开始收第一圈，约 142 秒走完四段；蓝圈中心和实际范围须进游戏确认。
+
+**Steam 私房验收（未实测）**：先用 3 人单排检查两槽配装、跳伞落地位置、暖场不会提前开圈或判胜、首圈覆盖范围，以及最后一个对手被蓝圈淘汰时也能判胜。再用 2v2 确认同队还剩两人时能否直接判胜。
+
 ## 沙漠灰・空中选枪
 
 [游戏存档 `.pugc`](沙漠灰-空中选枪.pugc) · [Three.js 伴随文件](沙漠灰-空中选枪.pugc.json)。原版 [沙漠灰](沙漠灰.pugc) 不变。
@@ -72,6 +83,8 @@ python scripts/build_tdm60.py --toolkit /path/to/pugcthreejs
 python scripts/build_tdm60.py --toolkit /path/to/pugcthreejs --check
 python scripts/build_sky_arena_updates.py --toolkit /path/to/pugcthreejs
 python scripts/build_sky_arena_updates.py --toolkit /path/to/pugcthreejs --check
+python scripts/build_hill_one_life.py --toolkit /path/to/pugcthreejs
+python scripts/build_hill_one_life.py --toolkit /path/to/pugcthreejs --check
 python scripts/build_desert_sky.py --toolkit /path/to/pugcthreejs --check
 ```
 
