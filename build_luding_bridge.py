@@ -70,10 +70,33 @@ REINFORCE_TIMER = (10, 2)
 REINFORCE_DEVICES = 3
 DEFENDER_BRIDGE_LIMIT = (6, 3)
 DEFENDER_RETURN = (13, 1)
-RAMP_LOW_X = BRIDGE_HALF + 350
-RAMP_HIGH_X = BRIDGE_HALF - 70
-RAMP_Y = 214
-RAMP_RISE = 105
+# Restrict only a short strip immediately inside the destination bank boundary;
+# not the full bridge. The elevated return point is above a flat slab, away
+# from slab seams, bank edge, other hazards and all original spawn devices.
+DEFENDER_LIMIT_HALF_X = 120
+DEFENDER_LIMIT_X = BRIDGE_HALF-DEFENDER_LIMIT_HALF_X
+DEFENDER_LIMIT_Y = 330
+DEFENDER_LIMIT_Z = 1950
+DEFENDER_LIMIT_HALF_Z = 500
+DEFENDER_RETURN_X = BRIDGE_HALF+1120
+DEFENDER_RETURN_Y = 160
+DEFENDER_RETURN_Z = RIGHT_TOP+110
+# Physical upper-side-chain access; no jump devices, no opposite-bank ramp.
+RAMP_LOW_X = BRIDGE_HALF + 750
+RAMP_HIGH_X = BRIDGE_HALF - 450
+RAMP_Y = 255
+UPPER_WALK_MARGIN = 140
+UPPER_WALK_OFFSET = 19
+UPPER_WALK_Y = 155
+UPPER_WALK_SCALE_Y = .11
+
+def upper_chain_height(x):
+    return bridge_height(x)+140+220*(x/BRIDGE_HALF)**2
+
+def upper_walk_height(x):
+    return upper_chain_height(x)+UPPER_WALK_OFFSET
+
+RAMP_RISE = upper_walk_height(RAMP_HIGH_X)-RIGHT_TOP
 GOAL = 10
 DONORS = {
     "base": "基础.pugc",
@@ -320,18 +343,40 @@ class MapBuilder:
             h=bridge_height(x)
             self.iron(f"crossbar-{i}",(x,-155,h+382),(x,155,h+382),thickness=.82)
 
-        # Two native steel plates on the destination bank lead upward to
-        # the lower side-chain entrances, clear of their anchor posts. They
-        # extend only 70 cm over the virtual bridge edge, not along the span.
-        length=math.hypot(RAMP_LOW_X-RAMP_HIGH_X,RAMP_RISE)
-        ang=math.atan2(RAMP_RISE,RAMP_LOW_X-RAMP_HIGH_X)
+        # A narrow visible native steel spine follows each upper side chain.
+        # Its 36cm width is deliberately precarious, not a new wide bridge.
+        # Leave both steel spines clear of the existing end towers/crossbars.
+        lo,hi=-BRIDGE_HALF+UPPER_WALK_MARGIN,BRIDGE_HALF-UPPER_WALK_MARGIN
+        count=math.ceil((hi-lo)/200)
+        pitch=(hi-lo)/count
         for side in (-1,1):
-            self.prop(f"side-chain-entry-ramp-{side}",
-                      13003,(RAMP_LOW_X+RAMP_HIGH_X)/2-.5,
-                      side*RAMP_Y+.6,RIGHT_TOP+3+RAMP_RISE/2-1.5,
-                      scale=(round(length/175.4166,2),.30,.30),
-                      rotation=(0,math.sin(ang/2),0,math.cos(ang/2)),
-                      assembly="Destination bank side-chain entry ramps")
+            for i in range(count):
+                x=lo+(i+.5)*pitch
+                ang=math.atan2(upper_walk_height(x+1)-upper_walk_height(x-1),2)
+                self.prop(f"upper-side-walk-{side}-{i:02d}",13003,x,side*UPPER_WALK_Y+.22,
+                          upper_walk_height(x)-1.96*math.cos(ang),
+                          scale=(round((pitch+18)/(175.4166*math.cos(ang)),2),UPPER_WALK_SCALE_Y,.30),
+                          rotation=(0,-math.sin(ang/2),0,math.cos(ang/2)),
+                          assembly="Upper side-chain narrow steel support")
+        # Two ordinary continuous metal ramps on the destination bank, outside
+        # the anchor posts. A short flat landing connects each ramp to that
+        # same side's high rope. This replaces the previous two lower ramps.
+        # No gameplay device is added. All geometry remains visible.
+        angle=math.atan2(RAMP_RISE,RAMP_LOW_X-RAMP_HIGH_X)
+        count=math.ceil((RAMP_LOW_X-RAMP_HIGH_X)/200)
+        pitch=(RAMP_LOW_X-RAMP_HIGH_X)/count
+        for side in (-1,1):
+            for i in range(count):
+                x=RAMP_HIGH_X+(i+.5)*pitch
+                z=RIGHT_TOP+(RAMP_LOW_X-x)*RAMP_RISE/(RAMP_LOW_X-RAMP_HIGH_X)
+                self.prop(f"upper-side-entry-ramp-{side}-{i:02d}",13003,x,side*RAMP_Y+.60,
+                          z-1.96*math.cos(angle),
+                          scale=(round((pitch+20)/(175.4166*math.cos(angle)),2),.31,.30),
+                          rotation=(0,math.sin(angle/2),0,math.cos(angle/2)),
+                          assembly="Destination bank upper side-chain entry ramps")
+            self.prop(f"upper-side-entry-landing-{side}",13003,RAMP_HIGH_X,side*205+.98,
+                      upper_walk_height(RAMP_HIGH_X)-1.96,
+                      scale=(.58,.49,.30),assembly="Destination bank upper side-chain landings")
 
     def rules(self):
         g=self.game
@@ -538,15 +583,17 @@ class MapBuilder:
         donor_routes=self.games["optics"]["deviceEventList"]
         assert any(r["eventId"]==ref((6,430),"OnEnterEvent") and
                    ref((13,1),"TeleportToTarget") in r["relationEventId"] for r in donor_routes)
-        # No restriction on the bank. The monitored box ends at the deck/bank
-        # boundary, includes the full virtual bridge corridor and jumps.
+        # A narrow cross-bridge strip on the destination side catches the
+        # original Team 2 entry event, including the new upper-side ramps.
+        # Return position has real slab support and clearance above it.
         self.device("team_zone",(6,1),DEFENDER_BRIDGE_LIMIT,
-                    "DEFENDER ONLY BRIDGE ENTRY LIMIT",0,0,1850,absolute=True,
+                    "DEFENDER ONLY BRIDGE ENTRY LIMIT",DEFENDER_LIMIT_X,0,
+                    DEFENDER_LIMIT_Z,absolute=True,
                     changes={"applyTarget":target("SelectedParty",DEFEND),
-                             "volumeShape":"Box","boxExtent":{"x":BRIDGE_HALF,"y":350,"z":950},
+                             "volumeShape":"Box","boxExtent":{"x":DEFENDER_LIMIT_HALF_X,"y":DEFENDER_LIMIT_Y,"z":DEFENDER_LIMIT_HALF_Z},
                              "triggerType":"OnEnter","visualizeColor":"None"})
         self.device("optics",(13,1),DEFENDER_RETURN,"DEFENDER RETURN TO BANK",
-                    BRIDGE_HALF+1050,0,RIGHT_TOP+6,yaw=180,absolute=True,
+                    DEFENDER_RETURN_X,DEFENDER_RETURN_Y,DEFENDER_RETURN_Z,yaw=180,absolute=True,
                     changes={"teleportTargetInfo":target("ActivatingPlayer",DEFEND),
                              "visualizeColor":"None","activationRoundPhase":"DeviceCreation"})
         self.wire(DEFENDER_BRIDGE_LIMIT,"OnEnterEvent",(DEFENDER_RETURN,"TeleportToTarget"))
@@ -616,11 +663,15 @@ class MapBuilder:
         zone=properties(dev[DEFENDER_BRIDGE_LIMIT])
         assert zone["applyTarget"]==target("SelectedParty",DEFEND)
         assert zone["triggerType"]=="OnEnter"
-        assert zone["boxExtent"]["x"]==BRIDGE_HALF
+        assert zone["boxExtent"]=={"x":DEFENDER_LIMIT_HALF_X,"y":DEFENDER_LIMIT_Y,"z":DEFENDER_LIMIT_HALF_Z}
+        assert DEFENDER_LIMIT_X+DEFENDER_LIMIT_HALF_X==BRIDGE_HALF
+        assert DEFENDER_RETURN_X>BRIDGE_HALF and DEFENDER_RETURN_Z>RIGHT_TOP
         assert properties(dev[DEFENDER_RETURN])["teleportTargetInfo"]["targetType"]=="ActivatingPlayer"
         assert self.events[DEFENDER_BRIDGE_LIMIT,"OnEnterEvent"]["relationEventId"]==[ref(DEFENDER_RETURN,"TeleportToTarget")]
         assert sum(ref(DEFENDER_RETURN,"TeleportToTarget") in r["relationEventId"] for r in self.events.values())==1
-        assert sum(o["assembly"]=="Destination bank side-chain entry ramps" for o in self.labels)==2
+        assert sum(o["assembly"]=="Destination bank upper side-chain landings" for o in self.labels)==2
+        assert sum(o["assembly"]=="Destination bank upper side-chain entry ramps" for o in self.labels)==12
+        assert sum(o["assembly"]=="Upper side-chain narrow steel support" for o in self.labels)==102
         wins=[(k,e) for (k,e),r in self.events.items() if ref(WIN_SCORE,"ChangePointEvent") in r["relationEventId"]]
         assert len(wins)==1+WAVE_DEVICES
         for i in range(WAVE_DEVICES):

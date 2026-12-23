@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "coordinate_space": "game-xyz-cm",
-  "pugc_sha256": "e2e0288520b6a41aa2b445e05d997189807e7e69aef64c3ff7d6d2bb492a07f4",
+  "pugc_sha256": "7e7ed1ca895376ab2e715e7c8cc97d6c6811876b0b0d1b115f77676dda3bfa41",
   "instances": [
     {
       "id": "bank--1-0-0",
@@ -13318,16 +13318,700 @@
       "assembly": "Iron chain framework"
     },
     {
-      "id": "side-chain-entry-ramp--1",
+      "id": "upper-side-walk--1-00",
       "objectId": 13003,
       "zone": "near",
-      "assembly": "Destination bank side-chain entry ramps"
+      "assembly": "Upper side-chain narrow steel support"
     },
     {
-      "id": "side-chain-entry-ramp-1",
+      "id": "upper-side-walk--1-01",
       "objectId": 13003,
       "zone": "near",
-      "assembly": "Destination bank side-chain entry ramps"
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-02",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-03",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-04",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-05",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-06",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-07",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-08",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-09",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-10",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-11",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-12",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-13",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-14",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-15",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-16",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-17",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-18",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-19",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-20",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-21",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-22",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-23",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-24",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-25",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-26",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-27",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-28",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-29",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-30",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-31",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-32",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-33",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-34",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-35",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-36",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-37",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-38",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-39",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-40",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-41",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-42",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-43",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-44",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-45",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-46",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-47",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-48",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-49",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk--1-50",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-00",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-01",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-02",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-03",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-04",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-05",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-06",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-07",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-08",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-09",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-10",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-11",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-12",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-13",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-14",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-15",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-16",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-17",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-18",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-19",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-20",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-21",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-22",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-23",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-24",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-25",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-26",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-27",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-28",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-29",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-30",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-31",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-32",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-33",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-34",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-35",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-36",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-37",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-38",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-39",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-40",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-41",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-42",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-43",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-44",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-45",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-46",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-47",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-48",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-49",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-walk-1-50",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Upper side-chain narrow steel support"
+    },
+    {
+      "id": "upper-side-entry-ramp--1-00",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Destination bank upper side-chain entry ramps"
+    },
+    {
+      "id": "upper-side-entry-ramp--1-01",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Destination bank upper side-chain entry ramps"
+    },
+    {
+      "id": "upper-side-entry-ramp--1-02",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Destination bank upper side-chain entry ramps"
+    },
+    {
+      "id": "upper-side-entry-ramp--1-03",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Destination bank upper side-chain entry ramps"
+    },
+    {
+      "id": "upper-side-entry-ramp--1-04",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Destination bank upper side-chain entry ramps"
+    },
+    {
+      "id": "upper-side-entry-ramp--1-05",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Destination bank upper side-chain entry ramps"
+    },
+    {
+      "id": "upper-side-entry-landing--1",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Destination bank upper side-chain landings"
+    },
+    {
+      "id": "upper-side-entry-ramp-1-00",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Destination bank upper side-chain entry ramps"
+    },
+    {
+      "id": "upper-side-entry-ramp-1-01",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Destination bank upper side-chain entry ramps"
+    },
+    {
+      "id": "upper-side-entry-ramp-1-02",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Destination bank upper side-chain entry ramps"
+    },
+    {
+      "id": "upper-side-entry-ramp-1-03",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Destination bank upper side-chain entry ramps"
+    },
+    {
+      "id": "upper-side-entry-ramp-1-04",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Destination bank upper side-chain entry ramps"
+    },
+    {
+      "id": "upper-side-entry-ramp-1-05",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Destination bank upper side-chain entry ramps"
+    },
+    {
+      "id": "upper-side-entry-landing-1",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Destination bank upper side-chain landings"
     },
     {
       "id": "device-12-1",
