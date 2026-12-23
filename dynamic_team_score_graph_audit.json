@@ -1,0 +1,15 @@
+{
+  "map_sha256": "744cc46969c09ca16602dabe35bba6c6214288b43105c522306fbac4e9991e60",
+  "round_proxy_paths": 1210,
+  "elimination_proxy_steps": 5940,
+  "warmup_proxy_spawns": 7890,
+  "assumptions": [
+    "Native SelectedParty Score Manager changes team score once per action; inactive devices ignore ChangePointEvent.",
+    "RoundStart_BeforeSpawn and AfterSpawn surround precisely one formal spawn/player, before combat.",
+    "Native DeathByEnemy fires once per actual enemy-caused death; self-death/disconnect not covered."
+  ],
+  "notes": [
+    "Offline graph arithmetic passed; no Steam engine runtime.",
+    "No empty-opponent initialization bonus if zero real ground spawns were observed."
+  ]
+}

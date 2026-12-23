@@ -1,0 +1,2306 @@
+{
+  "schema": 2,
+  "coordinate_space": "game-xyz-cm",
+  "pugc_sha256": "744cc46969c09ca16602dabe35bba6c6214288b43105c522306fbac4e9991e60",
+  "instances": [
+    {
+      "id": "dynamic-test-0000",
+      "objectId": 9,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0001",
+      "objectId": 1,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0002",
+      "objectId": 3,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0003",
+      "objectId": 12,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0004",
+      "objectId": 12,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0005",
+      "objectId": 16153,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0006",
+      "objectId": 16153,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0007",
+      "objectId": 16153,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0008",
+      "objectId": 16153,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0009",
+      "objectId": 16153,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0010",
+      "objectId": 16153,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0011",
+      "objectId": 2,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0012",
+      "objectId": 11,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0013",
+      "objectId": 18,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0014",
+      "objectId": 8,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0015",
+      "objectId": 12,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0016",
+      "objectId": 3,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0017",
+      "objectId": 11,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0018",
+      "objectId": 18,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0019",
+      "objectId": 12,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0020",
+      "objectId": 3,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0021",
+      "objectId": 8,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0022",
+      "objectId": 9,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0023",
+      "objectId": 18,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0024",
+      "objectId": 11,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0025",
+      "objectId": 12,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0026",
+      "objectId": 3,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0027",
+      "objectId": 8,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0028",
+      "objectId": 18,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0029",
+      "objectId": 11,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0030",
+      "objectId": 12,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0031",
+      "objectId": 3,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0032",
+      "objectId": 8,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0033",
+      "objectId": 18,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0034",
+      "objectId": 11,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0035",
+      "objectId": 12,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0036",
+      "objectId": 3,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0037",
+      "objectId": 8,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0038",
+      "objectId": 18,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0039",
+      "objectId": 11,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0040",
+      "objectId": 12,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0041",
+      "objectId": 3,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0042",
+      "objectId": 8,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0043",
+      "objectId": 16153,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0044",
+      "objectId": 16153,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0045",
+      "objectId": 18,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0046",
+      "objectId": 11,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0047",
+      "objectId": 8,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0048",
+      "objectId": 3,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0049",
+      "objectId": 12,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0050",
+      "objectId": 18,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0051",
+      "objectId": 11,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0052",
+      "objectId": 3,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0053",
+      "objectId": 8,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0054",
+      "objectId": 12,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0055",
+      "objectId": 16153,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0056",
+      "objectId": 18,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0057",
+      "objectId": 11,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0058",
+      "objectId": 3,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0059",
+      "objectId": 8,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0060",
+      "objectId": 12,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0061",
+      "objectId": 16153,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0062",
+      "objectId": 11,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0063",
+      "objectId": 18,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0064",
+      "objectId": 3,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0065",
+      "objectId": 8,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0066",
+      "objectId": 12,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0067",
+      "objectId": 9,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0068",
+      "objectId": 16153,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0069",
+      "objectId": 11,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0070",
+      "objectId": 18,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0071",
+      "objectId": 3,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0072",
+      "objectId": 8,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0073",
+      "objectId": 12,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0074",
+      "objectId": 16153,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0075",
+      "objectId": 11,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0076",
+      "objectId": 18,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0077",
+      "objectId": 3,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0078",
+      "objectId": 8,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0079",
+      "objectId": 12,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0080",
+      "objectId": 16153,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0081",
+      "objectId": 18,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0082",
+      "objectId": 11,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0083",
+      "objectId": 8,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0084",
+      "objectId": 3,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0085",
+      "objectId": 12,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0086",
+      "objectId": 16153,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0087",
+      "objectId": 16153,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0088",
+      "objectId": 18,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0089",
+      "objectId": 11,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0090",
+      "objectId": 8,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0091",
+      "objectId": 3,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0092",
+      "objectId": 12,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0093",
+      "objectId": 18,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0094",
+      "objectId": 11,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0095",
+      "objectId": 8,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0096",
+      "objectId": 3,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0097",
+      "objectId": 12,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0098",
+      "objectId": 16153,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0099",
+      "objectId": 18,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0100",
+      "objectId": 11,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0101",
+      "objectId": 3,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0102",
+      "objectId": 8,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0103",
+      "objectId": 12,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0104",
+      "objectId": 16153,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0105",
+      "objectId": 16153,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0106",
+      "objectId": 16153,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0107",
+      "objectId": 18,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0108",
+      "objectId": 11,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0109",
+      "objectId": 3,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0110",
+      "objectId": 8,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0111",
+      "objectId": 12,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0112",
+      "objectId": 11,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0113",
+      "objectId": 11,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0114",
+      "objectId": 18,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0115",
+      "objectId": 3,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0116",
+      "objectId": 8,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0117",
+      "objectId": 12,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0118",
+      "objectId": 18,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0119",
+      "objectId": 11,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0120",
+      "objectId": 3,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0121",
+      "objectId": 8,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0122",
+      "objectId": 12,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0123",
+      "objectId": 16153,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0124",
+      "objectId": 16153,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0125",
+      "objectId": 16153,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0126",
+      "objectId": 16153,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0127",
+      "objectId": 16153,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0128",
+      "objectId": 16153,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0129",
+      "objectId": 16153,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0130",
+      "objectId": 16153,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0131",
+      "objectId": 16153,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0132",
+      "objectId": 16153,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0133",
+      "objectId": 16153,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0134",
+      "objectId": 16153,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0135",
+      "objectId": 16153,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0136",
+      "objectId": 16153,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0137",
+      "objectId": 16153,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0138",
+      "objectId": 16153,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0139",
+      "objectId": 16153,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0140",
+      "objectId": 16153,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0141",
+      "objectId": 16153,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0142",
+      "objectId": 13001,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0143",
+      "objectId": 13001,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0144",
+      "objectId": 13001,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0145",
+      "objectId": 13001,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0146",
+      "objectId": 13001,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0147",
+      "objectId": 13001,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0148",
+      "objectId": 13001,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0149",
+      "objectId": 13001,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0150",
+      "objectId": 13001,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0151",
+      "objectId": 13001,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0152",
+      "objectId": 13001,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0153",
+      "objectId": 13001,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0154",
+      "objectId": 13001,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0155",
+      "objectId": 13001,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0156",
+      "objectId": 13001,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0157",
+      "objectId": 13001,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0158",
+      "objectId": 12023,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0159",
+      "objectId": 12023,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0160",
+      "objectId": 12023,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0161",
+      "objectId": 13001,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0162",
+      "objectId": 13001,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0163",
+      "objectId": 13001,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0164",
+      "objectId": 13001,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0165",
+      "objectId": 13001,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0166",
+      "objectId": 13001,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0167",
+      "objectId": 13001,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0168",
+      "objectId": 13001,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0169",
+      "objectId": 13001,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0170",
+      "objectId": 13001,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0171",
+      "objectId": 13001,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0172",
+      "objectId": 13001,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0173",
+      "objectId": 13001,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0174",
+      "objectId": 13001,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0175",
+      "objectId": 13001,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0176",
+      "objectId": 13001,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0177",
+      "objectId": 12023,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0178",
+      "objectId": 12023,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0179",
+      "objectId": 12023,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0180",
+      "objectId": 18,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0181",
+      "objectId": 8,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0182",
+      "objectId": 3,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0183",
+      "objectId": 12,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0184",
+      "objectId": 11,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0185",
+      "objectId": 18,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0186",
+      "objectId": 8,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0187",
+      "objectId": 3,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0188",
+      "objectId": 12,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0189",
+      "objectId": 11,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0190",
+      "objectId": 18,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0191",
+      "objectId": 8,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0192",
+      "objectId": 3,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0193",
+      "objectId": 12,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0194",
+      "objectId": 11,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0195",
+      "objectId": 18,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0196",
+      "objectId": 8,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0197",
+      "objectId": 3,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0198",
+      "objectId": 12,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0199",
+      "objectId": 11,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0200",
+      "objectId": 18,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0201",
+      "objectId": 8,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0202",
+      "objectId": 3,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0203",
+      "objectId": 12,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0204",
+      "objectId": 11,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0205",
+      "objectId": 18,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0206",
+      "objectId": 8,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0207",
+      "objectId": 3,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0208",
+      "objectId": 12,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0209",
+      "objectId": 11,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0210",
+      "objectId": 18,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0211",
+      "objectId": 8,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0212",
+      "objectId": 3,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0213",
+      "objectId": 12,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0214",
+      "objectId": 11,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0215",
+      "objectId": 18,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0216",
+      "objectId": 8,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0217",
+      "objectId": 3,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0218",
+      "objectId": 12,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0219",
+      "objectId": 11,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0220",
+      "objectId": 18,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0221",
+      "objectId": 8,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0222",
+      "objectId": 3,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0223",
+      "objectId": 12,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0224",
+      "objectId": 11,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0225",
+      "objectId": 18,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0226",
+      "objectId": 8,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0227",
+      "objectId": 3,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0228",
+      "objectId": 12,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0229",
+      "objectId": 11,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0230",
+      "objectId": 18,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0231",
+      "objectId": 8,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0232",
+      "objectId": 3,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0233",
+      "objectId": 12,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0234",
+      "objectId": 11,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0235",
+      "objectId": 18,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0236",
+      "objectId": 8,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0237",
+      "objectId": 3,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0238",
+      "objectId": 12,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0239",
+      "objectId": 11,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0240",
+      "objectId": 18,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0241",
+      "objectId": 8,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0242",
+      "objectId": 3,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0243",
+      "objectId": 12,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0244",
+      "objectId": 11,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0245",
+      "objectId": 18,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0246",
+      "objectId": 8,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0247",
+      "objectId": 3,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0248",
+      "objectId": 12,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0249",
+      "objectId": 11,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0250",
+      "objectId": 18,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0251",
+      "objectId": 8,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0252",
+      "objectId": 3,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0253",
+      "objectId": 12,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0254",
+      "objectId": 11,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0255",
+      "objectId": 18,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0256",
+      "objectId": 8,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0257",
+      "objectId": 3,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0258",
+      "objectId": 12,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0259",
+      "objectId": 11,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0260",
+      "objectId": 18,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0261",
+      "objectId": 8,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0262",
+      "objectId": 3,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0263",
+      "objectId": 12,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0264",
+      "objectId": 11,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0265",
+      "objectId": 18,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0266",
+      "objectId": 8,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0267",
+      "objectId": 3,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0268",
+      "objectId": 12,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0269",
+      "objectId": 11,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0270",
+      "objectId": 18,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0271",
+      "objectId": 8,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0272",
+      "objectId": 3,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0273",
+      "objectId": 12,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0274",
+      "objectId": 11,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0275",
+      "objectId": 12018,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0276",
+      "objectId": 12018,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0277",
+      "objectId": 12018,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0278",
+      "objectId": 12018,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0279",
+      "objectId": 12018,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0280",
+      "objectId": 12018,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0281",
+      "objectId": 12018,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0282",
+      "objectId": 16042,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0283",
+      "objectId": 16042,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0284",
+      "objectId": 16100,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0285",
+      "objectId": 16070,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0286",
+      "objectId": 16041,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0287",
+      "objectId": 16070,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0288",
+      "objectId": 16042,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0289",
+      "objectId": 16041,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0290",
+      "objectId": 12018,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0291",
+      "objectId": 12018,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0292",
+      "objectId": 14010,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0293",
+      "objectId": 14010,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0294",
+      "objectId": 14010,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0295",
+      "objectId": 12018,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0296",
+      "objectId": 12044,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0297",
+      "objectId": 12044,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0298",
+      "objectId": 12044,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0299",
+      "objectId": 12044,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0300",
+      "objectId": 12044,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0301",
+      "objectId": 12044,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0302",
+      "objectId": 12044,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0303",
+      "objectId": 16068,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0304",
+      "objectId": 16068,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0305",
+      "objectId": 16100,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0306",
+      "objectId": 16070,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0307",
+      "objectId": 16041,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0308",
+      "objectId": 16070,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0309",
+      "objectId": 16068,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0310",
+      "objectId": 16041,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0311",
+      "objectId": 14010,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0312",
+      "objectId": 16058,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0313",
+      "objectId": 16058,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0314",
+      "objectId": 16058,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0315",
+      "objectId": 16058,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0316",
+      "objectId": 16058,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0317",
+      "objectId": 16058,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0318",
+      "objectId": 12018,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0319",
+      "objectId": 12018,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0320",
+      "objectId": 12018,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0321",
+      "objectId": 12018,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0322",
+      "objectId": 12018,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0323",
+      "objectId": 12018,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0324",
+      "objectId": 12018,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0325",
+      "objectId": 16041,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0326",
+      "objectId": 16100,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0327",
+      "objectId": 16070,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0328",
+      "objectId": 16100,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0329",
+      "objectId": 16100,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0330",
+      "objectId": 16100,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0331",
+      "objectId": 16100,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0332",
+      "objectId": 16041,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0333",
+      "objectId": 16100,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0334",
+      "objectId": 16070,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0335",
+      "objectId": 16100,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0336",
+      "objectId": 16100,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0337",
+      "objectId": 14010,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0338",
+      "objectId": 14010,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0339",
+      "objectId": 12018,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0340",
+      "objectId": 12018,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0341",
+      "objectId": 16132,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0342",
+      "objectId": 16132,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0343",
+      "objectId": 16132,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0344",
+      "objectId": 16132,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0345",
+      "objectId": 16132,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0346",
+      "objectId": 16132,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0347",
+      "objectId": 16132,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0348",
+      "objectId": 16132,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0349",
+      "objectId": 16132,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0350",
+      "objectId": 16132,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0351",
+      "objectId": 16132,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0352",
+      "objectId": 16132,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0353",
+      "objectId": 16132,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0354",
+      "objectId": 16132,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0355",
+      "objectId": 12018,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0356",
+      "objectId": 12018,
+      "assembly": "Original world geometry",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0357",
+      "objectId": 2,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0358",
+      "objectId": 2,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0359",
+      "objectId": 2,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0360",
+      "objectId": 2,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0361",
+      "objectId": 2,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0362",
+      "objectId": 2,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0363",
+      "objectId": 2,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0364",
+      "objectId": 2,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0365",
+      "objectId": 9,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0366",
+      "objectId": 9,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0367",
+      "objectId": 9,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0368",
+      "objectId": 9,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0369",
+      "objectId": 6,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0370",
+      "objectId": 20,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0371",
+      "objectId": 20,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0372",
+      "objectId": 9,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0373",
+      "objectId": 1,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0374",
+      "objectId": 1,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0375",
+      "objectId": 1,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0376",
+      "objectId": 1,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0377",
+      "objectId": 3,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0378",
+      "objectId": 1,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0379",
+      "objectId": 1,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0380",
+      "objectId": 1,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0381",
+      "objectId": 1,
+      "assembly": "Native match logic",
+      "zone": "near"
+    },
+    {
+      "id": "dynamic-test-0382",
+      "objectId": 3,
+      "assembly": "Native match logic",
+      "zone": "near"
+    }
+  ],
+  "approved_road": {}
+}

@@ -1,0 +1,105 @@
+{
+  "assumption": "SelectedParty changes one team score per event; native formal spawn once/player; ordinary DeathByEnemy once/player",
+  "goal": 6,
+  "case_count": 16,
+  "death_orders": 242,
+  "nonfinal_elims_no_win": 946,
+  "initial_scores": [
+    {
+      "team1": 1,
+      "team2": 1,
+      "score1": 5,
+      "score2": 5
+    },
+    {
+      "team1": 1,
+      "team2": 2,
+      "score1": 4,
+      "score2": 5
+    },
+    {
+      "team1": 1,
+      "team2": 3,
+      "score1": 3,
+      "score2": 5
+    },
+    {
+      "team1": 1,
+      "team2": 4,
+      "score1": 2,
+      "score2": 5
+    },
+    {
+      "team1": 2,
+      "team2": 1,
+      "score1": 5,
+      "score2": 4
+    },
+    {
+      "team1": 2,
+      "team2": 2,
+      "score1": 4,
+      "score2": 4
+    },
+    {
+      "team1": 2,
+      "team2": 3,
+      "score1": 3,
+      "score2": 4
+    },
+    {
+      "team1": 2,
+      "team2": 4,
+      "score1": 2,
+      "score2": 4
+    },
+    {
+      "team1": 3,
+      "team2": 1,
+      "score1": 5,
+      "score2": 3
+    },
+    {
+      "team1": 3,
+      "team2": 2,
+      "score1": 4,
+      "score2": 3
+    },
+    {
+      "team1": 3,
+      "team2": 3,
+      "score1": 3,
+      "score2": 3
+    },
+    {
+      "team1": 3,
+      "team2": 4,
+      "score1": 2,
+      "score2": 3
+    },
+    {
+      "team1": 4,
+      "team2": 1,
+      "score1": 5,
+      "score2": 2
+    },
+    {
+      "team1": 4,
+      "team2": 2,
+      "score1": 4,
+      "score2": 2
+    },
+    {
+      "team1": 4,
+      "team2": 3,
+      "score1": 3,
+      "score2": 2
+    },
+    {
+      "team1": 4,
+      "team2": 4,
+      "score1": 2,
+      "score2": 2
+    }
+  ]
+}
