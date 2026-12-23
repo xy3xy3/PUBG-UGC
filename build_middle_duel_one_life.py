@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Build a standalone fictional UGC one-life, medium-distance two-team duel."""
+"""Build the confirmed dynamic-count UGC one-life, medium-distance duel.
+
+The original build() is retained as an exact legacy fixture for reproducing
+the independent V2 diagnostic. The public CLI now promotes V2 unchanged.
+"""
 from copy import deepcopy
 from hashlib import sha256
 from pathlib import Path
@@ -241,6 +245,19 @@ def main():
     from pugc_toolkit.pugc_codec import decode_raw,encode_raw
     from build_sky_templates import check_export
     game=build(*(decode_raw((a.source_root/p).read_bytes()) for p in (SKY,DONOR,SPEED_DONOR,SURVIVAL_DONOR,RELOBBY_DONOR)))
+    # Rebuild the exact confirmed standalone V2 rather than reading the
+    # formal output as its own input. This preserves the test fixture.
+    from build_middle_duel_dynamic_test import build as dynamic_build
+    donors=("艾伦格学校对掏图.pugc","柱子打狙.pugc","真假躲猫猫-双木.pugc","学校barry喷子.pugc")
+    game=dynamic_build(game,*(decode_raw((a.source_root/p).read_bytes()) for p in donors))
+    test_path=a.source_root/"中距离对掏-动态人数结算-测试.pugc"
+    if test_path.exists():
+        assert decode_raw(test_path.read_bytes())==game,"Dynamic V2 fixture drift"
+    game["creatorData"].update(name=NAME,description=(
+        "首局45秒空中双槽选枪，后续8秒地面准备。两队各1至4人，"
+        "一命无复活、180秒每局、最多5局先胜3局。"
+        "按正式实际出生人数初始化积分；敌方普通淘汰每次加1，达到6分获胜。"
+        "动态人数结算V2经用户实机确认后原样并入。"))
     check_export(game)
     raw=encode_raw(game)
     assert decode_raw(raw)==game

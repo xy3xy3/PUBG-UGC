@@ -151,7 +151,12 @@ def main():
     from pugc_toolkit.pugc_codec import decode_raw,encode_raw
     from build_sky_templates import check_export
     src=lambda n:decode_raw((a.source_root/n).read_bytes())
-    orig=src(BASE+".pugc")
+    # Reconstruct the pre-V2 formal map exactly. The current official map
+    # is V2 and must not become the input to this builder (would double-apply
+    # the dynamic rule graph). The original build() remains a legacy fixture.
+    from build_middle_duel_one_life import build as legacy_build, SKY,DONOR,SPEED_DONOR,SURVIVAL_DONOR,RELOBBY_DONOR
+    orig=legacy_build(*(src(n) for n in (SKY,DONOR,SPEED_DONOR,SURVIVAL_DONOR,RELOBBY_DONOR)))
+    assert sha256(encode_raw(orig)).hexdigest()=="1ac65a199db3ffcf45fe5119667c6fff70d1d23fce5e7531d37989ad4256448b"
     game=build(orig,src("艾伦格学校对掏图.pugc"),src("柱子打狙.pugc"),
                src("真假躲猫猫-双木.pugc"),src("学校barry喷子.pugc"))
     check_export(game)
