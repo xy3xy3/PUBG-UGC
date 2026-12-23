@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "coordinate_space": "game-xyz-cm",
-  "pugc_sha256": "7e7ed1ca895376ab2e715e7c8cc97d6c6811876b0b0d1b115f77676dda3bfa41",
+  "pugc_sha256": "f0ff6ee7584c25cc8a78d2bccd813864f06261c875c9a0fa864ec04b57634e3a",
   "instances": [
     {
       "id": "bank--1-0-0",
@@ -13933,85 +13933,85 @@
       "id": "upper-side-entry-ramp--1-00",
       "objectId": 13003,
       "zone": "near",
-      "assembly": "Destination bank upper side-chain entry ramps"
+      "assembly": "Attacking bank upper side-chain entry ramps"
     },
     {
       "id": "upper-side-entry-ramp--1-01",
       "objectId": 13003,
       "zone": "near",
-      "assembly": "Destination bank upper side-chain entry ramps"
+      "assembly": "Attacking bank upper side-chain entry ramps"
     },
     {
       "id": "upper-side-entry-ramp--1-02",
       "objectId": 13003,
       "zone": "near",
-      "assembly": "Destination bank upper side-chain entry ramps"
+      "assembly": "Attacking bank upper side-chain entry ramps"
     },
     {
       "id": "upper-side-entry-ramp--1-03",
       "objectId": 13003,
       "zone": "near",
-      "assembly": "Destination bank upper side-chain entry ramps"
+      "assembly": "Attacking bank upper side-chain entry ramps"
     },
     {
       "id": "upper-side-entry-ramp--1-04",
       "objectId": 13003,
       "zone": "near",
-      "assembly": "Destination bank upper side-chain entry ramps"
+      "assembly": "Attacking bank upper side-chain entry ramps"
     },
     {
       "id": "upper-side-entry-ramp--1-05",
       "objectId": 13003,
       "zone": "near",
-      "assembly": "Destination bank upper side-chain entry ramps"
+      "assembly": "Attacking bank upper side-chain entry ramps"
     },
     {
       "id": "upper-side-entry-landing--1",
       "objectId": 13003,
       "zone": "near",
-      "assembly": "Destination bank upper side-chain landings"
+      "assembly": "Attacking bank upper side-chain landings"
     },
     {
       "id": "upper-side-entry-ramp-1-00",
       "objectId": 13003,
       "zone": "near",
-      "assembly": "Destination bank upper side-chain entry ramps"
+      "assembly": "Attacking bank upper side-chain entry ramps"
     },
     {
       "id": "upper-side-entry-ramp-1-01",
       "objectId": 13003,
       "zone": "near",
-      "assembly": "Destination bank upper side-chain entry ramps"
+      "assembly": "Attacking bank upper side-chain entry ramps"
     },
     {
       "id": "upper-side-entry-ramp-1-02",
       "objectId": 13003,
       "zone": "near",
-      "assembly": "Destination bank upper side-chain entry ramps"
+      "assembly": "Attacking bank upper side-chain entry ramps"
     },
     {
       "id": "upper-side-entry-ramp-1-03",
       "objectId": 13003,
       "zone": "near",
-      "assembly": "Destination bank upper side-chain entry ramps"
+      "assembly": "Attacking bank upper side-chain entry ramps"
     },
     {
       "id": "upper-side-entry-ramp-1-04",
       "objectId": 13003,
       "zone": "near",
-      "assembly": "Destination bank upper side-chain entry ramps"
+      "assembly": "Attacking bank upper side-chain entry ramps"
     },
     {
       "id": "upper-side-entry-ramp-1-05",
       "objectId": 13003,
       "zone": "near",
-      "assembly": "Destination bank upper side-chain entry ramps"
+      "assembly": "Attacking bank upper side-chain entry ramps"
     },
     {
       "id": "upper-side-entry-landing-1",
       "objectId": 13003,
       "zone": "near",
-      "assembly": "Destination bank upper side-chain landings"
+      "assembly": "Attacking bank upper side-chain landings"
     },
     {
       "id": "device-12-1",
