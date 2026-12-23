@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "coordinate_space": "game-xyz-cm",
-  "pugc_sha256": "f0ff6ee7584c25cc8a78d2bccd813864f06261c875c9a0fa864ec04b57634e3a",
+  "pugc_sha256": "ea4382c7939fef5677763ed0fe2bf1cf449095b2deb085c63bad8ecf7b69c8f3",
   "instances": [
     {
       "id": "bank--1-0-0",

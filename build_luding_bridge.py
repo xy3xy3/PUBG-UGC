@@ -391,7 +391,7 @@ class MapBuilder:
         g["userSelectableData"]["modUserSelectPlayType"]="NONE"
         g["creatorData"].update(name=NAME,description=(
             "103.67米×3米铁索风格虚拟悬桥，游戏化下垂与侧边缺口，人机协同占点。1队汤姆逊/98K，2队M416/M16A4，3秒复活，中点追加一波人机。"
-            "双方备弹无限但需要换弹，每次复活按队发手雷；防守方越过桥边回送岸台。单回合240秒，真人或AI到达最终目标获胜；手动换边。"))
+            "双方备弹无限但需要换弹，每次复活按队发手雷；防守方越过桥边回送岸台。单回合240秒，进攻队须完成终点占领8秒才获胜，AI到达终点不会直接判胜；手动换边。"))
         # The two raw rifle slot definitions are copied intact from the
         # owner's real desert-map kit, not invented asset identifiers.
         atk_cfg=properties(self.src("team",(12,2)))
@@ -483,20 +483,22 @@ class MapBuilder:
                 changes={"applyTarget":recipient,"point":point,"maxPointClamp":cap,
                          "minPointClamp":0,"targetPoint":GOAL, "condition":{"bLimitActivateCount":key==WIN_SCORE,"maxActivateCount":1}})
         for key,x,radius,seconds,label in [(MID,0,260,4,"MID BRIDGE CHECKPOINT"),
-                                          (FINAL,2900,330,10,"END CAPTURE")]:
+                                          (FINAL,2900,330,8,"END CAPTURE")]:
             self.device("objective",(23,2),key,label,x,0,TOP+50,
                 changes={"targetInfo":target("SelectedParty",ATTACK),
                          "captureTimeSeconds":seconds,
-                         "captureTimePerTeamMemberSeconds":1,
+                         "captureTimePerTeamMemberSeconds":0 if key==FINAL else 1,
+                         "areaEmptyCaptureTimeDecreaseSeconds":8 if key==FINAL else 1,
                          "bKeepCapturedState":True,"bUseCoolDown":True,
                          "capturedCooldownSeconds":ROUND_TIME,"bProgressOnStalemateByMajorityTeam":False,
                          "sphereRadius":radius,"activationRoundPhase":"None"})
         self.wire(MID,"OnCapturedTrigger",(FINAL,"ActivateDevice"),(REINFORCE_TIMER,"StartTimer"))
         self.wire(FINAL,"OnCapturedTrigger",(WIN_SCORE,"ChangePointEvent"))
 
-        # Three lane-local navigation chains with native terminal event.
-        # Explicit arrival rewards the attack side even if Steam's standard
-        # capture volume doesn't treat spawned AI as players.
+        # Three lane-local navigation chains retain the existing midpoint unlock.
+        # The terminal arrival does not grant points: only the native Conquest
+        # completion event may win the round, including any AI that the engine
+        # actually recognizes for area capture.
         spawners=[]
         for lane,y in enumerate((-42,0,42)):
             indices=tuple(range(lane*NAV_COUNT+1,(lane+1)*NAV_COUNT+1))
@@ -509,7 +511,6 @@ class MapBuilder:
             # The exact midpoint node lies at x=0.
             mid_j=min(range(NAV_COUNT),key=lambda i:abs(NAV_X[i]))
             self.wire((39,indices[mid_j]),"TriggerAIReachedPoint",(FINAL,"ActivateDevice"),(REINFORCE_TIMER,"StartTimer"))
-            self.wire((39,indices[-1]),"TriggerAIReachedPoint",(WIN_SCORE,"ChangePointEvent"))
             sp=(34,lane+1)
             # Slight stagger reduces exact co-location without changing team loadout.
             bx=-BRIDGE_HALF-1000-75*lane
@@ -673,10 +674,13 @@ class MapBuilder:
         assert sum(o["assembly"]=="Attacking bank upper side-chain entry ramps" for o in self.labels)==12
         assert sum(o["assembly"]=="Upper side-chain narrow steel support" for o in self.labels)==102
         wins=[(k,e) for (k,e),r in self.events.items() if ref(WIN_SCORE,"ChangePointEvent") in r["relationEventId"]]
-        assert len(wins)==1+WAVE_DEVICES
+        assert wins==[(FINAL,"OnCapturedTrigger")]
+        assert properties(dev[FINAL])["captureTimeSeconds"]==8
+        assert properties(dev[FINAL])["captureTimePerTeamMemberSeconds"]==0
+        assert properties(dev[FINAL])["areaEmptyCaptureTimeDecreaseSeconds"]==8
         for i in range(WAVE_DEVICES):
             final=(39,(i+1)*NAV_COUNT)
-            assert (final,"TriggerAIReachedPoint") in wins
+            assert (final,"TriggerAIReachedPoint") not in self.events
             assert properties(dev[final])["cadidateNavPointList"][0]["nextPointNavDevice"]=={"objectId":-1,"deviceIndex":-1}
         assert properties(dev[(10,1)])["repeatCount"]==WAVE_REPEATS
         assert (WAVE_REPEATS*WAVE_INTERVAL)<ROUND_TIME
