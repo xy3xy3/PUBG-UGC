@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "coordinate_space": "game-xyz-cm",
-  "pugc_sha256": "3fdae0652109d3c9df01c08be4afba9f40a472451434247ce3d108652171eb70",
+  "pugc_sha256": "e2e0288520b6a41aa2b445e05d997189807e7e69aef64c3ff7d6d2bb492a07f4",
   "instances": [
     {
       "id": "bank--1-0-0",
@@ -13318,6 +13318,18 @@
       "assembly": "Iron chain framework"
     },
     {
+      "id": "side-chain-entry-ramp--1",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Destination bank side-chain entry ramps"
+    },
+    {
+      "id": "side-chain-entry-ramp-1",
+      "objectId": 13003,
+      "zone": "near",
+      "assembly": "Destination bank side-chain entry ramps"
+    },
+    {
       "id": "device-12-1",
       "objectId": 12,
       "zone": "near",
@@ -13812,6 +13824,18 @@
     {
       "id": "device-6-2",
       "objectId": 6,
+      "zone": "near",
+      "assembly": "Native gameplay devices"
+    },
+    {
+      "id": "device-6-3",
+      "objectId": 6,
+      "zone": "near",
+      "assembly": "Native gameplay devices"
+    },
+    {
+      "id": "device-13-1",
+      "objectId": 13,
       "zone": "near",
       "assembly": "Native gameplay devices"
     }

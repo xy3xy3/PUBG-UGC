@@ -68,6 +68,12 @@ WAVE_REPEATS = 7
 WAVE_INTERVAL = 20
 REINFORCE_TIMER = (10, 2)
 REINFORCE_DEVICES = 3
+DEFENDER_BRIDGE_LIMIT = (6, 3)
+DEFENDER_RETURN = (13, 1)
+RAMP_LOW_X = BRIDGE_HALF + 350
+RAMP_HIGH_X = BRIDGE_HALF - 70
+RAMP_Y = 214
+RAMP_RISE = 105
 GOAL = 10
 DONORS = {
     "base": "基础.pugc",
@@ -80,6 +86,7 @@ DONORS = {
     "sniper": "浅丘林地-70米-空中选枪.pugc",
     "optics": "（步枪练习场地-多方位结合版）无说明一眼懂.pugc",
     "ammo": "迷宫跑酷躲猫猫躲.pugc",
+    "team_zone": "SLAY THE SPIRE.pugc",
 }
 KIT_ID = (12, 1)
 WIN_SCORE = (1, 3)
@@ -313,6 +320,19 @@ class MapBuilder:
             h=bridge_height(x)
             self.iron(f"crossbar-{i}",(x,-155,h+382),(x,155,h+382),thickness=.82)
 
+        # Two native steel plates on the destination bank lead upward to
+        # the lower side-chain entrances, clear of their anchor posts. They
+        # extend only 70 cm over the virtual bridge edge, not along the span.
+        length=math.hypot(RAMP_LOW_X-RAMP_HIGH_X,RAMP_RISE)
+        ang=math.atan2(RAMP_RISE,RAMP_LOW_X-RAMP_HIGH_X)
+        for side in (-1,1):
+            self.prop(f"side-chain-entry-ramp-{side}",
+                      13003,(RAMP_LOW_X+RAMP_HIGH_X)/2-.5,
+                      side*RAMP_Y+.6,RIGHT_TOP+3+RAMP_RISE/2-1.5,
+                      scale=(round(length/175.4166,2),.30,.30),
+                      rotation=(0,math.sin(ang/2),0,math.cos(ang/2)),
+                      assembly="Destination bank side-chain entry ramps")
+
     def rules(self):
         g=self.game
         g["gameRuleData"].update(teamSize=2,squadSize=5,squadMinSize=0,
@@ -326,7 +346,7 @@ class MapBuilder:
         g["userSelectableData"]["modUserSelectPlayType"]="NONE"
         g["creatorData"].update(name=NAME,description=(
             "103.67米×3米铁索风格虚拟悬桥，游戏化下垂与侧边缺口，人机协同占点。1队汤姆逊/98K，2队M416/M16A4，3秒复活，中点追加一波人机。"
-            "单回合240秒，真人或AI到达最终目标获胜；手动换边。"))
+            "双方备弹无限但需要换弹，每次复活按队发手雷；防守方越过桥边回送岸台。单回合240秒，真人或AI到达最终目标获胜；手动换边。"))
         # The two raw rifle slot definitions are copied intact from the
         # owner's real desert-map kit, not invented asset identifiers.
         atk_cfg=properties(self.src("team",(12,2)))
@@ -348,25 +368,33 @@ class MapBuilder:
         native_heavy=properties(self.src("sniper",(12,7)))["itemInfo"]["primaryWeapon1"]
         assert native_heavy["weaponItem"]["itemId"]=="Item_Weapon_HK416_C"
         assert heavy in {a["itemId"] for a in native_heavy["attachmentIds"]}
-        native_def=properties(self.src("team",(12,1)))["itemInfo"]["stackableItems"]
+        native_def_info=properties(self.src("team",(12,1)))["itemInfo"]
+        for slot in ("primaryWeapon1","primaryWeapon2"):
+            native_flags=native_def_info[slot]
+            assert native_flags["bReloadedWhenProvide"] is True
+            assert native_flags["bReloadWithoutAnyAmmo"] is True
+            assert native_flags["bInfiniteAmmo"] is False
+        assert item("Item_Weapon_SmokeBomb_C",1) in properties(self.src("objective",(12,1)))["itemInfo"]["stackableItems"]
+        native_def=native_def_info["stackableItems"]
+        assert item("Item_Weapon_Grenade_C",2) in native_def
         assert {"Item_BulletproofShield_C","Item_Weapon_Grenade_C"} <= {a["itemId"] for a in native_def}
         native_ammo=properties(self.src("ammo",(12,21)))["itemInfo"]["stackableItems"]
         assert item("Item_Ammo_762mm_C",30) in native_ammo
         tommy.update(attachmentIds=[item(muzzle),item(holo)],bReloadedWhenProvide=True,
-                     bReloadWithoutAnyAmmo=False,bInfiniteAmmo=False)
+                     bReloadWithoutAnyAmmo=True,bInfiniteAmmo=False)
         sniper=deepcopy(properties(self.src("sniper",(12,29)))["itemInfo"]["primaryWeapon2"])
         assert sniper["weaponItem"]["itemId"]=="Item_Weapon_Kar98k_C"
         sniper.update(attachmentIds=[item(scope2)],bReloadedWhenProvide=True,
-                      bReloadWithoutAnyAmmo=False,bInfiniteAmmo=False)
+                      bReloadWithoutAnyAmmo=True,bInfiniteAmmo=False)
         atk.update(primaryWeapon1=tommy,primaryWeapon2=sniper,pistolWeaponId=empty_weapon(),meleeWeaponId=item("None"),
                    stackableItems=[item("Item_Ammo_9mm_C",90),item("Item_Heal_Bandage_C",3),
-                                   item("Item_Ammo_762mm_C",30)])
+                                   item("Item_Ammo_762mm_C",30),item("Item_Weapon_Grenade_C",1)])
         defense=deepcopy(properties(self.src("rifles",(12,4)))["itemInfo"])
         assert defense["primaryWeapon1"]["weaponItem"]["itemId"]=="Item_Weapon_M16A4_C"
         assert defense["primaryWeapon2"]["weaponItem"]["itemId"]=="Item_Weapon_HK416_C"
         defense["primaryWeapon1"],defense["primaryWeapon2"]=defense["primaryWeapon2"],defense["primaryWeapon1"]
         for slot in ("primaryWeapon1","primaryWeapon2"):
-            defense[slot].update(bReloadedWhenProvide=True,bReloadWithoutAnyAmmo=False,bInfiniteAmmo=False)
+            defense[slot].update(bReloadedWhenProvide=True,bReloadWithoutAnyAmmo=True,bInfiniteAmmo=False)
         def swap_attachment(weapon,old,new):
             entries=weapon["attachmentIds"]
             assert sum(a["itemId"]==old for a in entries)==1
@@ -376,7 +404,7 @@ class MapBuilder:
         defense.update(pistolWeaponId=empty_weapon(),meleeWeaponId=item("None"),
                    stackableItems=[item("Item_Ammo_556mm_C",180),item("Item_Heal_FirstAid_C",2),
                                    item("Item_Boost_EnergyDrink_C",2),item("Item_BulletproofShield_C"),
-                                   item("Item_Weapon_Grenade_C")])
+                                   item("Item_Weapon_Grenade_C",2),item("Item_Weapon_SmokeBomb_C",1)])
         self.device("team",(12,2),KIT_ID,"ATTACKER KIT",-4010,-790,TOP+30,
                     changes={"recipientType":target("ActivatingPlayer"),"inventoryAction":"AllClear","itemInfo":atk})
         self.device("team",(12,1),(12,2),"DEFENDER KIT",4010,-790,TOP+30,
@@ -499,6 +527,30 @@ class MapBuilder:
                              "triggerType":"OnEnter","visualizeColor":"None"})
         self.wire((6,2),"OnEnterEvent",((17,1),"DamagePlayer"))
 
+        # Native AreaBlocking has no target-team property. This team-filtered
+        # entry detector instead returns only Team 2's activating player. The
+        # detector/teleport pair is a native donor route; SelectedParty is a
+        # native trigger selector and Team 2 already used by the spawn devices.
+        source_zone=properties(self.src("team_zone",(6,1)))
+        assert source_zone["applyTarget"]["targetType"]=="SelectedParty"
+        source_teleport=properties(self.src("optics",(13,1)))
+        assert source_teleport["teleportTargetInfo"]["targetType"]=="ActivatingPlayer"
+        donor_routes=self.games["optics"]["deviceEventList"]
+        assert any(r["eventId"]==ref((6,430),"OnEnterEvent") and
+                   ref((13,1),"TeleportToTarget") in r["relationEventId"] for r in donor_routes)
+        # No restriction on the bank. The monitored box ends at the deck/bank
+        # boundary, includes the full virtual bridge corridor and jumps.
+        self.device("team_zone",(6,1),DEFENDER_BRIDGE_LIMIT,
+                    "DEFENDER ONLY BRIDGE ENTRY LIMIT",0,0,1850,absolute=True,
+                    changes={"applyTarget":target("SelectedParty",DEFEND),
+                             "volumeShape":"Box","boxExtent":{"x":BRIDGE_HALF,"y":350,"z":950},
+                             "triggerType":"OnEnter","visualizeColor":"None"})
+        self.device("optics",(13,1),DEFENDER_RETURN,"DEFENDER RETURN TO BANK",
+                    BRIDGE_HALF+1050,0,RIGHT_TOP+6,yaw=180,absolute=True,
+                    changes={"teleportTargetInfo":target("ActivatingPlayer",DEFEND),
+                             "visualizeColor":"None","activationRoundPhase":"DeviceCreation"})
+        self.wire(DEFENDER_BRIDGE_LIMIT,"OnEnterEvent",(DEFENDER_RETURN,"TeleportToTarget"))
+
 
     def check(self):
         dev=self.devices
@@ -541,6 +593,7 @@ class MapBuilder:
                 assert inv["primaryWeapon2"]["weaponItem"]["itemId"]=="Item_Weapon_Kar98k_C"
                 assert inv["primaryWeapon2"]["attachmentIds"]==[item("Item_Attach_Weapon_Upper_Aimpoint_C")]
                 assert item("Item_Ammo_762mm_C",30) in inv["stackableItems"]
+                assert item("Item_Weapon_Grenade_C",1) in inv["stackableItems"]
             else:
                 assert inv["primaryWeapon2"]==empty_weapon()
                 assert inv["stackableItems"]==[item("Item_Ammo_9mm_C",60)]
@@ -552,7 +605,22 @@ class MapBuilder:
         assert item("Item_Attach_Weapon_Stock_AR_HeavyStock_C") in defense["primaryWeapon1"]["attachmentIds"]
         assert item("Item_Attach_Weapon_Upper_Scope3x_C") in defense["primaryWeapon2"]["attachmentIds"]
         assert item("Item_BulletproofShield_C") in defense["stackableItems"]
-        assert item("Item_Weapon_Grenade_C") in defense["stackableItems"]
+        assert item("Item_Weapon_Grenade_C",2) in defense["stackableItems"]
+        assert item("Item_Weapon_SmokeBomb_C",1) in defense["stackableItems"]
+        for k in ((12,1),(12,2),(12,3)):
+            inv=properties(dev[k])["itemInfo"]
+            for slot in ("primaryWeapon1","primaryWeapon2","pistolWeaponId"):
+                weapon=inv[slot]
+                if weapon["weaponItem"]["itemId"]!="None":
+                    assert (weapon["bReloadedWhenProvide"],weapon["bReloadWithoutAnyAmmo"],weapon["bInfiniteAmmo"])==(True,True,False)
+        zone=properties(dev[DEFENDER_BRIDGE_LIMIT])
+        assert zone["applyTarget"]==target("SelectedParty",DEFEND)
+        assert zone["triggerType"]=="OnEnter"
+        assert zone["boxExtent"]["x"]==BRIDGE_HALF
+        assert properties(dev[DEFENDER_RETURN])["teleportTargetInfo"]["targetType"]=="ActivatingPlayer"
+        assert self.events[DEFENDER_BRIDGE_LIMIT,"OnEnterEvent"]["relationEventId"]==[ref(DEFENDER_RETURN,"TeleportToTarget")]
+        assert sum(ref(DEFENDER_RETURN,"TeleportToTarget") in r["relationEventId"] for r in self.events.values())==1
+        assert sum(o["assembly"]=="Destination bank side-chain entry ramps" for o in self.labels)==2
         wins=[(k,e) for (k,e),r in self.events.items() if ref(WIN_SCORE,"ChangePointEvent") in r["relationEventId"]]
         assert len(wins)==1+WAVE_DEVICES
         for i in range(WAVE_DEVICES):
