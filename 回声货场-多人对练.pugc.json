@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "pugc_sha256": "1481e865c495ca361f177a32d3962dec6b3a905908d6b88fae10840498158bfc",
+  "pugc_sha256": "569f542eb9140e14b861896809008e5f842af622c70c826fc6c32bba033745b9",
   "instances": [
     {
       "id": "import-0038",
@@ -1129,6 +1129,30 @@
       "zone": "near",
       "objectId": 16042,
       "assembly": "Landmarks"
+    },
+    {
+      "id": "import-existing-0188",
+      "objectId": 16026,
+      "assembly": "Imported",
+      "zone": "near"
+    },
+    {
+      "id": "import-existing-0189",
+      "objectId": 16026,
+      "assembly": "Imported",
+      "zone": "near"
+    },
+    {
+      "id": "import-existing-0190",
+      "objectId": 16026,
+      "assembly": "Imported",
+      "zone": "near"
+    },
+    {
+      "id": "import-existing-0191",
+      "objectId": 13015,
+      "assembly": "Imported",
+      "zone": "near"
     }
   ],
   "coordinate_space": "game-xyz-cm",
