@@ -18,7 +18,51 @@ ROOT = Path(__file__).resolve().parent
 NAME = "飞夺泸定桥-人机攻防"
 CX, CY, TOP = 18500, 45450, 1200
 ATTACK, DEFEND = 1, 2
-BRIDGE_HALF = 2200
+# Public architectural dimensions: 103.67m span, 3m width, 9 bottom / 4 side chains.
+# Sag and bank heights are explicitly gameplay adaptations, not historical measurements.
+BRIDGE_HALF = 5183.5
+BRIDGE_WIDTH = 300
+LEFT_TOP, RIGHT_TOP, SAG = 1400, 1600, 500
+ROUND_TIME = 240
+PLANK_COUNT = math.ceil(2*BRIDGE_HALF/30)
+PLANK_PITCH = 2*BRIDGE_HALF/PLANK_COUNT
+NAV_X = [-BRIDGE_HALF-650] + [
+    -BRIDGE_HALF + 2*BRIDGE_HALF*i/14 for i in range(15)
+] + [BRIDGE_HALF+700]
+NAV_COUNT = len(NAV_X)
+FALL_TOP = 750
+
+def bridge_height(x):
+    u=max(-1,min(1,x/BRIDGE_HALF))
+    return (LEFT_TOP+RIGHT_TOP)/2 + (RIGHT_TOP-LEFT_TOP)*u/2 - SAG*(1-u*u)
+
+def bridge_angle(x):
+    if abs(x)>BRIDGE_HALF: return 0.0
+    u=x/BRIDGE_HALF
+    return math.atan(((RIGHT_TOP-LEFT_TOP)/2+2*SAG*u)/BRIDGE_HALF)
+
+def old_position(x,z):
+    if abs(x)>2200:
+        nx=math.copysign(BRIDGE_HALF+abs(x)-2200,x)
+    else:
+        nx=x*BRIDGE_HALF/2200
+    return nx,bridge_height(nx)+(z-TOP)
+
+def plank_index(x):
+    return min(PLANK_COUNT-1,max(0,int((x+BRIDGE_HALF)/PLANK_PITCH)))
+
+def plank_center(i):
+    return -BRIDGE_HALF+(i+.5)*PLANK_PITCH
+
+def has_board(i):
+    x=plank_center(i)
+    return abs(x)>BRIDGE_HALF-600 or abs(x)<250 or i%12<6
+
+def open_side(x,y):
+    if abs(y)<70 or abs(x)>BRIDGE_HALF-600 or abs(x)<250: return False
+    i=plank_index(x)
+    return not has_board(i) and ((i//12)%2==0)==(y>0)
+
 WAVE_DEVICES = 3
 WAVE_REPEATS = 7
 WAVE_INTERVAL = 20
@@ -87,12 +131,14 @@ class MapBuilder:
         assert len(matches)==1,(game,key,len(matches))
         return matches[0]
 
-    def device(self, donor, donor_key, key, label, x,y,z, *, yaw=0, changes=None):
+    def device(self, donor, donor_key, key, label, x,y,z, *, yaw=0, changes=None, absolute=False):
         assert key not in self.devices
         o = deepcopy(self.src(donor,donor_key))
         c = properties(o)
         if changes:
             c.update(deepcopy(changes))
+        if not absolute:
+            x,z=old_position(x,z)
         o.update(objectId=key[0],deviceIndex=key[1],userDeviceName=label,
                  spawnTransform=at(x,y,z,yaw),spawnWeight=1,groupId=-1,
                  devicePropertyData=json.dumps(c,ensure_ascii=False,separators=(",",":")))
@@ -108,9 +154,9 @@ class MapBuilder:
         self.events[key]=route
         self.game["deviceEventList"].append(route)
 
-    def floor(self,label,x0,x1,y0,y1,*,assembly="Bridge deck"):
+    def floor(self,label,x0,x1,y0,y1,*,top=TOP,assembly="Bridge deck"):
         # #13001 native mesh bounds [0,-1000,0] to [1000,0,20.42] cm.
-        self.prop(label,13001,x0,y1,TOP-20.42,scale=((x1-x0)/1000,(y1-y0)/1000,1),assembly=assembly)
+        self.prop(label,13001,x0,y1,top-20.42,scale=((x1-x0)/1000,(y1-y0)/1000,1),assembly=assembly)
 
     def beam(self,label,start,end,*,thickness=.35,assembly="Suspension-style details"):
         # Native wooden #12068, local +Z axis, 6m long. Set quaternion from +Z to segment.
@@ -146,112 +192,121 @@ class MapBuilder:
         return (w*X+x*W+y*Z-z*Y,w*Y-x*Z+y*W+z*X,
                 w*Z+x*Y-y*X+z*W,w*W-x*X-y*Y-z*Z)
 
-    def chain(self,label,y,height,*,deck=False,has_board=None):
-        """Native ring mesh #16087, compressed into interleaved oval links.
-        Its original tire material is dark rubber, not actual steel; #12072
-        iron-post geometry is used for metallic strands and anchorage.
+    def chain(self,label,y,height,*,deck=False):
+        """Native dark hollow ring surrogate + genuine iron-material beams.
+        The outer bottom strands are locally interrupted to leave game hazards.
         """
-        n=math.ceil(4400/28)
-        pitch=4400/n
-        # Continuous thin iron strand beneath the interlinked ring geometry.
-        for j in range(16):
-            x=-2200+j*275
-            self.iron(f"{label}-rod-{j}",(x,y,height(x)-5),
-                      (x+275,y,height(x+275)-5),thickness=.35)
+        n=math.ceil(2*BRIDGE_HALF/55)
+        pitch=2*BRIDGE_HALF/n
+        # Partition rods at actual gap boundaries. Repeated spans follow the
+        # intended curve; no rods are allowed through open edge segments.
+        breaks=[-BRIDGE_HALF+i*PLANK_PITCH for i in range(PLANK_COUNT+1)]
+        ranges=[]
+        start=None
+        for j,(a,b) in enumerate(zip(breaks,breaks[1:])):
+            blocked=deck and open_side((a+b)/2,y)
+            if not blocked and start is None: start=a
+            if blocked and start is not None:
+                ranges.append((start,a)); start=None
+            if j==PLANK_COUNT-1 and start is not None:
+                ranges.append((start,b))
+        count=0
+        for a,b in ranges:
+            m=max(1,math.ceil((b-a)/275))
+            for j in range(m):
+                x=a+(b-a)*j/m; xx=a+(b-a)*(j+1)/m
+                self.iron(f"{label}-rod-{count}",(x,y,height(x)-5),
+                          (xx,y,height(xx)-5),thickness=.35)
+                count+=1
         h=math.sqrt(.5)
-        base=(0,0,-h,h)                 # local Y -> world X
-        roll=(h,0,0,h)                 # alternate ring plane
+        base=(0,0,-h,h)
+        roll=(h,0,0,h)
         for i in range(n):
-            x=-2200+(i+.5)*pitch
-            plank_index=min(146,max(0,int((x+2200)//30)))
-            # Rings under placed wooden boards aren't needed; outboard rings
-            # remain visible across the whole bridge.
-            if deck and abs(y)<180 and has_board(plank_index):
-                continue
+            x=-BRIDGE_HALF+(i+.5)*pitch
+            # Avoid a ring sticking into a designated true fall opening.
+            if deck and any(open_side(xx,y) for xx in (x-35,x,x+35)): continue
+            if deck and abs(y)<125 and has_board(plank_index(x)): continue
             slope=math.atan2(height(x+1)-height(x-1),2)
             q=self.mulq((0,-math.sin(slope/2),0,math.cos(slope/2)),
                         self.mulq(roll,base) if i%2 else base)
-            z=height(x)
-            if deck and abs(y)<180:
-                # Keep ring tops low and horizontal links visible without a
-                # significant height discontinuity in the middle walkway.
-                z+=3 if i%2 else -3
+            z=height(x)+(3 if i%2 else -3) if deck and abs(y)<80 else height(x)
             self.prop(f"{label}-link-{i:03d}",16087,x,y,z,
-                      scale=(.10,.40,.18),rotation=q,
+                      scale=(.10,.72,.21),rotation=q,
                       assembly="Interleaved oval links")
 
     def scenery(self):
-        # Elevated bank platforms beside the native island and over its water.
+        # Banks retain their native props, at the respective adapted deck level.
         for sign,label in ((-1,"Arrival bank"),(1,"Destination bank")):
+            top=bridge_height(sign*BRIDGE_HALF)
             a,b=sorted((sign*BRIDGE_HALF,sign*(BRIDGE_HALF+2000)))
             for i in range(2):
                 for j in range(2):
-                    self.floor(f"bank-{sign}-{i}-{j}",a+1000*i,a+1000*(i+1),-900+900*j,900*j,assembly=label)
-            # Native large rock mesh columns remain below walkable surface.
+                    self.floor(f"bank-{sign}-{i}-{j}",a+1000*i,a+1000*(i+1),
+                               -900+900*j,900*j,top=top,assembly=label)
             for i,dx in enumerate((550,1500)):
                 for j,dy in enumerate((-480,480)):
+                    # Larger cliff columns support the taller virtual bank decks.
                     self.prop(f"cliff-{sign}-{i}-{j}",15017,sign*(BRIDGE_HALF+dx),dy,-820,
                               yaw=(90 if sign<0 else 270)+i*14-j*19,
-                              scale=(1.02,.77,1.66),assembly="Rocky banks")
+                              scale=(1.02,.77,round((top+820-47)/1188.32,2)),assembly="Rocky banks")
             for j,dy in enumerate((-780,780)):
-                self.prop(f"bank-rock-{sign}-{j}",15026,sign*(BRIDGE_HALF+1350),dy,TOP-100,
+                self.prop(f"bank-rock-{sign}-{j}",15026,sign*(BRIDGE_HALF+1350),dy,top-100,
                           yaw=sign*30+j*120,scale=(.72,.66,.55),assembly="Rocky banks")
-            # Simple peripheral native wall pieces; keep all named routes open.
             for j in range(4):
                 x=a+500*j
                 for edge in (-1,1):
-                    self.prop(f"bank-edge-{sign}-{j}-{edge}",12063,x,edge*885,TOP,
+                    self.prop(f"bank-edge-{sign}-{j}-{edge}",12063,x,edge*885,top,
                               scale=(1.64,1,1),assembly=label)
             for j in range(3):
-                self.prop(f"bank-end-{sign}-{j}",12063,sign*(BRIDGE_HALF+1990),-900+j*600,TOP,
+                self.prop(f"bank-end-{sign}-{j}",12063,sign*(BRIDGE_HALF+1990),-900+j*600,top,
                           yaw=90,scale=(1.96,1,1),assembly=label)
             for j,dy in enumerate((-450,450)):
-                self.prop(f"crate-{sign}-{j}",16014,sign*(BRIDGE_HALF+500),dy,TOP,
+                self.prop(f"crate-{sign}-{j}",16014,sign*(BRIDGE_HALF+500),dy,top,
                           yaw=90 if j==0 else 0,scale=(.88,.88,.88),assembly=label)
 
-        # No full-width modern catwalk. Nine longitudinal chain rows and
-        # two side pairs evoke the original iron-chain silhouette. A continuous
-        # three narrow recessed native metal lanes support the unchanged AI paths.
-        # The outer margins really have gaps wherever there are no wooden boards.
-        # #13003 native metal plate bounds x +/-87.7cm; y -166.3..162.3cm,
-        # top 6.5cm. 4m-pitch overlapping modules leave two narrow real slots.
-        for lane,y in enumerate((-115,0,115)):
-            for i in range(11):
-                self.prop(f"deck-lane-{lane}-{i}",13003,-2000+400*i,y+.6,TOP-13,
-                          scale=(2.60,.30,.30),assembly="Recessed metal support lanes")
-        self.floor("checkpoint", -280,280,-300,300,assembly="Checkpoint deck")
+        # One 1.54m-wide, robust play lane is recessed just below the 3m-wide
+        # partial wooden deck. Actual 0.7m edge gaps will be exposed on
+        # alternating sides. Use native overlapping metal plate modules.
+        count=math.ceil(2*BRIDGE_HALF/200)
+        pitch=2*BRIDGE_HALF/count
+        for i in range(count):
+            x=-BRIDGE_HALF+(i+.5)*pitch
+            ang=bridge_angle(x)
+            self.prop(f"deck-support-{i:02d}",13003,x,.94,bridge_height(x)-10.5,
+                      scale=(round((pitch+21)/175.4,2),.47,.30),
+                      rotation=(0,-math.sin(ang/2),0,math.cos(ang/2)),
+                      assembly="Continuous recessed central metal support")
 
-        def has_board(i):
-            x=-2185+i*30
-            return i<8 or i>=139 or abs(x)<300 or i%7 in (0,1,2)
+        for k in range(9):
+            y=-150+k*37.5
+            self.chain(f"deck-chain-{k+1}",y,lambda x:bridge_height(x)-3,deck=True)
 
-        for k,y in enumerate(range(-200,201,50)):
-            self.chain(f"deck-chain-{k+1}",y,lambda x: TOP-3,
-                       deck=True,has_board=has_board)
-
-        for i in range(147):
-            if not has_board(i):
-                continue
-            x=-2185+i*30
-            self.prop(f"plank-{i:03}",12068,x,210,TOP-5,
-                      rotation=(math.sqrt(.5),0,0,math.sqrt(.5)),
-                      scale=(.99,.35,.70),assembly="Grouped partial timber decking")
+        for i in range(PLANK_COUNT):
+            if not has_board(i): continue
+            x=plank_center(i); ang=bridge_angle(x)
+            q=self.mulq((0,-math.sin(ang/2),0,math.cos(ang/2)),
+                        (math.sqrt(.5),0,0,math.sqrt(.5)))
+            self.prop(f"plank-{i:03}",12068,x,150,bridge_height(x)-5,
+                      rotation=q,scale=(round(PLANK_PITCH/30.2,2),.35,.50),
+                      assembly="Grouped partial timber decking")
         for side in (-1,1):
-            y=side*236
-            sag=lambda x: TOP+140+225*(x/2200)**2
-            rail=lambda x: TOP+96+12*(x/2200)**2
+            y=side*155
+            sag=lambda x: bridge_height(x)+140+220*(x/BRIDGE_HALF)**2
+            rail=lambda x: bridge_height(x)+96+12*(x/BRIDGE_HALF)**2
             self.chain(f"side-upper-{side}",y,sag)
             self.chain(f"side-lower-{side}",y,rail)
-            for i,x in enumerate((-2200,-1650,-1100,-550,0,550,1100,1650,2200)):
-                if i in (0,8):
-                    # Substantial steel-colored suspension anchors on both banks.
-                    self.iron(f"tower-{side}-{i}",(x,y,TOP-110),(x,y,TOP+390),thickness=1.15)
-                    self.iron(f"anchor-{side}-{i}",(x,y,TOP+365),
-                              (x+(180 if i==8 else -180),y,TOP+5),thickness=.82)
+            for i in range(17):
+                x=-BRIDGE_HALF+2*BRIDGE_HALF*i/16
+                h=bridge_height(x)
+                if i in (0,16):
+                    self.iron(f"tower-{side}-{i}",(x,y,h-110),(x,y,h+382),thickness=1.15)
+                    self.iron(f"anchor-{side}-{i}",(x,y,h+360),
+                              (x+(180 if i==16 else -180),y,h+5),thickness=.82)
                 else:
-                    self.iron(f"hanger-{side}-{i}",(x,y,TOP-4),(x,y,sag(x)),thickness=.52)
-        for i,x in enumerate((-2200,2200)):
-            self.iron(f"crossbar-{i}",(x,-236,TOP+382),(x,236,TOP+382),thickness=.82)
+                    self.iron(f"hanger-{side}-{i}",(x,y,h-4),(x,y,sag(x)),thickness=.52)
+        for i,x in enumerate((-BRIDGE_HALF,BRIDGE_HALF)):
+            h=bridge_height(x)
+            self.iron(f"crossbar-{i}",(x,-155,h+382),(x,155,h+382),thickness=.82)
 
     def rules(self):
         g=self.game
@@ -261,12 +316,12 @@ class MapBuilder:
             respawnBuffEnabled=True,respawnInvincibleDuration=3,
             enableLootBox=False,useScoreLeaderboard=True)
         g["roundRuleData"].update(roundGameCount=1,goalRoundCount=1,goalScore=GOAL,
-            timeLimit=180,warmupTime=5,roundWarmupTime=5,
+            timeLimit=ROUND_TIME,warmupTime=5,roundWarmupTime=5,
             bSaveInventoryWhenRoundEnded=False,bSaveInventoryWhenDied=False)
         g["userSelectableData"]["modUserSelectPlayType"]="NONE"
         g["creatorData"].update(name=NAME,description=(
-            "44米铁索风格悬桥，分组木板和深色链环，人机协同占点。1队汤姆逊，2队M416/M16A4。"
-            "单回合180秒，真人或AI到达最终目标获胜；手动换边。"))
+            "103.67米×3米铁索风格虚拟悬桥，游戏化下垂与侧边缺口，人机协同占点。1队汤姆逊，2队M416/M16A4。"
+            "单回合240秒，真人或AI到达最终目标获胜；手动换边。"))
         # The two raw rifle slot definitions are copied intact from the
         # owner's real desert-map kit, not invented asset identifiers.
         atk_cfg=properties(self.src("team",(12,2)))
@@ -323,7 +378,7 @@ class MapBuilder:
                          "captureTimeSeconds":seconds,
                          "captureTimePerTeamMemberSeconds":1,
                          "bKeepCapturedState":True,"bUseCoolDown":True,
-                         "capturedCooldownSeconds":180,"bProgressOnStalemateByMajorityTeam":False,
+                         "capturedCooldownSeconds":ROUND_TIME,"bProgressOnStalemateByMajorityTeam":False,
                          "sphereRadius":radius,"activationRoundPhase":"None"})
         self.wire(MID,"OnCapturedTrigger",(FINAL,"ActivateDevice"))
         self.wire(FINAL,"OnCapturedTrigger",(WIN_SCORE,"ChangePointEvent"))
@@ -332,19 +387,23 @@ class MapBuilder:
         # Explicit arrival rewards the attack side even if Steam's standard
         # capture volume doesn't treat spawned AI as players.
         spawners=[]
-        for lane,y in enumerate((-115,0,115)):
-            indices=tuple(range(lane*5+1,lane*5+6))
-            xs=(-2850,-1800,0,2000,2900)
-            for j,(idx,x) in enumerate(zip(indices,xs)):
-                nxt=(39,indices[j+1]) if j<len(xs)-1 else (-1,-1)
-                self.device("ai",(39,1),(39,idx),f"NPC L{lane+1} NODE {j+1}",x,y,TOP+8,
+        for lane,y in enumerate((-42,0,42)):
+            indices=tuple(range(lane*NAV_COUNT+1,(lane+1)*NAV_COUNT+1))
+            for j,(idx,x) in enumerate(zip(indices,NAV_X)):
+                nxt=(39,indices[j+1]) if j<len(NAV_X)-1 else (-1,-1)
+                self.device("ai",(39,1),(39,idx),f"NPC L{lane+1} NODE {j+1}",
+                    x,y,bridge_height(x)+5,absolute=True,
                     changes={"cadidateNavPointList":[{"availAITeamId":ATTACK,
                         "nextPointNavDevice":{"objectId":nxt[0],"deviceIndex":nxt[1]},"weight":1}]})
-            self.wire((39,indices[2]),"TriggerAIReachedPoint",(FINAL,"ActivateDevice"))
+            # The exact midpoint node lies at x=0.
+            mid_j=min(range(NAV_COUNT),key=lambda i:abs(NAV_X[i]))
+            self.wire((39,indices[mid_j]),"TriggerAIReachedPoint",(FINAL,"ActivateDevice"))
             self.wire((39,indices[-1]),"TriggerAIReachedPoint",(WIN_SCORE,"ChangePointEvent"))
             sp=(34,lane+1)
-            self.device("ai",(34,1),sp,f"ATTACK NPC {lane+1}",-3200,y,TOP+6,
-                changes={"teamId":ATTACK,"maxSpawnCount":1,"stanceOption":"Stand",
+            # Slight stagger reduces exact co-location without changing team loadout.
+            bx=-BRIDGE_HALF-1000-75*lane
+            self.device("ai",(34,1),sp,f"ATTACK NPC {lane+1}",bx,y,bridge_height(bx)+6,
+                absolute=True,changes={"teamId":ATTACK,"maxSpawnCount":1,"stanceOption":"Stand",
                          "actionOption":"NavigationMove","firstNavDevice":{"objectId":39,"deviceIndex":indices[0]},
                          "bTeleportToFirstNavDevice":False,"bMoveAtDeviceTransform":True})
             self.wire(sp,"TriggerDummySpawn",((12,3),"ActionProvideItem"))
@@ -360,13 +419,24 @@ class MapBuilder:
         # Reset players who fall well below the bridge, so falling doesn't trap
         # them in the surrounding water. The game-native trigger and damage
         # action use identical fields to existing source maps.
-        self.device("objective",(6,1),(6,1),"FALL RESET AREA",0,0,300,
+        self.device("objective",(6,1),(6,1),"FALL RESET AREA",0,0,300,absolute=True,
             changes={"applyTarget":target("AllPlayers"),"volumeShape":"Box",
-                     "boxExtent":{"x":4600,"y":1300,"z":500},"triggerType":"OnEnter","visualizeColor":"None"})
+                     "boxExtent":{"x":int(BRIDGE_HALF+2400),"y":1300,"z":FALL_TOP-300},"triggerType":"OnEnter","visualizeColor":"None"})
         # Native DamagePlayer target documented by AI-navigation donor.
-        self.device("arrived",(17,9),(17,1),"FALL RESET",0,0,200,
+        self.device("arrived",(17,9),(17,1),"FALL RESET",0,0,200,absolute=True,
             changes={"applyTarget":target("ActivatingPlayer"),"damageAmount":1000})
         self.wire((6,1),"OnEnterEvent",((17,1),"DamagePlayer"))
+        # Near the destination bank, native terrain rises above the low catch
+        # volume. A separate higher catch box remains at least 1.6m below
+        # the increasing bridge surface, preventing a bypass under the bank.
+        lo,hi=4000,BRIDGE_HALF+2400
+        self.device("objective",(6,1),(6,2),"FALL EAST EDGE",
+                    (lo+hi)/2,0,500,absolute=True,
+                    changes={"applyTarget":target("AllPlayers"),"volumeShape":"Box",
+                             "boxExtent":{"x":(hi-lo)/2,"y":1300,"z":700},
+                             "triggerType":"OnEnter","visualizeColor":"None"})
+        self.wire((6,2),"OnEnterEvent",((17,1),"DamagePlayer"))
+
 
     def check(self):
         dev=self.devices
@@ -401,11 +471,11 @@ class MapBuilder:
         wins=[(k,e) for (k,e),r in self.events.items() if ref(WIN_SCORE,"ChangePointEvent") in r["relationEventId"]]
         assert len(wins)==1+WAVE_DEVICES
         for i in range(WAVE_DEVICES):
-            final=(39,i*5+5)
+            final=(39,(i+1)*NAV_COUNT)
             assert (final,"TriggerAIReachedPoint") in wins
             assert properties(dev[final])["cadidateNavPointList"][0]["nextPointNavDevice"]=={"objectId":-1,"deviceIndex":-1}
         assert properties(dev[(10,1)])["repeatCount"]==WAVE_REPEATS
-        assert (WAVE_REPEATS*WAVE_INTERVAL)<180
+        assert (WAVE_REPEATS*WAVE_INTERVAL)<ROUND_TIME
         return self.game
 
 def main():
