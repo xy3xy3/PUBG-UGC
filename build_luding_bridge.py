@@ -391,7 +391,7 @@ class MapBuilder:
         g["userSelectableData"]["modUserSelectPlayType"]="NONE"
         g["creatorData"].update(name=NAME,description=(
             "103.67米×3米铁索风格虚拟悬桥，游戏化下垂与侧边缺口，人机协同占点。1队汤姆逊/98K，2队M416/M16A4，3秒复活，中点追加一波人机。"
-            "双方备弹无限但需要换弹，每次复活按队发手雷；防守方越过桥边回送岸台。单回合240秒，进攻队须完成终点占领8秒才获胜，AI到达终点不会直接判胜；手动换边。"))
+            "双方备弹无限但需要换弹，真人每次复活按队发手雷和烟雾弹；防守方越过桥边回送岸台。单回合240秒，开局启用终点，进攻队须完成基础8秒终点占领才获胜，AI到达终点不会直接判胜；手动换边。"))
         # The two raw rifle slot definitions are copied intact from the
         # owner's real desert-map kit, not invented asset identifiers.
         atk_cfg=properties(self.src("team",(12,2)))
@@ -400,6 +400,7 @@ class MapBuilder:
         assert tommy["weaponItem"]["itemId"]=="Item_Weapon_Thompson_C"
         muzzle="Item_Attach_Weapon_Muzzle_Suppressor_Medium_C"
         holo="Item_Attach_Weapon_Upper_Holosight_C"
+        grip="Item_Attach_Weapon_Lower_Foregrip_C"
         scope2="Item_Attach_Weapon_Upper_Aimpoint_C"
         scope3="Item_Attach_Weapon_Upper_Scope3x_C"
         heavy="Item_Attach_Weapon_Stock_AR_HeavyStock_C"
@@ -407,6 +408,7 @@ class MapBuilder:
         # Actual game item IDs appear in native donor maps, not guessed.
         suppressors={a["itemId"] for a in tommy["attachmentIds"]}
         assert muzzle in suppressors
+        assert grip in suppressors
         optics={a["item"]["itemId"] for idx in (1,3)
                 for a in properties(self.src("optics",(41,idx)))["sellItemList"]}
         assert {holo,scope2,scope3}<=optics
@@ -425,7 +427,7 @@ class MapBuilder:
         assert {"Item_BulletproofShield_C","Item_Weapon_Grenade_C"} <= {a["itemId"] for a in native_def}
         native_ammo=properties(self.src("ammo",(12,21)))["itemInfo"]["stackableItems"]
         assert item("Item_Ammo_762mm_C",30) in native_ammo
-        tommy.update(attachmentIds=[item(muzzle),item(holo)],bReloadedWhenProvide=True,
+        tommy.update(attachmentIds=[item(muzzle),item(holo),item(grip)],bReloadedWhenProvide=True,
                      bReloadWithoutAnyAmmo=True,bInfiniteAmmo=False)
         sniper=deepcopy(properties(self.src("sniper",(12,29)))["itemInfo"]["primaryWeapon2"])
         assert sniper["weaponItem"]["itemId"]=="Item_Weapon_Kar98k_C"
@@ -433,7 +435,8 @@ class MapBuilder:
                       bReloadWithoutAnyAmmo=True,bInfiniteAmmo=False)
         atk.update(primaryWeapon1=tommy,primaryWeapon2=sniper,pistolWeaponId=empty_weapon(),meleeWeaponId=item("None"),
                    stackableItems=[item("Item_Ammo_9mm_C",90),item("Item_Heal_Bandage_C",3),
-                                   item("Item_Ammo_762mm_C",30),item("Item_Weapon_Grenade_C",1)])
+                                   item("Item_Ammo_762mm_C",30),item("Item_Weapon_Grenade_C",1),
+                                   item("Item_Weapon_SmokeBomb_C",1)])
         defense=deepcopy(properties(self.src("rifles",(12,4)))["itemInfo"])
         assert defense["primaryWeapon1"]["weaponItem"]["itemId"]=="Item_Weapon_M16A4_C"
         assert defense["primaryWeapon2"]["weaponItem"]["itemId"]=="Item_Weapon_HK416_C"
@@ -487,15 +490,18 @@ class MapBuilder:
             self.device("objective",(23,2),key,label,x,0,TOP+50,
                 changes={"targetInfo":target("SelectedParty",ATTACK),
                          "captureTimeSeconds":seconds,
-                         "captureTimePerTeamMemberSeconds":0 if key==FINAL else 1,
-                         "areaEmptyCaptureTimeDecreaseSeconds":8 if key==FINAL else 1,
+                         # Restore the native nonzero contributor and empty-area values.
+                         "captureTimePerTeamMemberSeconds":1,
+                         "areaEmptyCaptureTimeDecreaseSeconds":1,
                          "bKeepCapturedState":True,"bUseCoolDown":True,
                          "capturedCooldownSeconds":ROUND_TIME,"bProgressOnStalemateByMajorityTeam":False,
                          "sphereRadius":radius,"activationRoundPhase":"None"})
-        self.wire(MID,"OnCapturedTrigger",(FINAL,"ActivateDevice"),(REINFORCE_TIMER,"StartTimer"))
+        # The final point starts at round start, not on repeated midpoint events.
+        # Midpoint remains an independent reinforcement bonus.
+        self.wire(MID,"OnCapturedTrigger",(REINFORCE_TIMER,"StartTimer"))
         self.wire(FINAL,"OnCapturedTrigger",(WIN_SCORE,"ChangePointEvent"))
 
-        # Three lane-local navigation chains retain the existing midpoint unlock.
+        # Three lane-local navigation chains retain the midpoint reinforcement bonus.
         # The terminal arrival does not grant points: only the native Conquest
         # completion event may win the round, including any AI that the engine
         # actually recognizes for area capture.
@@ -510,7 +516,7 @@ class MapBuilder:
                         "nextPointNavDevice":{"objectId":nxt[0],"deviceIndex":nxt[1]},"weight":1}]})
             # The exact midpoint node lies at x=0.
             mid_j=min(range(NAV_COUNT),key=lambda i:abs(NAV_X[i]))
-            self.wire((39,indices[mid_j]),"TriggerAIReachedPoint",(FINAL,"ActivateDevice"),(REINFORCE_TIMER,"StartTimer"))
+            self.wire((39,indices[mid_j]),"TriggerAIReachedPoint",(REINFORCE_TIMER,"StartTimer"))
             sp=(34,lane+1)
             # Slight stagger reduces exact co-location without changing team loadout.
             bx=-BRIDGE_HALF-1000-75*lane
@@ -551,7 +557,7 @@ class MapBuilder:
         self.device("ai",(9,1),(9,1),"ROUND START",-4010,-490,TOP+40)
         self.wire((9,1),"TriggerEventOnCondition",
                   ((1,1),"ResetPointEvent"),((1,2),"ChangePointEvent"),
-                  (MID,"ActivateDevice"),*spawners,((10,1),"StartTimer"))
+                  (MID,"ActivateDevice"),(FINAL,"ActivateDevice"),*spawners,((10,1),"StartTimer"))
         # Reset players who fall well below the bridge, so falling doesn't trap
         # them in the surrounding water. The game-native trigger and damage
         # action use identical fields to existing source maps.
@@ -636,12 +642,14 @@ class MapBuilder:
             inv=cfg["itemInfo"]
             assert inv["primaryWeapon1"]["weaponItem"]["itemId"]=="Item_Weapon_Thompson_C"
             assert [a["itemId"] for a in inv["primaryWeapon1"]["attachmentIds"]]==[
-                "Item_Attach_Weapon_Muzzle_Suppressor_Medium_C","Item_Attach_Weapon_Upper_Holosight_C"]
+                "Item_Attach_Weapon_Muzzle_Suppressor_Medium_C","Item_Attach_Weapon_Upper_Holosight_C",
+                "Item_Attach_Weapon_Lower_Foregrip_C"]
             if k==(12,1):
                 assert inv["primaryWeapon2"]["weaponItem"]["itemId"]=="Item_Weapon_Kar98k_C"
                 assert inv["primaryWeapon2"]["attachmentIds"]==[item("Item_Attach_Weapon_Upper_Aimpoint_C")]
                 assert item("Item_Ammo_762mm_C",30) in inv["stackableItems"]
-                assert item("Item_Weapon_Grenade_C",1) in inv["stackableItems"]
+                assert inv["stackableItems"]==[item("Item_Ammo_9mm_C",90),item("Item_Heal_Bandage_C",3),
+                    item("Item_Ammo_762mm_C",30),item("Item_Weapon_Grenade_C",1),item("Item_Weapon_SmokeBomb_C",1)]
             else:
                 assert inv["primaryWeapon2"]==empty_weapon()
                 assert inv["stackableItems"]==[item("Item_Ammo_9mm_C",60)]
@@ -676,8 +684,12 @@ class MapBuilder:
         wins=[(k,e) for (k,e),r in self.events.items() if ref(WIN_SCORE,"ChangePointEvent") in r["relationEventId"]]
         assert wins==[(FINAL,"OnCapturedTrigger")]
         assert properties(dev[FINAL])["captureTimeSeconds"]==8
-        assert properties(dev[FINAL])["captureTimePerTeamMemberSeconds"]==0
-        assert properties(dev[FINAL])["areaEmptyCaptureTimeDecreaseSeconds"]==8
+        assert properties(dev[FINAL])["captureTimePerTeamMemberSeconds"]==1
+        assert properties(dev[FINAL])["areaEmptyCaptureTimeDecreaseSeconds"]==1
+        assert [(k,e) for (k,e),r in self.events.items() if ref(FINAL,"ActivateDevice") in r["relationEventId"]]==[((9,1),"TriggerEventOnCondition")]
+        unlocks=[(k,e) for (k,e),r in self.events.items() if ref(REINFORCE_TIMER,"StartTimer") in r["relationEventId"]]
+        assert unlocks==[(MID,"OnCapturedTrigger")]+[((39,9+i*NAV_COUNT),"TriggerAIReachedPoint") for i in range(WAVE_DEVICES)]
+        assert all(self.events[k,e]["relationEventId"]==[ref(REINFORCE_TIMER,"StartTimer")] for k,e in unlocks)
         for i in range(WAVE_DEVICES):
             final=(39,(i+1)*NAV_COUNT)
             assert (final,"TriggerAIReachedPoint") not in self.events
