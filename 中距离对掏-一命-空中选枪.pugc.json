@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "coordinate_space": "game-xyz-cm",
-  "pugc_sha256": "3c7e474be570994f1f94f8991244e85bb9fa96bb30a3add432ad6665dea01e9c",
+  "pugc_sha256": "b355fd9b3d94c49a88ce0e2cf199c8b06d578962acd0093d5f1289a9908ac297",
   "instances": [
     {
       "id": "mid-duel-0000",

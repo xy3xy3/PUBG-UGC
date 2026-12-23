@@ -14,6 +14,8 @@ SKY = "templates/基础-空中选枪-跳伞不复活.pugc"
 DONOR = "1V1对掏图近中距离.pugc"
 SPEED_DONOR = "双坡街区-60米-团战.pugc"
 SURVIVAL_DONOR = "浅丘林地-100米-一命小圈.pugc"
+RELOBBY_DONOR = "沙漠灰-空中选枪.pugc"
+SCORE_GATE_DONOR = "1v1对掏图近距离.pugc"
 # Same original main arena, with regularly spaced, mirror-symmetric rows.
 # The pinned native island ground is 1058.59375cm at all eight positions.
 SPAWN_X = [44150, 44850, 45650, 46200]
@@ -21,6 +23,9 @@ SPAWN_Y = {1:47240, 2:44120}
 SPAWN_Z = 1064.59375
 ROUND_SECONDS = 180
 WARMUP_SECONDS = 45
+INTERROUND_WARMUP_SECONDS = 30
+MAX_ROUNDS = 5
+WIN_ROUNDS = 3
 SPAWN_EVENT = "TriggerPlayerSpawnInDevice"
 ROUND_EVENT = "TriggerEventOnCondition"
 TRIGGER = "TriggerEvent"
@@ -51,9 +56,9 @@ def is_main_prop(o):
     # Exclude the remote old select area, exterior props and spectator scenery.
     return 42000<t["x"]<48500 and 40500<t["y"]<49500
 
-def build(template, donor, speed, survival):
+def build(template, donor, speed, survival, relobby, score_gate):
     game=deepcopy(template)
-    assert len({g["dataVersion"] for g in (template,donor,speed,survival)})==1
+    assert len({g["dataVersion"] for g in (template,donor,speed,survival,relobby,score_gate)})==1
     assert len({g["buildVersion"] for g in (template,speed,survival)})==1
     # Older original duel is v3/2608.1.2. Output retains current 2612.1.1
     # base metadata and adopts only native catalog geometry and spawn fields.
@@ -113,7 +118,30 @@ def build(template, donor, speed, survival):
             o["spawnTransform"].update(translation=dict(x=x,y=SPAWN_Y[team],z=SPAWN_Z),
                                        rotation=rotation(yaw),scale3D=dict(x=1,y=1,z=1))
             wire(k,SPAWN_EVENT,((20,3),"SetSpeedScale"))
-    wire((9,3),ROUND_EVENT,((2,1),"DeactivateDevice"),*((k,"ActivateDevice") for k in starts))
+    # Native multi-round desert sky map explicitly returns players to the
+    # sky spawn during Standby_BeforeSpawn, disables every ground spawn,
+    # then inversely switches and resets score at RoundStart_BeforeSpawn.
+    relobby_devices={key(o):o for o in relobby["objects"] if o["deviceIndex"]>=0}
+    relobby_routes={ekey(e["eventId"]):list(map(ekey,e["relationEventId"])) for e in relobby["deviceEventList"]}
+    assert relobby["roundRuleData"]["roundGameCount"]>1
+    assert prop(relobby_devices[9,2])["sendRoundEvent"]["roundEventCondition"]=="Standby_BeforeSpawn"
+    assert ((2,1),"ActivateDevice") in relobby_routes[(9,2),ROUND_EVENT]
+    assert any(k[0]==2 and k[1]!=1 and e=="DeactivateDevice" for k,e in relobby_routes[(9,2),ROUND_EVENT])
+    assert ((2,1),"DeactivateDevice") in relobby_routes[(9,1),ROUND_EVENT]
+    assert ((1,2),"ResetPointEvent") in relobby_routes[(9,1),ROUND_EVENT]
+    assert prop(relobby_devices[9,1])["sendRoundEvent"]["roundEventCondition"]=="RoundStart_BeforeSpawn"
+    # Reset only current score before each live round, not the native
+    # round-win total. Do not leave the ground or score action active
+    # in warmup. Redundant round-end and standby switches handle both
+    # engines that persist device state and those that reset it.
+    lobby_state=[((3,2),"DeactivateDevice"),((2,1),"ActivateDevice")] + [
+        (k,"DeactivateDevice") for k in starts]
+    initial_previews=list(map(ekey,routes[(9,2),ROUND_EVENT]["relationEventId"]))
+    assert len(initial_previews)==39 and all(k[0]==11 and e=="ActionSpawnItem" for k,e in initial_previews)
+    wire((9,1),ROUND_EVENT,*lobby_state)
+    wire((9,2),ROUND_EVENT,*lobby_state,*initial_previews)
+    wire((9,3),ROUND_EVENT,((3,2),"DeactivateDevice"),((1,1),"ResetPointEvent"),
+         ((2,1),"DeactivateDevice"),*((k,"ActivateDevice") for k in starts))
     # Use the exact existing speed-only native devices and play-area events.
     for k in ((6,1),(20,2),(20,3)):
         add(speed_devices[k],k,speed_devices[k]["userDeviceName"])
@@ -122,7 +150,9 @@ def build(template, donor, speed, survival):
         wire(*event,*[ekey(r) for r in speed_routes[event]["relationEventId"]])
     # Original mid-duel donor emits a final-enemy kill. LastSurvival is a
     # separate native fallback for final deaths not caused by an enemy kill.
-    # Both reach a one-point, one-shot winner action; no heal/refill per kill.
+    # Both reach the same one-point, round-capped winner action. No
+    # lifetime activation cap (the native original 15-round duel uses false),
+    # which otherwise might leave subsequent rounds unable to score.
     final_event=next(e for e in donor["deviceEventList"] if ekey(e["eventId"])==((3,3),TRIGGER))
     assert prop(donor_devices[3,3])["bSendOnEnemyKilledLast"]
     assert ekey(final_event["relationEventId"][0])==((1,3),"ChangePointEvent")
@@ -131,23 +161,33 @@ def build(template, donor, speed, survival):
     update((3,2),activationRoundPhase="None",bSendOnEnemyKilled=False,
            bSendOnEnemyKilledLast=True,bSendOnLastSurvival=True)
     devices[1,2]["userDeviceName"]="WIN ONE ROUND"
+    assert not prop(donor_devices[1,3])["condition"]["bLimitActivateCount"]
     update((1,2),point=1,maxPointClamp=1,minPointClamp=0,targetPoint=1,
-           condition=dict(bLimitActivateCount=True,maxActivateCount=1))
+           condition=dict(bLimitActivateCount=False,maxActivateCount=1))
     wire((3,2),TRIGGER,((1,2),"ChangePointEvent"))
+    # The original near-distance duel has a native Score Manager condition
+    # event. On reaching the one-point target, close this round's winner
+    # listener; only AfterSpawn on the next round opens it again.
+    score_gate_route=next(e for e in score_gate["deviceEventList"]
+                          if ekey(e["eventId"])==((1,2),ROUND_EVENT))
+    assert ref((9,1),"ActivateDevice") in score_gate_route["relationEventId"]
+    wire((1,2),ROUND_EVENT,((3,2),"DeactivateDevice"))
     # Activate winner listener only after official ground spawning, not
-    # during the sky warm-up. Single round avoids unsupported automatic
-    # re-lobby/reset behavior. At timer expiry a zero-score tie is possible.
+    # during sky warm-up. RoundEnd/Standby/BeforeSpawn then deactivate
+    # listener until the next live round. No guessed tag clear semantics:
+    # original selectors reissue each chosen slot through the tag listeners.
+    # At timer expiry a zero-score tie is possible.
     add(surv_devices[9,4],(9,4),"LIVE ROUND ENABLE WIN")
     wire((9,4),ROUND_EVENT,((3,2),"ActivateDevice"))
     game["gameRuleData"].update(teamSize=2,squadSize=4,teamDistributionMethod="Custom",
         teamKillDamageModifier=0,enableDBNO=False,cameraViewBehaviour="FpsAndTps",
         useRespawn=False,respawnBuffEnabled=False,enableLootBox=False,useScoreLeaderboard=True)
-    game["roundRuleData"].update(roundGameCount=1,goalRoundCount=1,goalScore=1,
-        timeLimit=ROUND_SECONDS,warmupTime=WARMUP_SECONDS,roundWarmupTime=10,
+    game["roundRuleData"].update(roundGameCount=MAX_ROUNDS,goalRoundCount=WIN_ROUNDS,goalScore=1,
+        timeLimit=ROUND_SECONDS,warmupTime=WARMUP_SECONDS,roundWarmupTime=INTERROUND_WARMUP_SECONDS,
         bSaveInventoryWhenRoundEnded=False,bSaveInventoryWhenDied=False)
     game["creatorData"].update(name=NAME,description=(
-        "参考原1V1对掏近中距离。空中两个主武器槽各19种选择，45秒准备，正式开始直接分队地面出生；"
-        "两队对称31.2米出生距离，阵亡不复活，最后存活队伍获胜，180秒单回合。2至8人。"))
+        "参考原1V1对掏近中距离。空中两个主武器槽各19种选择，首轮45秒、后续30秒准备，正式开始直接分队地面出生；"
+        "两队对称31.2米出生距离，本回合阵亡不复活，180秒每局，最多5局先胜3局。2至8人。"))
     assert [o for o in game["objects"] if key(o)[1]<0 and o["spawnTransform"]["translation"]["z"]>5000]==[
         o for o in template["objects"] if key(o)[1]<0 and o["spawnTransform"]["translation"]["z"]>5000]
     # All 38 native slot tags, consoles and each corresponding grant,
@@ -157,8 +197,11 @@ def build(template, donor, speed, survival):
             assert devices[k]==original[k]
     for e in template["deviceEventList"]:
         k,event=ekey(e["eventId"])
-        if k[0] in (8,11,12,18) or k[0]==3 and k[1]!=2 or k==(9,2):
+        if k[0] in (8,11,12,18) or k[0]==3 and k[1]!=2:
             assert routes[k,event]==e
+    assert list(map(ekey,routes[(9,2),ROUND_EVENT]["relationEventId"]))==lobby_state+initial_previews
+    for phase in ((9,1),(9,2),(9,3),(9,4)):
+        assert prop(devices[phase])["applyRoundScope"]["roundConditionScope"]=="AllRounds"
     assert len(starts)==8
     assert len([k for k in devices if k[0]==2])==9
     assert set(o["deviceIndex"] for o in game["objects"] if o["objectId"]==18)==set(range(1,39))
@@ -175,7 +218,7 @@ def main():
     sys.path.insert(0,str(a.source_root/"scripts"))
     from pugc_toolkit.pugc_codec import decode_raw,encode_raw
     from build_sky_templates import check_export
-    game=build(*(decode_raw((a.source_root/p).read_bytes()) for p in (SKY,DONOR,SPEED_DONOR,SURVIVAL_DONOR)))
+    game=build(*(decode_raw((a.source_root/p).read_bytes()) for p in (SKY,DONOR,SPEED_DONOR,SURVIVAL_DONOR,RELOBBY_DONOR,SCORE_GATE_DONOR)))
     check_export(game)
     raw=encode_raw(game)
     assert decode_raw(raw)==game
