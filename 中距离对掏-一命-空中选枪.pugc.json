@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "coordinate_space": "game-xyz-cm",
-  "pugc_sha256": "b355fd9b3d94c49a88ce0e2cf199c8b06d578962acd0093d5f1289a9908ac297",
+  "pugc_sha256": "1ac65a199db3ffcf45fe5119667c6fff70d1d23fce5e7531d37989ad4256448b",
   "instances": [
     {
       "id": "mid-duel-0000",
@@ -2207,24 +2207,48 @@
     },
     {
       "id": "mid-duel-0367",
-      "objectId": 6,
+      "objectId": 9,
       "assembly": "Sky dual-slot selectors",
       "zone": "near"
     },
     {
       "id": "mid-duel-0368",
-      "objectId": 20,
+      "objectId": 9,
       "assembly": "Sky dual-slot selectors",
       "zone": "near"
     },
     {
       "id": "mid-duel-0369",
-      "objectId": 20,
+      "objectId": 9,
       "assembly": "Sky dual-slot selectors",
       "zone": "near"
     },
     {
       "id": "mid-duel-0370",
+      "objectId": 9,
+      "assembly": "Sky dual-slot selectors",
+      "zone": "near"
+    },
+    {
+      "id": "mid-duel-0371",
+      "objectId": 6,
+      "assembly": "Sky dual-slot selectors",
+      "zone": "near"
+    },
+    {
+      "id": "mid-duel-0372",
+      "objectId": 20,
+      "assembly": "Sky dual-slot selectors",
+      "zone": "near"
+    },
+    {
+      "id": "mid-duel-0373",
+      "objectId": 20,
+      "assembly": "Sky dual-slot selectors",
+      "zone": "near"
+    },
+    {
+      "id": "mid-duel-0374",
       "objectId": 9,
       "assembly": "Sky dual-slot selectors",
       "zone": "near"
