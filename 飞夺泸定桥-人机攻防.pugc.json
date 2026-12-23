@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "coordinate_space": "game-xyz-cm",
-  "pugc_sha256": "62c63d4895b3d3775a8fc8e51ca6faf0addda3d805731f5f52467c0495c0ef25",
+  "pugc_sha256": "3fdae0652109d3c9df01c08be4afba9f40a472451434247ce3d108652171eb70",
   "instances": [
     {
       "id": "bank--1-0-0",
@@ -13758,6 +13758,30 @@
     {
       "id": "device-34-3",
       "objectId": 34,
+      "zone": "near",
+      "assembly": "Native gameplay devices"
+    },
+    {
+      "id": "device-34-4",
+      "objectId": 34,
+      "zone": "near",
+      "assembly": "Native gameplay devices"
+    },
+    {
+      "id": "device-34-5",
+      "objectId": 34,
+      "zone": "near",
+      "assembly": "Native gameplay devices"
+    },
+    {
+      "id": "device-34-6",
+      "objectId": 34,
+      "zone": "near",
+      "assembly": "Native gameplay devices"
+    },
+    {
+      "id": "device-10-2",
+      "objectId": 10,
       "zone": "near",
       "assembly": "Native gameplay devices"
     },

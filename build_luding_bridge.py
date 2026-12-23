@@ -66,6 +66,8 @@ def open_side(x,y):
 WAVE_DEVICES = 3
 WAVE_REPEATS = 7
 WAVE_INTERVAL = 20
+REINFORCE_TIMER = (10, 2)
+REINFORCE_DEVICES = 3
 GOAL = 10
 DONORS = {
     "base": "基础.pugc",
@@ -75,6 +77,9 @@ DONORS = {
     "ai": "山体作战AI练枪图.pugc",
     "objective": "第五风格.pugc",
     "arrived": "张大炮的训练场免费版1029.pugc",
+    "sniper": "浅丘林地-70米-空中选枪.pugc",
+    "optics": "（步枪练习场地-多方位结合版）无说明一眼懂.pugc",
+    "ammo": "迷宫跑酷躲猫猫躲.pugc",
 }
 KIT_ID = (12, 1)
 WIN_SCORE = (1, 3)
@@ -312,7 +317,7 @@ class MapBuilder:
         g=self.game
         g["gameRuleData"].update(teamSize=2,squadSize=5,squadMinSize=0,
             perTeamRules=[],teamDistributionMethod="Custom",teamKillDamageModifier=0,
-            enableDBNO=False,useRespawn=True,respawnPeriod=8,
+            enableDBNO=False,useRespawn=True,respawnPeriod=3,
             respawnBuffEnabled=True,respawnInvincibleDuration=3,
             enableLootBox=False,useScoreLeaderboard=True)
         g["roundRuleData"].update(roundGameCount=1,goalRoundCount=1,goalScore=GOAL,
@@ -320,7 +325,7 @@ class MapBuilder:
             bSaveInventoryWhenRoundEnded=False,bSaveInventoryWhenDied=False)
         g["userSelectableData"]["modUserSelectPlayType"]="NONE"
         g["creatorData"].update(name=NAME,description=(
-            "103.67米×3米铁索风格虚拟悬桥，游戏化下垂与侧边缺口，人机协同占点。1队汤姆逊，2队M416/M16A4。"
+            "103.67米×3米铁索风格虚拟悬桥，游戏化下垂与侧边缺口，人机协同占点。1队汤姆逊/98K，2队M416/M16A4，3秒复活，中点追加一波人机。"
             "单回合240秒，真人或AI到达最终目标获胜；手动换边。"))
         # The two raw rifle slot definitions are copied intact from the
         # owner's real desert-map kit, not invented asset identifiers.
@@ -328,24 +333,57 @@ class MapBuilder:
         atk=deepcopy(atk_cfg["itemInfo"])
         tommy=deepcopy(properties(self.src("tommy",(12,10)))["itemInfo"]["primaryWeapon1"])
         assert tommy["weaponItem"]["itemId"]=="Item_Weapon_Thompson_C"
-        tommy.update(attachmentIds=[],bReloadedWhenProvide=True,bReloadWithoutAnyAmmo=False,bInfiniteAmmo=False)
-        atk.update(primaryWeapon1=tommy,primaryWeapon2=empty_weapon(),pistolWeaponId=empty_weapon(),meleeWeaponId=item("None"),
-                   stackableItems=[item("Item_Ammo_9mm_C",90),item("Item_Heal_Bandage_C",3)])
+        muzzle="Item_Attach_Weapon_Muzzle_Suppressor_Medium_C"
+        holo="Item_Attach_Weapon_Upper_Holosight_C"
+        scope2="Item_Attach_Weapon_Upper_Aimpoint_C"
+        scope3="Item_Attach_Weapon_Upper_Scope3x_C"
+        heavy="Item_Attach_Weapon_Stock_AR_HeavyStock_C"
+        composite="Item_Attach_Weapon_Stock_AR_Composite_C"
+        # Actual game item IDs appear in native donor maps, not guessed.
+        suppressors={a["itemId"] for a in tommy["attachmentIds"]}
+        assert muzzle in suppressors
+        optics={a["item"]["itemId"] for idx in (1,3)
+                for a in properties(self.src("optics",(41,idx)))["sellItemList"]}
+        assert {holo,scope2,scope3}<=optics
+        native_heavy=properties(self.src("sniper",(12,7)))["itemInfo"]["primaryWeapon1"]
+        assert native_heavy["weaponItem"]["itemId"]=="Item_Weapon_HK416_C"
+        assert heavy in {a["itemId"] for a in native_heavy["attachmentIds"]}
+        native_def=properties(self.src("team",(12,1)))["itemInfo"]["stackableItems"]
+        assert {"Item_BulletproofShield_C","Item_Weapon_Grenade_C"} <= {a["itemId"] for a in native_def}
+        native_ammo=properties(self.src("ammo",(12,21)))["itemInfo"]["stackableItems"]
+        assert item("Item_Ammo_762mm_C",30) in native_ammo
+        tommy.update(attachmentIds=[item(muzzle),item(holo)],bReloadedWhenProvide=True,
+                     bReloadWithoutAnyAmmo=False,bInfiniteAmmo=False)
+        sniper=deepcopy(properties(self.src("sniper",(12,29)))["itemInfo"]["primaryWeapon2"])
+        assert sniper["weaponItem"]["itemId"]=="Item_Weapon_Kar98k_C"
+        sniper.update(attachmentIds=[item(scope2)],bReloadedWhenProvide=True,
+                      bReloadWithoutAnyAmmo=False,bInfiniteAmmo=False)
+        atk.update(primaryWeapon1=tommy,primaryWeapon2=sniper,pistolWeaponId=empty_weapon(),meleeWeaponId=item("None"),
+                   stackableItems=[item("Item_Ammo_9mm_C",90),item("Item_Heal_Bandage_C",3),
+                                   item("Item_Ammo_762mm_C",30)])
         defense=deepcopy(properties(self.src("rifles",(12,4)))["itemInfo"])
         assert defense["primaryWeapon1"]["weaponItem"]["itemId"]=="Item_Weapon_M16A4_C"
         assert defense["primaryWeapon2"]["weaponItem"]["itemId"]=="Item_Weapon_HK416_C"
         defense["primaryWeapon1"],defense["primaryWeapon2"]=defense["primaryWeapon2"],defense["primaryWeapon1"]
         for slot in ("primaryWeapon1","primaryWeapon2"):
             defense[slot].update(bReloadedWhenProvide=True,bReloadWithoutAnyAmmo=False,bInfiniteAmmo=False)
+        def swap_attachment(weapon,old,new):
+            entries=weapon["attachmentIds"]
+            assert sum(a["itemId"]==old for a in entries)==1
+            weapon["attachmentIds"]=[item(new,a["itemCount"]) if a["itemId"]==old else a for a in entries]
+        swap_attachment(defense["primaryWeapon1"],composite,heavy)
+        swap_attachment(defense["primaryWeapon2"],scope2,scope3)
         defense.update(pistolWeaponId=empty_weapon(),meleeWeaponId=item("None"),
                    stackableItems=[item("Item_Ammo_556mm_C",180),item("Item_Heal_FirstAid_C",2),
-                                   item("Item_Boost_EnergyDrink_C",2)])
+                                   item("Item_Boost_EnergyDrink_C",2),item("Item_BulletproofShield_C"),
+                                   item("Item_Weapon_Grenade_C")])
         self.device("team",(12,2),KIT_ID,"ATTACKER KIT",-4010,-790,TOP+30,
                     changes={"recipientType":target("ActivatingPlayer"),"inventoryAction":"AllClear","itemInfo":atk})
         self.device("team",(12,1),(12,2),"DEFENDER KIT",4010,-790,TOP+30,
                     changes={"recipientType":target("ActivatingPlayer",2),"inventoryAction":"AllClear","itemInfo":defense})
         # Native Swyp93 donor uses ActivatingPlayer for AI-spawn item grants.
         bot=deepcopy(atk)
+        bot["primaryWeapon2"]=empty_weapon()
         bot["stackableItems"]=[item("Item_Ammo_9mm_C",60)]
         self.device("team",(12,2),(12,3),"ATTACKER NPC KIT",-4010,-690,TOP+30,
                     changes={"recipientType":target("ActivatingPlayer"),"inventoryAction":"AllClear","itemInfo":bot})
@@ -380,7 +418,7 @@ class MapBuilder:
                          "bKeepCapturedState":True,"bUseCoolDown":True,
                          "capturedCooldownSeconds":ROUND_TIME,"bProgressOnStalemateByMajorityTeam":False,
                          "sphereRadius":radius,"activationRoundPhase":"None"})
-        self.wire(MID,"OnCapturedTrigger",(FINAL,"ActivateDevice"))
+        self.wire(MID,"OnCapturedTrigger",(FINAL,"ActivateDevice"),(REINFORCE_TIMER,"StartTimer"))
         self.wire(FINAL,"OnCapturedTrigger",(WIN_SCORE,"ChangePointEvent"))
 
         # Three lane-local navigation chains with native terminal event.
@@ -397,7 +435,7 @@ class MapBuilder:
                         "nextPointNavDevice":{"objectId":nxt[0],"deviceIndex":nxt[1]},"weight":1}]})
             # The exact midpoint node lies at x=0.
             mid_j=min(range(NAV_COUNT),key=lambda i:abs(NAV_X[i]))
-            self.wire((39,indices[mid_j]),"TriggerAIReachedPoint",(FINAL,"ActivateDevice"))
+            self.wire((39,indices[mid_j]),"TriggerAIReachedPoint",(FINAL,"ActivateDevice"),(REINFORCE_TIMER,"StartTimer"))
             self.wire((39,indices[-1]),"TriggerAIReachedPoint",(WIN_SCORE,"ChangePointEvent"))
             sp=(34,lane+1)
             # Slight stagger reduces exact co-location without changing team loadout.
@@ -408,6 +446,30 @@ class MapBuilder:
                          "bTeleportToFirstNavDevice":False,"bMoveAtDeviceTransform":True})
             self.wire(sp,"TriggerDummySpawn",((12,3),"ActionProvideItem"))
             spawners.append((sp,"ActionDummySpawn"))
+        # Separate spawners are necessary: requests to the original capped
+        # spawners could be wasted while they still have living bots.
+        # All new spawners are on the existing attack bank and follow the same
+        # lane-local route; nothing spawns onto the narrow bridge/capture area.
+        reinforcement=[]
+        for lane,y in enumerate((-42,0,42)):
+            sp=(34,WAVE_DEVICES+lane+1)
+            bx=-BRIDGE_HALF-800-75*lane
+            self.device("ai",(34,1),sp,f"MIDPOINT BONUS NPC {lane+1}",bx,y,bridge_height(bx)+6,
+                absolute=True,changes={"teamId":ATTACK,"maxSpawnCount":1,"stanceOption":"Stand",
+                         "actionOption":"NavigationMove","firstNavDevice":{"objectId":39,"deviceIndex":lane*NAV_COUNT+1},
+                         "bTeleportToFirstNavDevice":False,"bMoveAtDeviceTransform":True})
+            self.wire(sp,"TriggerDummySpawn",((12,3),"ActionProvideItem"))
+            reinforcement.append((sp,"ActionDummySpawn"))
+        # Every midpoint unlock feeds one native timer (not independent waves).
+        # The timer is created enabled, never re-enabled by any event, and its
+        # first 1-second TriggerTime requests the one bonus wave then disables
+        # itself. RepeatCount=1 plus the deactivation action prevents a later
+        # human/NPC midpoint event from intentionally rearming the timer.
+        # Exact in-game reentry semantics still need Steam private-room test.
+        self.device("ai",(10,1),REINFORCE_TIMER,"MIDPOINT BONUS ONE SHOT",-4010,-390,TOP+40,
+            changes={"repeatCount":1,"intervalSecond":1,"bShowWidget":False,
+                     "activationRoundPhase":"DeviceCreation"})
+        self.wire(REINFORCE_TIMER,"TriggerTime",*reinforcement,(REINFORCE_TIMER,"DeactivateDevice"))
         self.device("ai",(10,1),(10,1),"NPC WAVE TIMER",-4010,-590,TOP+40,
             changes={"repeatCount":WAVE_REPEATS,"intervalSecond":WAVE_INTERVAL,
                      "bShowWidget":False,"activationRoundPhase":"DeviceCreation"})
@@ -453,7 +515,18 @@ class MapBuilder:
         assert properties(dev[(1,2)])["applyTarget"]["teamId"]==DEFEND
         assert properties(dev[WIN_SCORE])["applyTarget"]["teamId"]==ATTACK
         assert properties(dev[FINAL])["activationRoundPhase"]=="None"
-        assert len([k for k in dev if k[0]==34])==WAVE_DEVICES
+        assert len([k for k in dev if k[0]==34])==WAVE_DEVICES+REINFORCE_DEVICES
+        assert self.game["gameRuleData"]["respawnPeriod"]==3
+        reinf=properties(dev[REINFORCE_TIMER])
+        assert reinf["repeatCount"]==1 and reinf["intervalSecond"]==1
+        rt=self.events[REINFORCE_TIMER,"TriggerTime"]["relationEventId"]
+        assert rt==[ref((34,i),"ActionDummySpawn") for i in range(4,7)]+[ref(REINFORCE_TIMER,"DeactivateDevice")]
+        assert sum(ref(REINFORCE_TIMER,"StartTimer") in e["relationEventId"] for e in self.events.values())==4
+        assert not any(ref(REINFORCE_TIMER,"ActivateDevice") in e["relationEventId"] for e in self.events.values())
+        for i in range(4,7):
+            assert properties(dev[(34,i)])["maxSpawnCount"]==1
+            assert self.events[(34,i),"TriggerDummySpawn"]["relationEventId"]==[ref((12,3),"ActionProvideItem")]
+            assert sum(ref((34,i),"ActionDummySpawn") in e["relationEventId"] for e in self.events.values())==1
         for team,kit in ((ATTACK,(12,1)),(DEFEND,(12,2))):
             for k,o in dev.items():
                 if k[0]==2 and properties(o)["applyTarget"]["teamId"]==team:
@@ -462,12 +535,24 @@ class MapBuilder:
             cfg=properties(dev[k])
             inv=cfg["itemInfo"]
             assert inv["primaryWeapon1"]["weaponItem"]["itemId"]=="Item_Weapon_Thompson_C"
-            assert not inv["primaryWeapon1"]["attachmentIds"]
-            assert all(inv[s]["weaponItem"]["itemId"]=="None" for s in ("primaryWeapon2","pistolWeaponId"))
+            assert [a["itemId"] for a in inv["primaryWeapon1"]["attachmentIds"]]==[
+                "Item_Attach_Weapon_Muzzle_Suppressor_Medium_C","Item_Attach_Weapon_Upper_Holosight_C"]
+            if k==(12,1):
+                assert inv["primaryWeapon2"]["weaponItem"]["itemId"]=="Item_Weapon_Kar98k_C"
+                assert inv["primaryWeapon2"]["attachmentIds"]==[item("Item_Attach_Weapon_Upper_Aimpoint_C")]
+                assert item("Item_Ammo_762mm_C",30) in inv["stackableItems"]
+            else:
+                assert inv["primaryWeapon2"]==empty_weapon()
+                assert inv["stackableItems"]==[item("Item_Ammo_9mm_C",60)]
+            assert inv["pistolWeaponId"]["weaponItem"]["itemId"]=="None"
             assert inv["meleeWeaponId"]["itemId"]=="None"
         defense=properties(dev[(12,2)])["itemInfo"]
         assert [defense[k]["weaponItem"]["itemId"] for k in ("primaryWeapon1","primaryWeapon2")]==["Item_Weapon_HK416_C","Item_Weapon_M16A4_C"]
         assert [len(defense[k]["attachmentIds"]) for k in ("primaryWeapon1","primaryWeapon2")]==[5,4]
+        assert item("Item_Attach_Weapon_Stock_AR_HeavyStock_C") in defense["primaryWeapon1"]["attachmentIds"]
+        assert item("Item_Attach_Weapon_Upper_Scope3x_C") in defense["primaryWeapon2"]["attachmentIds"]
+        assert item("Item_BulletproofShield_C") in defense["stackableItems"]
+        assert item("Item_Weapon_Grenade_C") in defense["stackableItems"]
         wins=[(k,e) for (k,e),r in self.events.items() if ref(WIN_SCORE,"ChangePointEvent") in r["relationEventId"]]
         assert len(wins)==1+WAVE_DEVICES
         for i in range(WAVE_DEVICES):
