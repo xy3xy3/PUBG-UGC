@@ -1,0 +1,1586 @@
+{
+  "schema": 2,
+  "coordinate_space": "game-xyz-cm",
+  "pugc_sha256": "12295a087ecbbfe92dba736678da19c56aaf6feb4ba7071a8d1b6d58881c7f40",
+  "instances": [
+    {
+      "id": "surface-0-0",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Foot clearing"
+    },
+    {
+      "id": "surface-0-1",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Foot clearing"
+    },
+    {
+      "id": "surface-0-2",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Foot clearing"
+    },
+    {
+      "id": "surface-0-3",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Foot clearing"
+    },
+    {
+      "id": "surface-1-0",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Continuous mountain slope"
+    },
+    {
+      "id": "surface-1-1",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Continuous mountain slope"
+    },
+    {
+      "id": "surface-1-2",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Continuous mountain slope"
+    },
+    {
+      "id": "surface-1-3",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Continuous mountain slope"
+    },
+    {
+      "id": "surface-2-0",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Continuous mountain slope"
+    },
+    {
+      "id": "surface-2-1",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Continuous mountain slope"
+    },
+    {
+      "id": "surface-2-2",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Continuous mountain slope"
+    },
+    {
+      "id": "surface-2-3",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Continuous mountain slope"
+    },
+    {
+      "id": "surface-3-0",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Continuous mountain slope"
+    },
+    {
+      "id": "surface-3-1",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Continuous mountain slope"
+    },
+    {
+      "id": "surface-3-2",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Continuous mountain slope"
+    },
+    {
+      "id": "surface-3-3",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Continuous mountain slope"
+    },
+    {
+      "id": "surface-4-0",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Continuous mountain slope"
+    },
+    {
+      "id": "surface-4-1",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Continuous mountain slope"
+    },
+    {
+      "id": "surface-4-2",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Continuous mountain slope"
+    },
+    {
+      "id": "surface-4-3",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Continuous mountain slope"
+    },
+    {
+      "id": "surface-5-0",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Summit clearing"
+    },
+    {
+      "id": "surface-5-1",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Summit clearing"
+    },
+    {
+      "id": "surface-5-2",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Summit clearing"
+    },
+    {
+      "id": "surface-5-3",
+      "objectId": 13001,
+      "zone": "near",
+      "assembly": "Summit clearing"
+    },
+    {
+      "id": "stone-skin-0",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-1",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-2",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-3",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-4",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-5",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-6",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-7",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-8",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-9",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-10",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-11",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-12",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-13",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-14",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-15",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-16",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-17",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-18",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-19",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-20",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-21",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-22",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-23",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-24",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-25",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-26",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-27",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-28",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-29",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-30",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-31",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-32",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-33",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-34",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-35",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-36",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-37",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-38",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-39",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-40",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-41",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-42",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-43",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-44",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-45",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-46",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-47",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-48",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-49",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-50",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-51",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-52",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-53",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-54",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-55",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-56",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-57",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-58",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-59",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-60",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-61",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-62",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-63",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-64",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-65",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-66",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-67",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-68",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-69",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-70",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-71",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-72",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-73",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-74",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-75",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-76",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-77",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-78",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-79",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-80",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-81",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-82",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-83",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-84",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-85",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-86",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-87",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-88",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-89",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-90",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-91",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-92",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-93",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-94",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-95",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-96",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-97",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-98",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-99",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-100",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-101",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-102",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-103",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-104",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-105",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-106",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-107",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-108",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-109",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-110",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-111",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-112",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-113",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-114",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-115",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-116",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-117",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-118",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-119",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-120",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-121",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-122",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-123",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-124",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-125",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-126",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-127",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-128",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-129",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-130",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-131",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-132",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-133",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-134",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-135",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-136",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-137",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-138",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-139",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-140",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-141",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-142",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-143",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-144",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-145",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-146",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-147",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-148",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-149",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-150",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-151",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-152",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-153",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-154",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "stone-skin-155",
+      "objectId": 15015,
+      "zone": "near",
+      "assembly": "Rocky walking surface"
+    },
+    {
+      "id": "rock-core-0",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Mountain rock core"
+    },
+    {
+      "id": "rock-core-1",
+      "objectId": 15043,
+      "zone": "near",
+      "assembly": "Mountain rock core"
+    },
+    {
+      "id": "rock-core-2",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Mountain rock core"
+    },
+    {
+      "id": "rock-core-3",
+      "objectId": 15043,
+      "zone": "near",
+      "assembly": "Mountain rock core"
+    },
+    {
+      "id": "rock-core-4",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Mountain rock core"
+    },
+    {
+      "id": "rock-core-5",
+      "objectId": 15043,
+      "zone": "near",
+      "assembly": "Mountain rock core"
+    },
+    {
+      "id": "rock-core-6",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Mountain rock core"
+    },
+    {
+      "id": "rock-core-7",
+      "objectId": 15043,
+      "zone": "near",
+      "assembly": "Mountain rock core"
+    },
+    {
+      "id": "rock-core-8",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Mountain rock core"
+    },
+    {
+      "id": "rock-core-9",
+      "objectId": 15043,
+      "zone": "near",
+      "assembly": "Mountain rock core"
+    },
+    {
+      "id": "rock-core-10",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Mountain rock core"
+    },
+    {
+      "id": "rock-core-11",
+      "objectId": 15043,
+      "zone": "near",
+      "assembly": "Mountain rock core"
+    },
+    {
+      "id": "rock-core-12",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Mountain rock core"
+    },
+    {
+      "id": "rock-core-13",
+      "objectId": 15043,
+      "zone": "near",
+      "assembly": "Mountain rock core"
+    },
+    {
+      "id": "rock-core-14",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Mountain rock core"
+    },
+    {
+      "id": "rock-core-15",
+      "objectId": 15043,
+      "zone": "near",
+      "assembly": "Mountain rock core"
+    },
+    {
+      "id": "rock-core-16",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Mountain rock core"
+    },
+    {
+      "id": "rock-core-17",
+      "objectId": 15043,
+      "zone": "near",
+      "assembly": "Mountain rock core"
+    },
+    {
+      "id": "rock-flank--1-0-0",
+      "objectId": 15043,
+      "zone": "near",
+      "assembly": "Mountain rock flanks"
+    },
+    {
+      "id": "rock-flank--1-0-1",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Mountain rock flanks"
+    },
+    {
+      "id": "rock-flank--1-0-2",
+      "objectId": 15027,
+      "zone": "near",
+      "assembly": "Mountain rock flanks"
+    },
+    {
+      "id": "rock-flank--1-0-3",
+      "objectId": 15043,
+      "zone": "near",
+      "assembly": "Mountain rock flanks"
+    },
+    {
+      "id": "rock-flank--1-0-4",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Mountain rock flanks"
+    },
+    {
+      "id": "rock-flank--1-0-5",
+      "objectId": 15027,
+      "zone": "near",
+      "assembly": "Mountain rock flanks"
+    },
+    {
+      "id": "rock-flank--1-0-6",
+      "objectId": 15043,
+      "zone": "near",
+      "assembly": "Mountain rock flanks"
+    },
+    {
+      "id": "rock-flank--1-0-7",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Mountain rock flanks"
+    },
+    {
+      "id": "rock-flank--1-1-0",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Mountain rock flanks"
+    },
+    {
+      "id": "rock-flank--1-1-1",
+      "objectId": 15027,
+      "zone": "near",
+      "assembly": "Mountain rock flanks"
+    },
+    {
+      "id": "rock-flank--1-1-2",
+      "objectId": 15043,
+      "zone": "near",
+      "assembly": "Mountain rock flanks"
+    },
+    {
+      "id": "rock-flank--1-1-3",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Mountain rock flanks"
+    },
+    {
+      "id": "rock-flank--1-1-4",
+      "objectId": 15027,
+      "zone": "near",
+      "assembly": "Mountain rock flanks"
+    },
+    {
+      "id": "rock-flank--1-1-5",
+      "objectId": 15043,
+      "zone": "near",
+      "assembly": "Mountain rock flanks"
+    },
+    {
+      "id": "rock-flank--1-1-6",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Mountain rock flanks"
+    },
+    {
+      "id": "rock-flank--1-1-7",
+      "objectId": 15027,
+      "zone": "near",
+      "assembly": "Mountain rock flanks"
+    },
+    {
+      "id": "rock-flank-1-0-0",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Mountain rock flanks"
+    },
+    {
+      "id": "rock-flank-1-0-1",
+      "objectId": 15027,
+      "zone": "near",
+      "assembly": "Mountain rock flanks"
+    },
+    {
+      "id": "rock-flank-1-0-2",
+      "objectId": 15043,
+      "zone": "near",
+      "assembly": "Mountain rock flanks"
+    },
+    {
+      "id": "rock-flank-1-0-3",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Mountain rock flanks"
+    },
+    {
+      "id": "rock-flank-1-0-4",
+      "objectId": 15027,
+      "zone": "near",
+      "assembly": "Mountain rock flanks"
+    },
+    {
+      "id": "rock-flank-1-0-5",
+      "objectId": 15043,
+      "zone": "near",
+      "assembly": "Mountain rock flanks"
+    },
+    {
+      "id": "rock-flank-1-0-6",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Mountain rock flanks"
+    },
+    {
+      "id": "rock-flank-1-0-7",
+      "objectId": 15027,
+      "zone": "near",
+      "assembly": "Mountain rock flanks"
+    },
+    {
+      "id": "rock-flank-1-1-0",
+      "objectId": 15027,
+      "zone": "near",
+      "assembly": "Mountain rock flanks"
+    },
+    {
+      "id": "rock-flank-1-1-1",
+      "objectId": 15043,
+      "zone": "near",
+      "assembly": "Mountain rock flanks"
+    },
+    {
+      "id": "rock-flank-1-1-2",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Mountain rock flanks"
+    },
+    {
+      "id": "rock-flank-1-1-3",
+      "objectId": 15027,
+      "zone": "near",
+      "assembly": "Mountain rock flanks"
+    },
+    {
+      "id": "rock-flank-1-1-4",
+      "objectId": 15043,
+      "zone": "near",
+      "assembly": "Mountain rock flanks"
+    },
+    {
+      "id": "rock-flank-1-1-5",
+      "objectId": 15026,
+      "zone": "near",
+      "assembly": "Mountain rock flanks"
+    },
+    {
+      "id": "rock-flank-1-1-6",
+      "objectId": 15027,
+      "zone": "near",
+      "assembly": "Mountain rock flanks"
+    },
+    {
+      "id": "rock-flank-1-1-7",
+      "objectId": 15043,
+      "zone": "near",
+      "assembly": "Mountain rock flanks"
+    },
+    {
+      "id": "vegetation--1-0",
+      "objectId": 15008,
+      "zone": "near",
+      "assembly": "Peripheral vegetation"
+    },
+    {
+      "id": "vegetation--1-1",
+      "objectId": 15008,
+      "zone": "near",
+      "assembly": "Peripheral vegetation"
+    },
+    {
+      "id": "vegetation--1-2",
+      "objectId": 15008,
+      "zone": "near",
+      "assembly": "Peripheral vegetation"
+    },
+    {
+      "id": "vegetation--1-3",
+      "objectId": 15008,
+      "zone": "near",
+      "assembly": "Peripheral vegetation"
+    },
+    {
+      "id": "vegetation--1-4",
+      "objectId": 15008,
+      "zone": "near",
+      "assembly": "Peripheral vegetation"
+    },
+    {
+      "id": "vegetation--1-5",
+      "objectId": 15008,
+      "zone": "near",
+      "assembly": "Peripheral vegetation"
+    },
+    {
+      "id": "vegetation--1-6",
+      "objectId": 15008,
+      "zone": "near",
+      "assembly": "Peripheral vegetation"
+    },
+    {
+      "id": "vegetation-1-0",
+      "objectId": 15008,
+      "zone": "near",
+      "assembly": "Peripheral vegetation"
+    },
+    {
+      "id": "vegetation-1-1",
+      "objectId": 15008,
+      "zone": "near",
+      "assembly": "Peripheral vegetation"
+    },
+    {
+      "id": "vegetation-1-2",
+      "objectId": 15008,
+      "zone": "near",
+      "assembly": "Peripheral vegetation"
+    },
+    {
+      "id": "vegetation-1-3",
+      "objectId": 15008,
+      "zone": "near",
+      "assembly": "Peripheral vegetation"
+    },
+    {
+      "id": "vegetation-1-4",
+      "objectId": 15008,
+      "zone": "near",
+      "assembly": "Peripheral vegetation"
+    },
+    {
+      "id": "vegetation-1-5",
+      "objectId": 15008,
+      "zone": "near",
+      "assembly": "Peripheral vegetation"
+    },
+    {
+      "id": "vegetation-1-6",
+      "objectId": 15008,
+      "zone": "near",
+      "assembly": "Peripheral vegetation"
+    },
+    {
+      "id": "device-1-1",
+      "objectId": 1,
+      "zone": "near",
+      "assembly": "Human match devices"
+    },
+    {
+      "id": "device-1-2",
+      "objectId": 1,
+      "zone": "near",
+      "assembly": "Human match devices"
+    },
+    {
+      "id": "device-1-3",
+      "objectId": 1,
+      "zone": "near",
+      "assembly": "Human match devices"
+    },
+    {
+      "id": "device-2-1",
+      "objectId": 2,
+      "zone": "near",
+      "assembly": "Human match devices"
+    },
+    {
+      "id": "device-2-2",
+      "objectId": 2,
+      "zone": "near",
+      "assembly": "Human match devices"
+    },
+    {
+      "id": "device-2-3",
+      "objectId": 2,
+      "zone": "near",
+      "assembly": "Human match devices"
+    },
+    {
+      "id": "device-2-4",
+      "objectId": 2,
+      "zone": "near",
+      "assembly": "Human match devices"
+    },
+    {
+      "id": "device-2-5",
+      "objectId": 2,
+      "zone": "near",
+      "assembly": "Human match devices"
+    },
+    {
+      "id": "device-2-6",
+      "objectId": 2,
+      "zone": "near",
+      "assembly": "Human match devices"
+    },
+    {
+      "id": "device-2-7",
+      "objectId": 2,
+      "zone": "near",
+      "assembly": "Human match devices"
+    },
+    {
+      "id": "device-2-8",
+      "objectId": 2,
+      "zone": "near",
+      "assembly": "Human match devices"
+    },
+    {
+      "id": "device-2-9",
+      "objectId": 2,
+      "zone": "near",
+      "assembly": "Human match devices"
+    },
+    {
+      "id": "device-2-10",
+      "objectId": 2,
+      "zone": "near",
+      "assembly": "Human match devices"
+    },
+    {
+      "id": "device-2-11",
+      "objectId": 2,
+      "zone": "near",
+      "assembly": "Human match devices"
+    },
+    {
+      "id": "device-2-12",
+      "objectId": 2,
+      "zone": "near",
+      "assembly": "Human match devices"
+    },
+    {
+      "id": "device-9-1",
+      "objectId": 9,
+      "zone": "near",
+      "assembly": "Human match devices"
+    },
+    {
+      "id": "device-12-1",
+      "objectId": 12,
+      "zone": "near",
+      "assembly": "Human match devices"
+    },
+    {
+      "id": "device-12-2",
+      "objectId": 12,
+      "zone": "near",
+      "assembly": "Human match devices"
+    },
+    {
+      "id": "device-23-2",
+      "objectId": 23,
+      "zone": "near",
+      "assembly": "Human match devices"
+    }
+  ],
+  "approved_road": {}
+}
